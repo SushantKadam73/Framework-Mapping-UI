@@ -1,0 +1,364 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "CP-06",
+  "name": "Alternate Storage Site",
+  "family": "CP",
+  "family_name": "Contingency Planning",
+  "control_class": "Operational",
+  "description": "The organization identifies an alternate storage site and initiates necessary agreements to permit the storage of information system backup information.",
+  "supplemental_guidance": "The frequency of information system backups and the transfer rate of backup information to the alternate storage site (if so designated) are consistent with the organization’s recovery time objectives and recovery point objectives.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 147,
+  "nist_800_53": {
+    "rev4": {
+      "id": "CP-06",
+      "name": "Alternate Storage Site",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "CP-06",
+      "name": "Alternate Storage Site",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "10.5.1"
+  ],
+  "cobit41": [
+    "DS4.1",
+    "DS4.9"
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.29",
+      "A.8.13",
+      "A.8.14"
+    ],
+    "iso_27002_2022": [
+      "5.29",
+      "8.13",
+      "8.14"
+    ],
+    "cobit_2019": [
+      "DSS04"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "PR.DS-11"
+    ],
+    "cis_controls_v8": [
+      "CIS 11",
+      "CIS 11.3",
+      "CIS 11.4"
+    ],
+    "soc2_tsc": [
+      "A1.2"
+    ],
+    "finos_ccc": [
+      "CCC-C13"
+    ],
+    "iso_42001_2023": [],
+    "iec_62443": [
+      "3-3 SR 7.3"
+    ],
+    "asd_e8": [
+      "E8-8",
+      "E8-8 ML2"
+    ],
+    "nis2": [
+      "Art. 21(2)(c)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "8"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-5.3",
+      "SS2/21-10.1"
+    ],
+    "bsi_grundschutz": [
+      "CON.3",
+      "DER.4"
+    ],
+    "anssi": [
+      "Hygiene.30",
+      "SecNumCloud.18.3"
+    ],
+    "osfi_b13": [
+      "B-13.2.6"
+    ],
+    "finma_circular": [
+      "IV.E(89)",
+      "IV.E(90)",
+      "IV.E(91)"
+    ],
+    "gdpr": [
+      "Art.32(1)(c)"
+    ],
+    "dora": [
+      "Art.12(2)",
+      "Art.12(5)"
+    ],
+    "bio2": [
+      "5.29",
+      "8.13",
+      "8.14"
+    ],
+    "rbi_csf": [
+      "ITGRCA.29"
+    ],
+    "fisc": [
+      "FISC.F5",
+      "FISC.O5"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.3"
+    ],
+    "hkma_tme1": [
+      "TME1.6.2",
+      "TME1.6.4"
+    ],
+    "mlps_2": [
+      "8.1.4.9"
+    ],
+    "dnb_good_practice": [
+      "DNB.11.3"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-14"
+    ],
+    "cbuae": [
+      "CR-13"
+    ],
+    "nca_ecc": [
+      "2-9",
+      "3-1",
+      "3-2"
+    ],
+    "qatar_nia": [
+      "BC"
+    ],
+    "uae_ia": [
+      "T12",
+      "T7"
+    ],
+    "bog_cisd": [
+      "CISD-BCM",
+      "CISD-XII"
+    ],
+    "bom_ctrm": [
+      "5.2"
+    ],
+    "cbe_csf": [
+      "OVM-2"
+    ],
+    "cbn_csf": [
+      "Part3.7"
+    ],
+    "sa_js2": [
+      "JS2-7.5"
+    ],
+    "bot_cyber": [
+      "Ch4.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.RR",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.7.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.5.2"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(7)(i)",
+      "§164.308(a)(7)(ii)(A)",
+      "§164.308(a)(7)(ii)(B)",
+      "§164.310(d)(2)(iv)"
+    ],
+    "iosco_cyber": [
+      "PFMI-17",
+      "RR-2"
+    ],
+    "nydfs_500": [
+      "500.16"
+    ],
+    "sebi_cscrf": [
+      "BCP-DR",
+      "RC.RP"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 11"
+    ],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 8"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.8.1",
+      "SYSC 13.8.2"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(c)"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "09.d",
+      "12.b"
+    ],
+    "iso_27799": [
+      "12.3",
+      "17.2",
+      "17.3"
+    ],
+    "lloyds_ms": [
+      "MS8.6"
+    ],
+    "naic_ds": [
+      "4F-b"
+    ],
+    "nhs_dspt": [
+      "NDG-7.1",
+      "NDG-7.2"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "DR.266-BCP",
+      "EIOPA-ICT-4.10"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "BCR-08"
+    ],
+    "csa_aicm": [
+      "BCR-08"
+    ],
+    "ccss_v9": [
+      "1.03.4"
+    ],
+    "mica": [
+      "Art.68(5)",
+      "Art.62(6)"
+    ],
+    "basel_sco60": [
+      "SCO60.63"
+    ],
+    "bssc": [],
+    "sec_custody_digital": [
+      "SEC-CD-06",
+      "SEC-CD-08",
+      "SEC-CD-12"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1070",
+      "name": "Indicator Removal",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites with independently-maintained log archives preserve forensic evidence when adversaries remove indicators from primary storage, enabling investigation from unaffected backup copies."
+    },
+    {
+      "id": "T1119",
+      "name": "Automated Collection",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites maintain independent copies of data that adversaries target with automated collection, ensuring organizational data survives even if primary stores are compromised."
+    },
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites provide offline or immutable data copies that are immune to ransomware encryption affecting the primary environment, enabling data restoration without paying ransom demands."
+    },
+    {
+      "id": "T1565",
+      "name": "Data Manipulation",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage with independently-verified data copies provides clean recovery baselines when adversaries manipulate data at the primary site, enabling integrity restoration from untampered copies."
+    },
+    {
+      "id": "T1070.001",
+      "name": "Clear Windows Event Logs",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites with replicated Windows Event Log archives preserve security audit evidence when adversaries clear event logs at the primary location to conceal attack activity."
+    },
+    {
+      "id": "T1070.002",
+      "name": "Clear Linux or Mac System Logs",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites with replicated syslog archives preserve Linux and macOS system logs when adversaries clear log files at the primary location to remove forensic evidence."
+    },
+    {
+      "id": "T1070.008",
+      "name": "Clear Mailbox Data",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage sites with email archive replication preserve mailbox audit data when adversaries clear mailbox content at the primary site to eliminate evidence of email-based operations."
+    },
+    {
+      "id": "T1565.001",
+      "name": "Stored Data Manipulation",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Alternate storage with independently-hashed data copies enables detection and recovery from stored data manipulation, since tampered primary data can be compared against clean alternate-site copies."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "corrective"
+}

@@ -1,0 +1,244 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AU-07",
+  "name": "Audit Reduction And Report Generation",
+  "family": "AU",
+  "family_name": "Audit and Accountability",
+  "control_class": "Technical",
+  "description": "The information system provides an audit reduction and report generation capability.",
+  "supplemental_guidance": "Audit reduction, review, and reporting tools support after-the-fact investigations of security incidents without altering original audit records.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 176,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AU-07",
+      "name": "Audit Reduction And Report Generation",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AU-07",
+      "name": "Audit Record Reduction and Report Generation",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Audit Reduction and Report Generation' Control text changes to include 'implement' Minor additions to discussion"
+    }
+  },
+  "iso17799": [
+    "10.10.3"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.5",
+      "A.8.15"
+    ],
+    "iso_27002_2022": [
+      "8.15"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 8"
+    ],
+    "soc2_tsc": [
+      "CC7.2",
+      "CC7.3"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.6.2.8"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "OPS.1.1.5"
+    ],
+    "anssi": [
+      "Hygiene.29",
+      "SecNumCloud.13.7"
+    ],
+    "osfi_b13": [
+      "B-13.3.3"
+    ],
+    "finma_circular": [
+      "IV.C(66)",
+      "IV.C(67)"
+    ],
+    "gdpr": [
+      "Art.30(1)",
+      "Art.5(2)"
+    ],
+    "dora": [
+      "Art.10(1)"
+    ],
+    "bio2": [
+      "8.15"
+    ],
+    "rbi_csf": [
+      "Annex1.16",
+      "ITGRCA.15"
+    ],
+    "fisc": [
+      "FISC.O11"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.20"
+    ],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.5.2"
+    ],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-12"
+    ],
+    "cbuae": [
+      "CR-3"
+    ],
+    "nca_ecc": [
+      "2-12"
+    ],
+    "qatar_nia": [
+      "IM",
+      "OS"
+    ],
+    "uae_ia": [
+      "T7"
+    ],
+    "bog_cisd": [
+      "CISD-VII"
+    ],
+    "bom_ctrm": [
+      "4.2"
+    ],
+    "cbe_csf": [
+      "CD-1"
+    ],
+    "cbn_csf": [
+      "Part3.5"
+    ],
+    "sa_js2": [
+      "JS2-7.3"
+    ],
+    "bcbs_239": [
+      "Principle 7",
+      "Principle 9"
+    ],
+    "bot_cyber": [
+      "Ch3.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.DE"
+    ],
+    "eba_ict": [
+      "3.4.5"
+    ],
+    "ecb_croe": [
+      "CROE.2.4"
+    ],
+    "ffiec_is": [
+      "III.B",
+      "IV.A.4"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(ii)(D)",
+      "§164.312(b)"
+    ],
+    "iosco_cyber": [
+      "DET-1"
+    ],
+    "nydfs_500": [
+      "500.6"
+    ],
+    "sebi_cscrf": [
+      "DE.AU"
+    ],
+    "cmmc_2": [
+      "AU"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FAU"
+    ],
+    "isae_3402": [
+      "Clause 10"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.7.5"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(e)"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "09.g"
+    ],
+    "iso_27799": [
+      "12.4"
+    ],
+    "lloyds_ms": [
+      "MS8.12"
+    ],
+    "naic_ds": [
+      "4-audit",
+      "5"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P-IT.2"
+    ],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": [
+      "SEC-CD-15"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

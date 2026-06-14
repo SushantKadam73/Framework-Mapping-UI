@@ -1,0 +1,323 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-20",
+  "name": "Secure Name / Address Resolution Service (Authoritative Source)",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "The information system that provides name/address resolution service provides additional data origin and integrity artifacts along with the authoritative data it returns in response to resolution queries.",
+  "supplemental_guidance": "This control enables remote clients to obtain origin authentication and integrity verification assurances for the name/address resolution information obtained through the service. A domain name system (DNS) server is an example of an information system that provides name/address resolution service; digital signatures and cryptographic keys are examples of additional artifacts; and DNS resource records are examples of authoritative data. NIST Special Publication 800-81 provides guidance on secure domain name system deployment.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 80,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-20",
+      "name": "Secure Name / Address Resolution Service (Authoritative Source)",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-20",
+      "name": "Secure Name/Address Resolution Service (Authoritative Source)",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "None."
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 4.9",
+      "CIS 8.6",
+      "CIS 9.2"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.23",
+      "SecNumCloud.14.1"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.C(62)"
+    ],
+    "gdpr": [
+      "Art.32(1)(a)"
+    ],
+    "dora": [
+      "Art.9(4)(a)"
+    ],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.4"
+    ],
+    "fisc": [
+      "FISC.T3"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.18.4"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-8"
+    ],
+    "cbuae": [
+      "CR-7"
+    ],
+    "nca_ecc": [
+      "2-5"
+    ],
+    "qatar_nia": [
+      "CS"
+    ],
+    "sama_csf": [
+      "3.3"
+    ],
+    "uae_ia": [
+      "T8"
+    ],
+    "bog_cisd": [
+      "CISD-VI"
+    ],
+    "bom_ctrm": [
+      "3.2"
+    ],
+    "cbe_csf": [
+      "CTO-6"
+    ],
+    "cbn_csf": [
+      "Part3.3"
+    ],
+    "sa_js2": [
+      "JS2-7.2"
+    ],
+    "bot_cyber": [
+      "Ch2.4"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.5"
+    ],
+    "ffiec_is": [
+      "II.C.6"
+    ],
+    "sebi_cscrf": [
+      "PR.NS"
+    ],
+    "cmmc_2": [
+      "SC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "09.e"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.9"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.6"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [
+      "NOS-04"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1071",
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "DNSSEC-enabled authoritative name resolution provides data origin authentication and integrity verification for DNS responses, preventing adversaries from exploiting DNS for C2 through spoofed resolution."
+    },
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure name resolution with DNSSEC prevents adversaries from redirecting phishing links through DNS spoofing, ensuring users reach legitimate destinations rather than adversary-controlled infrastructure."
+    },
+    {
+      "id": "T1568",
+      "name": "Dynamic Resolution",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Authoritative name resolution with integrity verification disrupts dynamic resolution techniques by preventing adversaries from spoofing DNS responses that redirect C2 communications to dynamically generated domains."
+    },
+    {
+      "id": "T1598",
+      "name": "Phishing for Information",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure DNS resolution ensures that phishing reconnaissance links resolve to legitimate destinations, preventing DNS-level manipulation that could redirect victims to adversary-controlled credential harvesting sites."
+    },
+    {
+      "id": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "DNSSEC verification of domain names used in web protocol C2 ensures adversaries cannot redirect HTTP/HTTPS C2 traffic through DNS spoofing of web-based command-and-control domains."
+    },
+    {
+      "id": "T1071.002",
+      "name": "File Transfer Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure authoritative name resolution prevents adversaries from redirecting file transfer protocol connections through DNS manipulation, ensuring FTP-based C2 reaches only legitimate destinations."
+    },
+    {
+      "id": "T1071.003",
+      "name": "Mail Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "DNSSEC-protected MX record resolution ensures mail server addresses cannot be spoofed through DNS manipulation, preventing adversaries from redirecting email-based C2 traffic through forged mail protocol destination records."
+    },
+    {
+      "id": "T1071.004",
+      "name": "DNS",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Authoritative DNS with origin authentication and integrity artifacts directly counters DNS-based C2 channels by enabling detection of forged DNS responses used to encode command-and-control data."
+    },
+    {
+      "id": "T1553.004",
+      "name": "Install Root Certificate",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure name resolution prevents adversaries from redirecting certificate validation traffic through DNS manipulation, ensuring that certificate revocation checks and OCSP queries reach legitimate authorities."
+    },
+    {
+      "id": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "DNSSEC-protected name resolution ensures that URLs in spearphishing attachments resolve to actual destinations, preventing DNS-level redirection to adversary infrastructure hosting malicious payloads."
+    },
+    {
+      "id": "T1566.002",
+      "name": "Spearphishing Link",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure authoritative DNS prevents adversaries from hijacking spearphishing link resolution through DNS cache poisoning or spoofing, ensuring links resolve to their true destinations for security evaluation."
+    },
+    {
+      "id": "T1568.002",
+      "name": "Domain Generation Algorithms",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Authoritative name resolution with integrity verification makes domain generation algorithm-based C2 unreliable, as DNSSEC-enabled resolvers reject forged responses for adversary-registered DGA domains."
+    },
+    {
+      "id": "T1598.002",
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "DNSSEC-protected name resolution ensures that callback URLs in reconnaissance-focused phishing attachments resolve accurately, preventing DNS-level misdirection of information gathering attempts."
+    },
+    {
+      "id": "T1598.003",
+      "name": "Spearphishing Link",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure DNS resolution prevents adversary manipulation of link destinations in reconnaissance phishing, ensuring that targeted URLs resolve to legitimate sites for proper security evaluation."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

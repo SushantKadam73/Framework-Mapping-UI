@@ -1,0 +1,3158 @@
+{
+  "extracted_at": "2026-01-23T21:16:47Z",
+  "source": "https://www.opensecurityarchitecture.org",
+  "nist_version": "800-53 Rev 5",
+  "total_controls": 315,
+  "controls": [
+    {
+      "id": "AC-01",
+      "name": "Access Control Policies and Procedures",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-01.json"
+    },
+    {
+      "id": "AC-02",
+      "name": "Account Management",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-02.json"
+    },
+    {
+      "id": "AC-03",
+      "name": "Access Enforcement",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-03.json"
+    },
+    {
+      "id": "AC-04",
+      "name": "Information Flow Enforcement",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-04.json"
+    },
+    {
+      "id": "AC-05",
+      "name": "Separation Of Duties",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-05.json"
+    },
+    {
+      "id": "AC-06",
+      "name": "Least Privilege",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-06.json"
+    },
+    {
+      "id": "AC-07",
+      "name": "Unsuccessful Login Attempts",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-07.json"
+    },
+    {
+      "id": "AC-08",
+      "name": "System Use Notification",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-08.json"
+    },
+    {
+      "id": "AC-09",
+      "name": "Previous Logon Notification",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-09.json"
+    },
+    {
+      "id": "AC-10",
+      "name": "Concurrent Session Control",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-10.json"
+    },
+    {
+      "id": "AC-11",
+      "name": "Session Lock",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-11.json"
+    },
+    {
+      "id": "AC-12",
+      "name": "Session Termination",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-12.json"
+    },
+    {
+      "id": "AC-13",
+      "name": "Supervision And Review -- Access Control ",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-13.json"
+    },
+    {
+      "id": "AC-14",
+      "name": "Permitted Actions Without Identification Or Authentication",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-14.json"
+    },
+    {
+      "id": "AC-15",
+      "name": "Automated Marking",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-15.json"
+    },
+    {
+      "id": "AC-16",
+      "name": "Automated Labeling",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-16.json"
+    },
+    {
+      "id": "AC-17",
+      "name": "Remote Access",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-17.json"
+    },
+    {
+      "id": "AC-18",
+      "name": "Wireless Access Restrictions",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-18.json"
+    },
+    {
+      "id": "AC-19",
+      "name": "Access Control For Portable And Mobile Devices",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-19.json"
+    },
+    {
+      "id": "AC-20",
+      "name": "Use Of External Information Systems",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-20.json"
+    },
+    {
+      "id": "AC-21",
+      "name": "Information Sharing",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-21.json"
+    },
+    {
+      "id": "AC-22",
+      "name": "Publicly Accessible Content",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AC-22.json"
+    },
+    {
+      "id": "AC-23",
+      "name": "Data Mining Protection",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AC-23.json"
+    },
+    {
+      "id": "AC-24",
+      "name": "Access Control Decisions",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AC-24.json"
+    },
+    {
+      "id": "AC-25",
+      "name": "Reference Monitor",
+      "family": "AC",
+      "family_name": "Access Control",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AC-25.json"
+    },
+    {
+      "id": "AT-01",
+      "name": "Security Awareness And Training Policy And Procedures",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AT-01.json"
+    },
+    {
+      "id": "AT-02",
+      "name": "Security Awareness",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AT-02.json"
+    },
+    {
+      "id": "AT-03",
+      "name": "Security Training",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AT-03.json"
+    },
+    {
+      "id": "AT-04",
+      "name": "Security Training Records",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AT-04.json"
+    },
+    {
+      "id": "AT-05",
+      "name": "Contacts With Security Groups And Associations",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AT-05.json"
+    },
+    {
+      "id": "AT-06",
+      "name": "Training Feedback",
+      "family": "AT",
+      "family_name": "Awareness and Training",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AT-06.json"
+    },
+    {
+      "id": "AU-01",
+      "name": "Audit And Accountability Policy And Procedures",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-01.json"
+    },
+    {
+      "id": "AU-02",
+      "name": "Auditable Events",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-02.json"
+    },
+    {
+      "id": "AU-03",
+      "name": "Content Of Audit Records",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-03.json"
+    },
+    {
+      "id": "AU-04",
+      "name": "Audit Storage Capacity",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-04.json"
+    },
+    {
+      "id": "AU-05",
+      "name": "Response To Audit Processing Failures",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-05.json"
+    },
+    {
+      "id": "AU-06",
+      "name": "Audit Monitoring, Analysis, And Reporting",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-06.json"
+    },
+    {
+      "id": "AU-07",
+      "name": "Audit Reduction And Report Generation",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-07.json"
+    },
+    {
+      "id": "AU-08",
+      "name": "Time Stamps",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-08.json"
+    },
+    {
+      "id": "AU-09",
+      "name": "Protection Of Audit Information",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-09.json"
+    },
+    {
+      "id": "AU-10",
+      "name": "Non-Repudiation",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-10.json"
+    },
+    {
+      "id": "AU-11",
+      "name": "Audit Record Retention",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-11.json"
+    },
+    {
+      "id": "AU-12",
+      "name": "Audit Record Generation",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "AU-12.json"
+    },
+    {
+      "id": "AU-13",
+      "name": "Monitoring for Information Disclosure",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AU-13.json"
+    },
+    {
+      "id": "AU-14",
+      "name": "Session Audit",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AU-14.json"
+    },
+    {
+      "id": "AU-15",
+      "name": "Alternate Audit Logging Capability",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AU-15.json"
+    },
+    {
+      "id": "AU-16",
+      "name": "Cross-Organizational Audit Logging",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "AU-16.json"
+    },
+    {
+      "id": "CA-01",
+      "name": "Certification, Accreditation, And Security Assessment Policies And Procedures",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-01.json"
+    },
+    {
+      "id": "CA-02",
+      "name": "Security Assessments",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-02.json"
+    },
+    {
+      "id": "CA-03",
+      "name": "Information System Connections",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-03.json"
+    },
+    {
+      "id": "CA-04",
+      "name": "Security Certification",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-04.json"
+    },
+    {
+      "id": "CA-05",
+      "name": "Plan Of Action And Milestones",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-05.json"
+    },
+    {
+      "id": "CA-06",
+      "name": "Security Accreditation",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-06.json"
+    },
+    {
+      "id": "CA-07",
+      "name": "Continuous Monitoring",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-07.json"
+    },
+    {
+      "id": "CA-08",
+      "name": "Penetration Testing",
+      "family": "CA",
+      "family_name": "Security Assessment and Authorization",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "CA-08.json"
+    },
+    {
+      "id": "CA-09",
+      "name": "Internal System Connections",
+      "family": "CA",
+      "family_name": "Assessment, Authorization, and Monitoring",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CA-09.json"
+    },
+    {
+      "id": "CM-01",
+      "name": "Configuration Management Policy And Procedures",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-01.json"
+    },
+    {
+      "id": "CM-02",
+      "name": "Baseline Configuration",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-02.json"
+    },
+    {
+      "id": "CM-03",
+      "name": "Configuration Change Control",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-03.json"
+    },
+    {
+      "id": "CM-04",
+      "name": "Monitoring Configuration Changes",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-04.json"
+    },
+    {
+      "id": "CM-05",
+      "name": "Access Restrictions For Change",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-05.json"
+    },
+    {
+      "id": "CM-06",
+      "name": "Configuration Settings",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-06.json"
+    },
+    {
+      "id": "CM-07",
+      "name": "Least Functionality",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-07.json"
+    },
+    {
+      "id": "CM-08",
+      "name": "Information System Component Inventory",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-08.json"
+    },
+    {
+      "id": "CM-09",
+      "name": "Configuration Management Plan",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-09.json"
+    },
+    {
+      "id": "CM-10",
+      "name": "Software Usage Restrictions",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-10.json"
+    },
+    {
+      "id": "CM-11",
+      "name": "User-Installed Software",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-11.json"
+    },
+    {
+      "id": "CM-12",
+      "name": "Information Location",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CM-12.json"
+    },
+    {
+      "id": "CM-13",
+      "name": "Data Action Mapping",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "CM-13.json"
+    },
+    {
+      "id": "CM-14",
+      "name": "Signed Components",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "CM-14.json"
+    },
+    {
+      "id": "CP-01",
+      "name": "Contingency Planning Policy And Procedures",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-01.json"
+    },
+    {
+      "id": "CP-02",
+      "name": "Contingency Plan",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-02.json"
+    },
+    {
+      "id": "CP-03",
+      "name": "Contingency Training",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-03.json"
+    },
+    {
+      "id": "CP-04",
+      "name": "Contingency Plan Testing And Exercises",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-04.json"
+    },
+    {
+      "id": "CP-05",
+      "name": "Contingency Plan Update",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-05.json"
+    },
+    {
+      "id": "CP-06",
+      "name": "Alternate Storage Site",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-06.json"
+    },
+    {
+      "id": "CP-07",
+      "name": "Alternate Processing Site",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-07.json"
+    },
+    {
+      "id": "CP-08",
+      "name": "Telecommunications Services",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-08.json"
+    },
+    {
+      "id": "CP-09",
+      "name": "Information System Backup",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-09.json"
+    },
+    {
+      "id": "CP-10",
+      "name": "Information System Recovery And Reconstitution",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "CP-10.json"
+    },
+    {
+      "id": "CP-11",
+      "name": "Alternate Communications Protocols",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "CP-11.json"
+    },
+    {
+      "id": "CP-12",
+      "name": "Safe Mode",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "CP-12.json"
+    },
+    {
+      "id": "CP-13",
+      "name": "Alternative Security Mechanisms",
+      "family": "CP",
+      "family_name": "Contingency Planning",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "CP-13.json"
+    },
+    {
+      "id": "IA-01",
+      "name": "Identification And Authentication Policy And Procedures",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-01.json"
+    },
+    {
+      "id": "IA-02",
+      "name": "User Identification And Authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-02.json"
+    },
+    {
+      "id": "IA-03",
+      "name": "Device Identification And Authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-03.json"
+    },
+    {
+      "id": "IA-04",
+      "name": "Identifier Management",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-04.json"
+    },
+    {
+      "id": "IA-05",
+      "name": "Authenticator Management",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-05.json"
+    },
+    {
+      "id": "IA-06",
+      "name": "Authenticator Feedback",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-06.json"
+    },
+    {
+      "id": "IA-07",
+      "name": "Cryptographic Module Authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-07.json"
+    },
+    {
+      "id": "IA-08",
+      "name": "Identification and Authentication (Non-Organizational Users)",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-08.json"
+    },
+    {
+      "id": "IA-09",
+      "name": "Service Identification and Authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "IA-09.json"
+    },
+    {
+      "id": "IA-10",
+      "name": "Adaptive Authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "IA-10.json"
+    },
+    {
+      "id": "IA-11",
+      "name": "Re-authentication",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "IA-11.json"
+    },
+    {
+      "id": "IA-12",
+      "name": "Identity Proofing",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IA-12.json"
+    },
+    {
+      "id": "IR-01",
+      "name": "Incident Response Policy And Procedures",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-01.json"
+    },
+    {
+      "id": "IR-02",
+      "name": "Incident Response Training",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-02.json"
+    },
+    {
+      "id": "IR-03",
+      "name": "Incident Response Testing And Exercises",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-03.json"
+    },
+    {
+      "id": "IR-04",
+      "name": "Incident Handling",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-04.json"
+    },
+    {
+      "id": "IR-05",
+      "name": "Incident Monitoring",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-05.json"
+    },
+    {
+      "id": "IR-06",
+      "name": "Incident Reporting",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-06.json"
+    },
+    {
+      "id": "IR-07",
+      "name": "Incident Response Assistance",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-07.json"
+    },
+    {
+      "id": "IR-08",
+      "name": "Incident Response Plan",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "IR-08.json"
+    },
+    {
+      "id": "IR-09",
+      "name": "Information Spillage Response",
+      "family": "IR",
+      "family_name": "Incident Response",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "IR-09.json"
+    },
+    {
+      "id": "MA-01",
+      "name": "System Maintenance Policy And Procedures",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-01.json"
+    },
+    {
+      "id": "MA-02",
+      "name": "Controlled Maintenance",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-02.json"
+    },
+    {
+      "id": "MA-03",
+      "name": "Maintenance Tools",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-03.json"
+    },
+    {
+      "id": "MA-04",
+      "name": "Remote Maintenance",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-04.json"
+    },
+    {
+      "id": "MA-05",
+      "name": "Maintenance Personnel",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-05.json"
+    },
+    {
+      "id": "MA-06",
+      "name": "Timely Maintenance",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MA-06.json"
+    },
+    {
+      "id": "MA-07",
+      "name": "Field Maintenance",
+      "family": "MA",
+      "family_name": "Maintenance",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "MA-07.json"
+    },
+    {
+      "id": "MP-01",
+      "name": "Media Protection Policy And Procedures",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-01.json"
+    },
+    {
+      "id": "MP-02",
+      "name": "Media Access",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-02.json"
+    },
+    {
+      "id": "MP-03",
+      "name": "Media Labeling",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-03.json"
+    },
+    {
+      "id": "MP-04",
+      "name": "Media Storage",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-04.json"
+    },
+    {
+      "id": "MP-05",
+      "name": "Media Transport",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-05.json"
+    },
+    {
+      "id": "MP-06",
+      "name": "Media Sanitization And Disposal",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-06.json"
+    },
+    {
+      "id": "MP-07",
+      "name": "Media Use",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "MP-07.json"
+    },
+    {
+      "id": "MP-08",
+      "name": "Media Downgrading",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "MP-08.json"
+    },
+    {
+      "id": "PE-01",
+      "name": "Physical And Environmental Protection Policy And Procedures",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-01.json"
+    },
+    {
+      "id": "PE-02",
+      "name": "Physical Access Authorizations",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-02.json"
+    },
+    {
+      "id": "PE-03",
+      "name": "Physical Access Control",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-03.json"
+    },
+    {
+      "id": "PE-04",
+      "name": "Access Control For Transmission Medium",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-04.json"
+    },
+    {
+      "id": "PE-05",
+      "name": "Access Control For Display Medium",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-05.json"
+    },
+    {
+      "id": "PE-06",
+      "name": "Monitoring Physical Access",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-06.json"
+    },
+    {
+      "id": "PE-07",
+      "name": "Visitor Control",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-07.json"
+    },
+    {
+      "id": "PE-08",
+      "name": "Access Records",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-08.json"
+    },
+    {
+      "id": "PE-09",
+      "name": "Power Equipment And Power Cabling",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-09.json"
+    },
+    {
+      "id": "PE-10",
+      "name": "Emergency Shutoff",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-10.json"
+    },
+    {
+      "id": "PE-11",
+      "name": "Emergency Power",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-11.json"
+    },
+    {
+      "id": "PE-12",
+      "name": "Emergency Lighting",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-12.json"
+    },
+    {
+      "id": "PE-13",
+      "name": "Fire Protection",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-13.json"
+    },
+    {
+      "id": "PE-14",
+      "name": "Temperature And Humidity Controls",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-14.json"
+    },
+    {
+      "id": "PE-15",
+      "name": "Water Damage Protection",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-15.json"
+    },
+    {
+      "id": "PE-16",
+      "name": "Delivery And Removal",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-16.json"
+    },
+    {
+      "id": "PE-17",
+      "name": "Alternate Work Site",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-17.json"
+    },
+    {
+      "id": "PE-18",
+      "name": "Location Of Information System Components",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-18.json"
+    },
+    {
+      "id": "PE-19",
+      "name": "Information Leakage",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PE-19.json"
+    },
+    {
+      "id": "PE-20",
+      "name": "Asset Monitoring and Tracking",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PE-20.json"
+    },
+    {
+      "id": "PE-21",
+      "name": "Electromagnetic Pulse Protection",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PE-21.json"
+    },
+    {
+      "id": "PE-22",
+      "name": "Component Marking",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PE-22.json"
+    },
+    {
+      "id": "PE-23",
+      "name": "Facility Location",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PE-23.json"
+    },
+    {
+      "id": "PL-01",
+      "name": "Security Planning Policy And Procedures",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-01.json"
+    },
+    {
+      "id": "PL-02",
+      "name": "System Security Plan",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-02.json"
+    },
+    {
+      "id": "PL-03",
+      "name": "System Security Plan Update",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-03.json"
+    },
+    {
+      "id": "PL-04",
+      "name": "Rules Of Behavior",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-04.json"
+    },
+    {
+      "id": "PL-05",
+      "name": "Privacy Impact Assessment",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-05.json"
+    },
+    {
+      "id": "PL-06",
+      "name": "Security-Related Activity Planning",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-06.json"
+    },
+    {
+      "id": "PL-07",
+      "name": "Concept of Operations",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PL-07.json"
+    },
+    {
+      "id": "PL-08",
+      "name": "Security and Privacy Architectures",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-08.json"
+    },
+    {
+      "id": "PL-09",
+      "name": "Central Management",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PL-09.json"
+    },
+    {
+      "id": "PL-10",
+      "name": "Baseline Selection",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-10.json"
+    },
+    {
+      "id": "PL-11",
+      "name": "Baseline Tailoring",
+      "family": "PL",
+      "family_name": "Planning",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PL-11.json"
+    },
+    {
+      "id": "PM-01",
+      "name": "Information Security Program Plan",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-01.json"
+    },
+    {
+      "id": "PM-02",
+      "name": "Information Security Program Leadership Role",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-02.json"
+    },
+    {
+      "id": "PM-03",
+      "name": "Information Security and Privacy Resources",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-03.json"
+    },
+    {
+      "id": "PM-04",
+      "name": "Plan of Action and Milestones Process",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-04.json"
+    },
+    {
+      "id": "PM-05",
+      "name": "System Inventory",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-05.json"
+    },
+    {
+      "id": "PM-06",
+      "name": "Measures of Performance",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-06.json"
+    },
+    {
+      "id": "PM-07",
+      "name": "Enterprise Architecture",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-07.json"
+    },
+    {
+      "id": "PM-08",
+      "name": "Critical Infrastructure Plan",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-08.json"
+    },
+    {
+      "id": "PM-09",
+      "name": "Risk Management Strategy",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-09.json"
+    },
+    {
+      "id": "PM-10",
+      "name": "Authorization Process",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-10.json"
+    },
+    {
+      "id": "PM-11",
+      "name": "Mission and Business Process Definition",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-11.json"
+    },
+    {
+      "id": "PM-12",
+      "name": "Insider Threat Program",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-12.json"
+    },
+    {
+      "id": "PM-13",
+      "name": "Security and Privacy Workforce",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-13.json"
+    },
+    {
+      "id": "PM-14",
+      "name": "Testing, Training, and Monitoring",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-14.json"
+    },
+    {
+      "id": "PM-15",
+      "name": "Security and Privacy Groups and Associations",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-15.json"
+    },
+    {
+      "id": "PM-16",
+      "name": "Threat Awareness Program",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-16.json"
+    },
+    {
+      "id": "PM-17",
+      "name": "Protecting Controlled Unclassified Information on External Systems",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-17.json"
+    },
+    {
+      "id": "PM-18",
+      "name": "Privacy Program Plan",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-18.json"
+    },
+    {
+      "id": "PM-19",
+      "name": "Privacy Program Leadership Role",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-19.json"
+    },
+    {
+      "id": "PM-20",
+      "name": "Dissemination of Privacy Program Information",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-20.json"
+    },
+    {
+      "id": "PM-21",
+      "name": "Accounting of Disclosures",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-21.json"
+    },
+    {
+      "id": "PM-22",
+      "name": "Personally Identifiable Information Quality Management",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-22.json"
+    },
+    {
+      "id": "PM-23",
+      "name": "Data Governance Body",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-23.json"
+    },
+    {
+      "id": "PM-24",
+      "name": "Data Integrity Board",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-24.json"
+    },
+    {
+      "id": "PM-25",
+      "name": "Minimization of Personally Identifiable Information Used in Testing, Training, and Research",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-25.json"
+    },
+    {
+      "id": "PM-26",
+      "name": "Complaint Management",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-26.json"
+    },
+    {
+      "id": "PM-27",
+      "name": "Privacy Reporting",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-27.json"
+    },
+    {
+      "id": "PM-28",
+      "name": "Risk Framing",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-28.json"
+    },
+    {
+      "id": "PM-29",
+      "name": "Risk Management Program Leadership Roles",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-29.json"
+    },
+    {
+      "id": "PM-30",
+      "name": "Supply Chain Risk Management Strategy",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-30.json"
+    },
+    {
+      "id": "PM-31",
+      "name": "Continuous Monitoring Strategy",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-31.json"
+    },
+    {
+      "id": "PM-32",
+      "name": "Purposing",
+      "family": "PM",
+      "family_name": "Program Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PM-32.json"
+    },
+    {
+      "id": "PS-01",
+      "name": "Personnel Security Policy And Procedures",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-01.json"
+    },
+    {
+      "id": "PS-02",
+      "name": "Position Categorization",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-02.json"
+    },
+    {
+      "id": "PS-03",
+      "name": "Personnel Screening",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-03.json"
+    },
+    {
+      "id": "PS-04",
+      "name": "Personnel Termination",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-04.json"
+    },
+    {
+      "id": "PS-05",
+      "name": "Personnel Transfer",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-05.json"
+    },
+    {
+      "id": "PS-06",
+      "name": "Access Agreements",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-06.json"
+    },
+    {
+      "id": "PS-07",
+      "name": "Third-Party Personnel Security",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-07.json"
+    },
+    {
+      "id": "PS-08",
+      "name": "Personnel Sanctions",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-08.json"
+    },
+    {
+      "id": "PS-09",
+      "name": "Position Descriptions",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "PS-09.json"
+    },
+    {
+      "id": "PT-01",
+      "name": "Policy and Procedures",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-01-policy-and-procedures.json"
+    },
+    {
+      "id": "PT-02",
+      "name": "Authority to Process Personally Identifiable Information",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-02-authority-to-process-personally-identifiable-information.json"
+    },
+    {
+      "id": "PT-03",
+      "name": "Personally Identifiable Information Processing Purposes",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-03-personally-identifiable-information-processing-purposes.json"
+    },
+    {
+      "id": "PT-04",
+      "name": "Consent",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-04-consent.json"
+    },
+    {
+      "id": "PT-05",
+      "name": "Privacy Notice",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-05-privacy-notice.json"
+    },
+    {
+      "id": "PT-06",
+      "name": "System of Records Notice",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-06-system-of-records-notice.json"
+    },
+    {
+      "id": "PT-07",
+      "name": "Specific Categories of Personally Identifiable Information",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-07-specific-categories-of-personally-identifiable-information.json"
+    },
+    {
+      "id": "PT-08",
+      "name": "Computer Matching Requirements",
+      "family": "PT",
+      "family_name": "Personally Identifiable Information Processing and Transparency",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "PT-08-computer-matching-requirements.json"
+    },
+    {
+      "id": "RA-01",
+      "name": "Risk Assessment Policy And Procedures",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-01.json"
+    },
+    {
+      "id": "RA-02",
+      "name": "Security Categorization",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-02.json"
+    },
+    {
+      "id": "RA-03",
+      "name": "Risk Assessment",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-03.json"
+    },
+    {
+      "id": "RA-04",
+      "name": "Risk Assessment Update",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-04.json"
+    },
+    {
+      "id": "RA-05",
+      "name": "Vulnerability Scanning",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-05.json"
+    },
+    {
+      "id": "RA-06",
+      "name": "Technical Surveillance Countermeasures Survey",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "RA-06.json"
+    },
+    {
+      "id": "RA-07",
+      "name": "Risk Response",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-07.json"
+    },
+    {
+      "id": "RA-08",
+      "name": "Privacy Impact Assessments",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "RA-08.json"
+    },
+    {
+      "id": "RA-09",
+      "name": "Criticality Analysis",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "RA-09.json"
+    },
+    {
+      "id": "RA-10",
+      "name": "Threat Hunting",
+      "family": "RA",
+      "family_name": "Risk Assessment",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "RA-10.json"
+    },
+    {
+      "id": "SA-01",
+      "name": "System And Services Acquisition Policy And Procedures",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-01.json"
+    },
+    {
+      "id": "SA-02",
+      "name": "Allocation Of Resources",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-02.json"
+    },
+    {
+      "id": "SA-03",
+      "name": "Life Cycle Support",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-03.json"
+    },
+    {
+      "id": "SA-04",
+      "name": "Acquisitions",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-04.json"
+    },
+    {
+      "id": "SA-05",
+      "name": "Information System Documentation",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-05.json"
+    },
+    {
+      "id": "SA-06",
+      "name": "Software Usage Restrictions",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-06.json"
+    },
+    {
+      "id": "SA-07",
+      "name": "User Installed Software",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-07.json"
+    },
+    {
+      "id": "SA-08",
+      "name": "Security Engineering Principles",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-08.json"
+    },
+    {
+      "id": "SA-09",
+      "name": "External Information System Services",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-09.json"
+    },
+    {
+      "id": "SA-10",
+      "name": "Developer Configuration Management",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SA-10.json"
+    },
+    {
+      "id": "SA-11",
+      "name": "Developer Security Testing",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SA-11.json"
+    },
+    {
+      "id": "SA-15",
+      "name": "Development Process, Standards, and Tools",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "SA-15.json"
+    },
+    {
+      "id": "SA-16",
+      "name": "Developer-Provided Training",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SA-16.json"
+    },
+    {
+      "id": "SA-17",
+      "name": "Developer Security and Privacy Architecture and Design",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "SA-17.json"
+    },
+    {
+      "id": "SA-20",
+      "name": "Customized Development of Critical Components",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SA-20.json"
+    },
+    {
+      "id": "SA-21",
+      "name": "Developer Screening",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "SA-21.json"
+    },
+    {
+      "id": "SA-22",
+      "name": "Unsupported System Components",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SA-22.json"
+    },
+    {
+      "id": "SA-23",
+      "name": "Specialization",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SA-23.json"
+    },
+    {
+      "id": "SC-01",
+      "name": "System And Communications Protection Policy And Procedures",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-01.json"
+    },
+    {
+      "id": "SC-02",
+      "name": "Application Partitioning",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-02.json"
+    },
+    {
+      "id": "SC-03",
+      "name": "Security Function Isolation",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-03.json"
+    },
+    {
+      "id": "SC-04",
+      "name": "Information Remnance",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-04.json"
+    },
+    {
+      "id": "SC-05",
+      "name": "Denial Of Service Protection",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-05.json"
+    },
+    {
+      "id": "SC-06",
+      "name": "Resource Priority",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-06.json"
+    },
+    {
+      "id": "SC-07",
+      "name": "Boundary Protection",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-07.json"
+    },
+    {
+      "id": "SC-08",
+      "name": "Transmission Integrity",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-08.json"
+    },
+    {
+      "id": "SC-09",
+      "name": "Transmission Confidentiality",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-09.json"
+    },
+    {
+      "id": "SC-10",
+      "name": "Network Disconnect",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-10.json"
+    },
+    {
+      "id": "SC-11",
+      "name": "Trusted Path",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-11.json"
+    },
+    {
+      "id": "SC-12",
+      "name": "Cryptographic Key Establishment And Management",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-12.json"
+    },
+    {
+      "id": "SC-13",
+      "name": "Use Of Cryptography",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-13.json"
+    },
+    {
+      "id": "SC-14",
+      "name": "Public Access Protections",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-14.json"
+    },
+    {
+      "id": "SC-15",
+      "name": "Collaborative Computing",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-15.json"
+    },
+    {
+      "id": "SC-16",
+      "name": "Transmission Of Security Parameters",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-16.json"
+    },
+    {
+      "id": "SC-17",
+      "name": "Public Key Infrastructure Certificates",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-17.json"
+    },
+    {
+      "id": "SC-18",
+      "name": "Mobile Code",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-18.json"
+    },
+    {
+      "id": "SC-19",
+      "name": "Voice Over Internet Protocol",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-19.json"
+    },
+    {
+      "id": "SC-20",
+      "name": "Secure Name / Address Resolution Service (Authoritative Source)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-20.json"
+    },
+    {
+      "id": "SC-21",
+      "name": "Secure Name / Address Resolution Service (Recursive Or Caching Resolver)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-21.json"
+    },
+    {
+      "id": "SC-22",
+      "name": "Architecture And Provisioning For Name / Address Resolution Service",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-22.json"
+    },
+    {
+      "id": "SC-23",
+      "name": "Session Authenticity",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-23.json"
+    },
+    {
+      "id": "SC-24",
+      "name": "Fail in Known State",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "SC-24.json"
+    },
+    {
+      "id": "SC-25",
+      "name": "Thin Nodes",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-25.json"
+    },
+    {
+      "id": "SC-26",
+      "name": "Decoys",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-26.json"
+    },
+    {
+      "id": "SC-27",
+      "name": "Platform-independent Applications",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-27.json"
+    },
+    {
+      "id": "SC-28",
+      "name": "Protection of Information at Rest",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-28.json"
+    },
+    {
+      "id": "SC-29",
+      "name": "Heterogeneity",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-29.json"
+    },
+    {
+      "id": "SC-30",
+      "name": "Concealment and Misdirection",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-30.json"
+    },
+    {
+      "id": "SC-31",
+      "name": "Covert Channel Analysis",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-31.json"
+    },
+    {
+      "id": "SC-32",
+      "name": "System Partitioning",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-32.json"
+    },
+    {
+      "id": "SC-34",
+      "name": "Non-modifiable Executable Programs",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-34.json"
+    },
+    {
+      "id": "SC-35",
+      "name": "External Malicious Code Identification",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-35.json"
+    },
+    {
+      "id": "SC-36",
+      "name": "Distributed Processing and Storage",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-36.json"
+    },
+    {
+      "id": "SC-37",
+      "name": "Out-of-band Channels",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-37.json"
+    },
+    {
+      "id": "SC-38",
+      "name": "Operations Security",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-38.json"
+    },
+    {
+      "id": "SC-39",
+      "name": "Process Isolation",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SC-39.json"
+    },
+    {
+      "id": "SC-40",
+      "name": "Wireless Link Protection",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-40.json"
+    },
+    {
+      "id": "SC-41",
+      "name": "Port and I/O Device Access",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-41.json"
+    },
+    {
+      "id": "SC-42",
+      "name": "Sensor Capability and Data",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-42.json"
+    },
+    {
+      "id": "SC-43",
+      "name": "Usage Restrictions",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-43.json"
+    },
+    {
+      "id": "SC-44",
+      "name": "Detonation Chambers",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-44.json"
+    },
+    {
+      "id": "SC-45",
+      "name": "System Time Synchronization",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-45.json"
+    },
+    {
+      "id": "SC-46",
+      "name": "Cross Domain Policy Enforcement",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-46.json"
+    },
+    {
+      "id": "SC-47",
+      "name": "Alternate Communications Paths",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-47.json"
+    },
+    {
+      "id": "SC-48",
+      "name": "Sensor Relocation",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-48.json"
+    },
+    {
+      "id": "SC-49",
+      "name": "Hardware-enforced Separation and Policy Enforcement",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-49.json"
+    },
+    {
+      "id": "SC-50",
+      "name": "Software-enforced Separation and Policy Enforcement",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-50.json"
+    },
+    {
+      "id": "SC-51",
+      "name": "Hardware-based Protection",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SC-51.json"
+    },
+    {
+      "id": "SI-01",
+      "name": "System And Information Integrity Policy And Procedures",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-01.json"
+    },
+    {
+      "id": "SI-02",
+      "name": "Flaw Remediation",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-02.json"
+    },
+    {
+      "id": "SI-03",
+      "name": "Malicious Code Protection",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-03.json"
+    },
+    {
+      "id": "SI-04",
+      "name": "Information System Monitoring Tools And Techniques",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-04.json"
+    },
+    {
+      "id": "SI-05",
+      "name": "Security Alerts And Advisories",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-05.json"
+    },
+    {
+      "id": "SI-06",
+      "name": "Security Functionality Verification",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-06.json"
+    },
+    {
+      "id": "SI-07",
+      "name": "Software And Information Integrity",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-07.json"
+    },
+    {
+      "id": "SI-08",
+      "name": "Spam Protection",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-08.json"
+    },
+    {
+      "id": "SI-09",
+      "name": "Information Input Restrictions",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-09.json"
+    },
+    {
+      "id": "SI-10",
+      "name": "Information Accuracy, Completeness, Validity, And Authenticity",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-10.json"
+    },
+    {
+      "id": "SI-11",
+      "name": "Error Handling",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-11.json"
+    },
+    {
+      "id": "SI-12",
+      "name": "Information Output Handling And Retention",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-12.json"
+    },
+    {
+      "id": "SI-13",
+      "name": "Predictable Failure Prevention",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-13.json"
+    },
+    {
+      "id": "SI-14",
+      "name": "Non-persistence",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-14.json"
+    },
+    {
+      "id": "SI-15",
+      "name": "Information Output Filtering",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-15.json"
+    },
+    {
+      "id": "SI-16",
+      "name": "Memory Protection",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SI-16.json"
+    },
+    {
+      "id": "SI-17",
+      "name": "Fail-safe Procedures",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-17.json"
+    },
+    {
+      "id": "SI-18",
+      "name": "Personally Identifiable Information Quality Operations",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-18.json"
+    },
+    {
+      "id": "SI-19",
+      "name": "De-identification",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-19.json"
+    },
+    {
+      "id": "SI-20",
+      "name": "Tainting",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-20.json"
+    },
+    {
+      "id": "SI-21",
+      "name": "Information Refresh",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-21.json"
+    },
+    {
+      "id": "SI-22",
+      "name": "Information Diversity",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-22.json"
+    },
+    {
+      "id": "SI-23",
+      "name": "Information Fragmentation",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SI-23.json"
+    },
+    {
+      "id": "SR-01",
+      "name": "Policy and Procedures",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-01-policy-and-procedures.json"
+    },
+    {
+      "id": "SR-02",
+      "name": "Supply Chain Risk Management Plan",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-02-supply-chain-risk-management-plan.json"
+    },
+    {
+      "id": "SR-03",
+      "name": "Supply Chain Controls and Processes",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-03-supply-chain-controls-and-processes.json"
+    },
+    {
+      "id": "SR-04",
+      "name": "Provenance",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SR-04-provenance.json"
+    },
+    {
+      "id": "SR-05",
+      "name": "Acquisition Strategies, Tools, and Methods",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-05-acquisition-strategies-tools-and-methods.json"
+    },
+    {
+      "id": "SR-06",
+      "name": "Supplier Assessments and Reviews",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-06-supplier-assessments-and-reviews.json"
+    },
+    {
+      "id": "SR-07",
+      "name": "Supply Chain Operations Security",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "file": "SR-07-supply-chain-operations-security.json"
+    },
+    {
+      "id": "SR-08",
+      "name": "Notification Agreements",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-08-notification-agreements.json"
+    },
+    {
+      "id": "SR-09",
+      "name": "Tamper Resistance and Detection",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "file": "SR-09-tamper-resistance-and-detection.json"
+    },
+    {
+      "id": "SR-10",
+      "name": "Inspection of Systems or Components",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-10-inspection-of-systems-or-components.json"
+    },
+    {
+      "id": "SR-11",
+      "name": "Component Authenticity",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-11-component-authenticity.json"
+    },
+    {
+      "id": "SR-12",
+      "name": "Component Disposal",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "file": "SR-12-component-disposal.json"
+    }
+  ]
+}

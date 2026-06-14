@@ -1,0 +1,260 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-02",
+  "name": "Application Partitioning",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "The information system separates user functionality (including user interface services) from information system management functionality.",
+  "supplemental_guidance": "The information system physically or logically separates user interface services (e.g., public web pages) from information storage and management services (e.g., database management). Separation may be accomplished through the use of different computers, different central processing units, different instances of the operating system, different network addresses, combinations of these methods, or other methods as appropriate.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 62,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-02",
+      "name": "Application Partitioning",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-02",
+      "name": "Separation of System and User Functionality",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "11.4.5"
+  ],
+  "cobit41": [
+    "AI2.4"
+  ],
+  "pci_dss_v2": [
+    "2.2.1",
+    "1.3.7"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.23",
+      "SecNumCloud.14.1"
+    ],
+    "osfi_b13": [
+      "B-13.2.2",
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.C(62)",
+      "IV.C(63)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)",
+      "Art.5(1)(f)"
+    ],
+    "dora": [
+      "Art.9(4)(a)"
+    ],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.6"
+    ],
+    "fisc": [
+      "FISC.T14",
+      "FISC.T3"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.7.3"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-8"
+    ],
+    "nca_ecc": [
+      "2-3"
+    ],
+    "qatar_nia": [
+      "CS"
+    ],
+    "bog_cisd": [
+      "CISD-VI"
+    ],
+    "bcbs_239": [
+      "Principle 2"
+    ],
+    "bot_cyber": [
+      "Ch2.4"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.5"
+    ],
+    "ffiec_is": [
+      "II.C.15(b)",
+      "II.C.2"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(4)(ii)(A)"
+    ],
+    "iosco_cyber": [
+      "PROT-2"
+    ],
+    "cmmc_2": [
+      "SC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [
+      "Order 887"
+    ],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P-IT.3"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.6"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.64"
+    ],
+    "bssc": [],
+    "sec_custody_digital": [
+      "SEC-CD-04"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1068",
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Separating user-facing functionality from management services through application partitioning limits the impact of privilege escalation exploits by ensuring compromised user-tier components cannot directly access management-tier resources."
+    },
+    {
+      "id": "T1189",
+      "name": "Drive-by Compromise",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Application partitioning that isolates public web interfaces from backend management systems contains drive-by compromise impact, preventing adversary pivot from compromised user-facing components to administrative services."
+    },
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Separating public-facing application interfaces from internal management functionality ensures that exploitation of user-accessible components does not grant direct access to administrative systems or databases."
+    },
+    {
+      "id": "T1203",
+      "name": "Exploitation for Client Execution",
+      "tactics": [
+        "execution"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Application partitioning that isolates user interface processing from management services limits the impact of client-side exploitation by preventing compromised user-tier components from accessing privileged management functions."
+    },
+    {
+      "id": "T1210",
+      "name": "Exploitation of Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Separating user functionality from system management through physical or logical partitioning limits lateral movement from exploited user-facing services to management infrastructure on separate network segments."
+    },
+    {
+      "id": "T1211",
+      "name": "Exploitation for Defense Evasion",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Application partitioning ensures that defense evasion exploits targeting user-facing components cannot directly compromise management-tier security controls operating on separate, isolated infrastructure."
+    },
+    {
+      "id": "T1212",
+      "name": "Exploitation for Credential Access",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Separating authentication management from user interface services ensures that credential access exploits targeting user-facing components cannot directly reach credential stores on management-tier systems."
+    },
+    {
+      "id": "T1611",
+      "name": "Escape to Host",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Application partitioning that separates containerized user workloads from container management infrastructure limits the impact of container escape by isolating user-tier containers from management-tier orchestration components."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

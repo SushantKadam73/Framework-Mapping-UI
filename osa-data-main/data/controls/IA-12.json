@@ -1,0 +1,277 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "IA-12",
+  "name": "Identity Proofing",
+  "family": "IA",
+  "family_name": "Identification and Authentication",
+  "control_class": "Technical",
+  "description": "a. Identity proof users that require accounts for logical access to systems based on appropriate identity assurance level requirements as specified in applicable standards and guidelines; b. Resolve user identities to a unique individual; and c. Collect, validate, and verify identity evidence.",
+  "supplemental_guidance": "Identity proofing is the process of collecting, validating, and verifying a claimed identity to establish that the identity belongs to a specific individual. Identity proofing is necessary to appropriately provision user accounts and to mitigate the risk of fraudulent identities accessing organizational systems.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "IA-12",
+      "name": "Identity Proofing",
+      "description": "a. Identity proof users that require accounts for logical access to systems based on appropriate identity assurance level requirements as specified in applicable standards and guidelines; b. Resolve user identities to a unique individual; and c. Collect, validate, and verify identity evidence.",
+      "discussion": "Identity proofing is the process of collecting, validating, and verifying a claimed identity to establish that the identity belongs to a specific individual. Identity proofing is necessary to appropriately provision user accounts and to mitigate the risk of fraudulent identities accessing organizational systems.",
+      "related_controls": [
+        "AC-05",
+        "IA-01",
+        "IA-02",
+        "IA-04",
+        "IA-05",
+        "IA-06",
+        "IA-08"
+      ],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control in Rev 5."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.16"
+    ],
+    "iso_27002_2022": [
+      "5.16"
+    ],
+    "cobit_2019": [
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "PR.AA-01",
+      "PR.AA-02"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "9"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.4"
+    ],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [
+      "Art.9(4)(d)"
+    ],
+    "bio2": [
+      "5.16"
+    ],
+    "rbi_csf": [
+      "Annex1.9"
+    ],
+    "fisc": [
+      "FISC.T2"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.8.3"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.17.1"
+    ],
+    "cra": [
+      "CRA.I.2d"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-6"
+    ],
+    "cbuae": [
+      "CR-4"
+    ],
+    "nca_ecc": [
+      "2-2"
+    ],
+    "qatar_nia": [
+      "AC"
+    ],
+    "sama_csf": [
+      "3.1"
+    ],
+    "uae_ia": [
+      "T9"
+    ],
+    "bog_cisd": [
+      "CISD-IX"
+    ],
+    "bom_ctrm": [
+      "3.3"
+    ],
+    "cbe_csf": [
+      "CTO-1"
+    ],
+    "cbn_csf": [
+      "Part3.2"
+    ],
+    "sa_js2": [
+      "JS2-7.1"
+    ],
+    "bot_cyber": [
+      "Ch2.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR"
+    ],
+    "eba_ict": [
+      "3.4.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.1"
+    ],
+    "ffiec_is": [
+      "II.C.15",
+      "II.C.7(b)"
+    ],
+    "hipaa_sr": [
+      "§164.312(d)"
+    ],
+    "iosco_cyber": [
+      "PROT-1"
+    ],
+    "sebi_cscrf": [
+      "PR.AA"
+    ],
+    "cmmc_2": [
+      "IA"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "ACCESS"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FIA"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.100(b)",
+      "§11.200(a)(3)"
+    ],
+    "fda_cyber": [
+      "SA-1"
+    ],
+    "hitrust_csf": [],
+    "iso_27799": [
+      "9.3"
+    ],
+    "lloyds_ms": [
+      "BP2.1",
+      "MS8.3"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-4.3"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.4"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [
+      "1.03.5",
+      "1.04.4"
+    ],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Identity proofing that verifies user identities before account provisioning prevents adversary acquisition of valid accounts by ensuring account creation requires verified real-world identity backed by validated evidence."
+    },
+    {
+      "id": "T1078.002",
+      "name": "Domain Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Identity proofing for domain account issuance—including government ID verification and organizational affiliation confirmation—prevents adversaries from obtaining legitimate domain credentials through identity fraud."
+    },
+    {
+      "id": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Identity proofing requirements for local account provisioning ensure that local credentials are only issued to verified individuals, preventing adversary social engineering of account creation processes."
+    },
+    {
+      "id": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Identity proofing for cloud account provisioning—including multi-factor identity verification and organizational validation—prevents adversaries from fraudulently obtaining cloud credentials through identity impersonation."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

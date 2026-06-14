@@ -1,0 +1,130 @@
+[
+  {
+    "id": "status:nist_sp_800_53:AC-02",
+    "control_id": "nist_sp_800_53:AC-02",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "ai_review",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:AC-03",
+    "control_id": "nist_sp_800_53:AC-03",
+    "organization_id": "demo_org",
+    "status": "In Progress",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:AU-02",
+    "control_id": "nist_sp_800_53:AU-02",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:SI-03",
+    "control_id": "nist_sp_800_53:SI-03",
+    "organization_id": "demo_org",
+    "status": "Rejected",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:SA-04",
+    "control_id": "nist_sp_800_53:SA-04",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:SC-07",
+    "control_id": "nist_sp_800_53:SC-07",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:SC-12",
+    "control_id": "nist_sp_800_53:SC-12",
+    "organization_id": "demo_org",
+    "status": "In Progress",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:RA-03",
+    "control_id": "nist_sp_800_53:RA-03",
+    "organization_id": "demo_org",
+    "status": "In Progress",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:RA-05",
+    "control_id": "nist_sp_800_53:RA-05",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "ai_review",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:IR-04",
+    "control_id": "nist_sp_800_53:IR-04",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:IR-06",
+    "control_id": "nist_sp_800_53:IR-06",
+    "organization_id": "demo_org",
+    "status": "Submitted for Review",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:CM-02",
+    "control_id": "nist_sp_800_53:CM-02",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "ai_review",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:CM-03",
+    "control_id": "nist_sp_800_53:CM-03",
+    "organization_id": "demo_org",
+    "status": "Submitted for Review",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:CM-06",
+    "control_id": "nist_sp_800_53:CM-06",
+    "organization_id": "demo_org",
+    "status": "In Progress",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:AU-06",
+    "control_id": "nist_sp_800_53:AU-06",
+    "organization_id": "demo_org",
+    "status": "In Progress",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:AC-17",
+    "control_id": "nist_sp_800_53:AC-17",
+    "organization_id": "demo_org",
+    "status": "Submitted for Review",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:27:56+00:00"
+  }
+]

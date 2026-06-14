@@ -1,0 +1,154 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PT-08",
+  "name": "Computer Matching Requirements",
+  "family": "PT",
+  "family_name": "Personally Identifiable Information Processing and Transparency",
+  "control_class": "Management",
+  "description": "",
+  "supplemental_guidance": "",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PT-08",
+      "name": "Computer Matching Requirements",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": true,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control family introduced in Rev 5"
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.34"
+    ],
+    "iso_27002_2022": [
+      "5.34"
+    ],
+    "cobit_2019": [
+      "APO14"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 3"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.5.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "CON.2"
+    ],
+    "anssi": [
+      "SecNumCloud.19.3"
+    ],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [
+      "Art.22(1)",
+      "Art.22(2)",
+      "Art.22(3)",
+      "Art.22(4)"
+    ],
+    "dora": [],
+    "bio2": [
+      "5.34"
+    ],
+    "rbi_csf": [
+      "Annex1.15"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbuae": [
+      "CR-5"
+    ],
+    "cbe_csf": [
+      "CTO-2"
+    ],
+    "popia": [
+      "s71"
+    ],
+    "bot_cyber": [
+      "Ch9.2"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FPR"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS7.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-6.2"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [
+      "Art.98(1)"
+    ],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

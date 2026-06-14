@@ -1,0 +1,164 @@
+[
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "nist_sp_800_53",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "nist_sp_800_53",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "nist_sp_800_53",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "nist_csf_2",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 106
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "nist_csf_2",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 106
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "nist_csf_2",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 106
+  },
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "pci_dss_v4",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 74
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "pci_dss_v4",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 74
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "pci_dss_v4",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 74
+  },
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "cis_controls_v8",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "cis_controls_v8",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "cis_controls_v8",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 171
+  },
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "nist_ai_rmf",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 4
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "nist_ai_rmf",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 4
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "nist_ai_rmf",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 4
+  },
+  {
+    "snapshot_date": "2025-06-14",
+    "label": "one_year_ago",
+    "framework_id": "aiuc1",
+    "risk_posture_score": 16.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 3
+  },
+  {
+    "snapshot_date": "2026-03-16",
+    "label": "three_months_ago",
+    "framework_id": "aiuc1",
+    "risk_posture_score": 20.5,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 3
+  },
+  {
+    "snapshot_date": "2026-06-14",
+    "label": "now",
+    "framework_id": "aiuc1",
+    "risk_posture_score": 25.0,
+    "approved_controls": 0,
+    "ai_reviewed_controls": 0,
+    "pending_controls": 3
+  }
+]

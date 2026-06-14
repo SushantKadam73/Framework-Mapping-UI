@@ -1,0 +1,240 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AU-05",
+  "name": "Response To Audit Processing Failures",
+  "family": "AU",
+  "family_name": "Audit and Accountability",
+  "control_class": "Technical",
+  "description": "The information system alerts appropriate organizational officials in the event of an audit processing failure and takes the following additional actions: [Assignment: organization-defined actions to be taken (e.g., shut down information system, overwrite oldest audit records, stop generating audit records)].",
+  "supplemental_guidance": "Audit processing failures include, for example, software/hardware errors, failures in the audit capturing mechanisms, and audit storage capacity being reached or exceeded. Related security control: AU-04.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 174,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AU-05",
+      "name": "Response To Audit Processing Failures",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AU-05",
+      "name": "Response to Audit Logging Process Failures",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from ‘Response to Audit Processing Failures' Adds parameter text to alert within a specific time period Discussion added regarding audit logging process failure related to storage"
+    }
+  },
+  "iso17799": [
+    "10.10.3"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "10.6",
+    "12.9"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.5",
+      "A.8.15"
+    ],
+    "iso_27002_2022": [
+      "8.15"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "10.7"
+    ],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 8"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [
+      "3-3 SR 2.9"
+    ],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "OPS.1.1.5"
+    ],
+    "anssi": [
+      "Hygiene.29",
+      "SecNumCloud.13.7"
+    ],
+    "osfi_b13": [
+      "B-13.3.3"
+    ],
+    "finma_circular": [
+      "IV.A(41)",
+      "IV.C(66)",
+      "IV.C(67)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)",
+      "Art.32(1)(d)"
+    ],
+    "dora": [
+      "Art.10(1)",
+      "Art.10(2)"
+    ],
+    "bio2": [
+      "8.15"
+    ],
+    "rbi_csf": [
+      "Annex1.16",
+      "ITGRCA.15"
+    ],
+    "fisc": [
+      "FISC.O11"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [
+      "CRA.I.2l"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-12"
+    ],
+    "cbuae": [
+      "CR-3"
+    ],
+    "nca_ecc": [
+      "2-12"
+    ],
+    "qatar_nia": [
+      "OS"
+    ],
+    "uae_ia": [
+      "T7"
+    ],
+    "bog_cisd": [
+      "CISD-VII"
+    ],
+    "bom_ctrm": [
+      "4.2"
+    ],
+    "cbe_csf": [
+      "CD-1"
+    ],
+    "cbn_csf": [
+      "Part3.5"
+    ],
+    "sa_js2": [
+      "JS2-7.3"
+    ],
+    "bcbs_239": [
+      "Principle 5"
+    ],
+    "cpmi_pfmi": [
+      "CG.DE"
+    ],
+    "eba_ict": [
+      "3.4.5"
+    ],
+    "ecb_croe": [
+      "CROE.2.4"
+    ],
+    "ffiec_is": [
+      "III.B"
+    ],
+    "hipaa_sr": [
+      "§164.312(b)"
+    ],
+    "iosco_cyber": [
+      "DET-1"
+    ],
+    "nydfs_500": [
+      "500.6"
+    ],
+    "sebi_cscrf": [
+      "DE.AU"
+    ],
+    "cmmc_2": [
+      "AU"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [
+      "RG5.71-A-AU"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FAU"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.10(e)"
+    ],
+    "fda_cyber": [
+      "SA-5"
+    ],
+    "hitrust_csf": [
+      "09.g"
+    ],
+    "iso_27799": [
+      "12.4"
+    ],
+    "lloyds_ms": [
+      "MS8.12"
+    ],
+    "naic_ds": [
+      "4-audit"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P5.3"
+    ],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "LOG-13"
+    ],
+    "csa_aicm": [
+      "LOG-13"
+    ],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": [
+      "SEC-CD-15"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

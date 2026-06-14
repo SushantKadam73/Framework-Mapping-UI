@@ -1,0 +1,247 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PS-05",
+  "name": "Personnel Transfer",
+  "family": "PS",
+  "family_name": "Personnel Security",
+  "control_class": "Operational",
+  "description": "The organization reviews information systems/facilities access authorizations when personnel are reassigned or transferred to other positions within the organization and initiates appropriate actions.",
+  "supplemental_guidance": "Appropriate actions that may be required include: (i) returning old and issuing new keys, identification cards, building passes; (ii) closing old accounts and establishing new accounts; (iii) changing system access authorizations; and (iv) providing for access to official records created or controlled by the employee at the old work location and in the old accounts.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 118,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PS-05",
+      "name": "Personnel Transfer",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PS-05",
+      "name": "Personnel Transfer",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "8.3.1",
+    "8.3.3",
+    "11.2.1"
+  ],
+  "cobit41": [
+    "PO7.8"
+  ],
+  "pci_dss_v2": [
+    "7.1.1"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.6.5"
+    ],
+    "iso_27002_2022": [
+      "5.11",
+      "6.5"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "GV.RR-04"
+    ],
+    "cis_controls_v8": [
+      "CIS 6.2"
+    ],
+    "soc2_tsc": [
+      "CC1.5"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.3.2"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(i)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.2"
+    ],
+    "anssi": [
+      "Hygiene.14",
+      "Hygiene.32",
+      "Hygiene.7",
+      "SecNumCloud.8.4"
+    ],
+    "osfi_b13": [
+      "B-13.1.1",
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)",
+      "IV.B.d(60)"
+    ],
+    "gdpr": [
+      "Art.29",
+      "Art.32(1)(b)"
+    ],
+    "dora": [
+      "Art.9(4)(c)"
+    ],
+    "bio2": [
+      "5.11",
+      "6.5"
+    ],
+    "rbi_csf": [
+      "Annex1.8",
+      "ITGRCA.19"
+    ],
+    "fisc": [
+      "FISC.O8"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.47"
+    ],
+    "hkma_tme1": [
+      "TME1.8.1"
+    ],
+    "mlps_2": [
+      "8.1.8.1"
+    ],
+    "dnb_good_practice": [
+      "DNB.8.5"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-6"
+    ],
+    "nca_ecc": [
+      "1-9"
+    ],
+    "qatar_nia": [
+      "HR"
+    ],
+    "sama_csf": [
+      "1.7"
+    ],
+    "uae_ia": [
+      "T5"
+    ],
+    "bog_cisd": [
+      "CISD-XV"
+    ],
+    "bom_ctrm": [
+      "3.8"
+    ],
+    "cbe_csf": [
+      "GOV-2"
+    ],
+    "cbn_csf": [
+      "Part9"
+    ],
+    "sa_js2": [
+      "JS2-8.6"
+    ],
+    "bot_cyber": [
+      "Ch7.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.2"
+    ],
+    "ffiec_is": [
+      "II.C.7"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(3)(i)",
+      "§164.308(a)(3)(ii)(C)"
+    ],
+    "iosco_cyber": [
+      "GOV-4"
+    ],
+    "nydfs_500": [
+      "500.7"
+    ],
+    "cmmc_2": [
+      "PS"
+    ],
+    "nerc_cip": [
+      "CIP-004-7"
+    ],
+    "nrc_73_54": [
+      "RG5.71-C-PS"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.6.4"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "02.c"
+    ],
+    "iso_27799": [
+      "7.3",
+      "8.3"
+    ],
+    "lloyds_ms": [
+      "MS8.3"
+    ],
+    "naic_ds": [
+      "4-access",
+      "4-personnel"
+    ],
+    "nhs_dspt": [
+      "NDG-4.2"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "HRS-06",
+      "IAM-07"
+    ],
+    "csa_aicm": [
+      "HRS-06",
+      "IAM-07"
+    ],
+    "ccss_v9": [
+      "1.04.2"
+    ],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

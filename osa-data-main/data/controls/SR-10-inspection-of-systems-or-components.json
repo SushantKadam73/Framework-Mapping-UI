@@ -1,0 +1,168 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SR-10",
+  "name": "Inspection of Systems or Components",
+  "family": "SR",
+  "family_name": "Supply Chain Risk Management",
+  "control_class": "Management",
+  "description": "",
+  "supplemental_guidance": "",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SR-10",
+      "name": "Inspection of Systems or Components",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control family introduced in Rev 5"
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [
+      "5.21"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "9.5"
+    ],
+    "nist_csf_2": [
+      "ID.RA-09"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.6.2.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.31",
+      "Hygiene.42",
+      "SecNumCloud.16.2"
+    ],
+    "osfi_b13": [
+      "B-13.4.1"
+    ],
+    "finma_circular": [
+      "VII.A(113)",
+      "VII.B(114)"
+    ],
+    "gdpr": [
+      "Art.28(3)(h)"
+    ],
+    "dora": [
+      "Art.28(6)"
+    ],
+    "bio2": [
+      "5.21"
+    ],
+    "rbi_csf": [
+      "Annex1.18"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-15"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "ffiec_is": [
+      "II.C.14"
+    ],
+    "iosco_cyber": [
+      "PROT-7"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 6"
+    ],
+    "pci_pts": [
+      "A",
+      "G",
+      "I"
+    ],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [
+      "2"
+    ],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.9.3"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.8"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-10.4"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "Art.49(2)",
+      "DR.272",
+      "EIOPA-Cloud-GL7"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.54"
+    ],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

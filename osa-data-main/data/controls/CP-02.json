@@ -1,0 +1,471 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "CP-02",
+  "name": "Contingency Plan",
+  "family": "CP",
+  "family_name": "Contingency Planning",
+  "control_class": "Operational",
+  "description": "The organization develops and implements a contingency plan for the information system addressing contingency roles, responsibilities, assigned individuals with contact information, and activities associated with restoring the system after a disruption or failure. Designated officials within the organization review and approve the contingency plan and distribute copies of the plan to key contingency personnel.",
+  "supplemental_guidance": "None.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 143,
+  "nist_800_53": {
+    "rev4": {
+      "id": "CP-02",
+      "name": "Contingency Plan",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "CP-02",
+      "name": "Contingency Plan",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Develop and document a map of system data actions, addressing the sharing of contingency information and noting the system operations that process personally identifiable information; incorporate lessons learned into contingency planning tests and training"
+    }
+  },
+  "iso17799": [
+    "10.3.2",
+    "10.4.1",
+    "10.8.5",
+    "14.1.3",
+    "14.1.4"
+  ],
+  "cobit41": [
+    "DS4.2"
+  ],
+  "pci_dss_v2": [
+    "12.9.1",
+    "12.9.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.29",
+      "A.5.30",
+      "A.8.6"
+    ],
+    "iso_27002_2022": [
+      "5.29",
+      "5.30",
+      "8.6"
+    ],
+    "cobit_2019": [
+      "BAI04",
+      "DSS04"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "GV.OC-04",
+      "GV.OC-05",
+      "GV.SC-08",
+      "ID.AM-05",
+      "ID.IM-04",
+      "PR.IR-03",
+      "PR.IR-04",
+      "RC.CO-03",
+      "RC.RP-01",
+      "RC.RP-02"
+    ],
+    "cis_controls_v8": [
+      "CIS 11.1"
+    ],
+    "soc2_tsc": [
+      "A1.2",
+      "A1.2-POF1",
+      "A1.2-POF2",
+      "A1.2-POF3",
+      "CC7.4-POF5",
+      "CC7.5",
+      "CC9.1",
+      "CC9.1-POF1"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.4.5"
+    ],
+    "iec_62443": [
+      "3-3 SR 7.2"
+    ],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(c)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "8"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-10.1",
+      "SS1/21-3.1",
+      "SS1/21-4.1",
+      "SS1/21-5.1",
+      "SS1/21-8.1",
+      "SS2/21-10.1",
+      "SS2/21-12.1"
+    ],
+    "bsi_grundschutz": [
+      "DER.4"
+    ],
+    "anssi": [
+      "Hygiene.30",
+      "Hygiene.35",
+      "SecNumCloud.18.1"
+    ],
+    "osfi_b13": [
+      "B-13.2.6"
+    ],
+    "finma_circular": [
+      "IV.E(87)",
+      "IV.E(88)",
+      "IV.E(89)",
+      "IV.E(90)",
+      "IV.E(91)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)",
+      "Art.32(1)(c)",
+      "Art.32(1)(d)"
+    ],
+    "dora": [
+      "Art.11(1)",
+      "Art.11(3)",
+      "Art.11(4)",
+      "Art.12(1)"
+    ],
+    "bio2": [
+      "5.29",
+      "5.30",
+      "8.6"
+    ],
+    "rbi_csf": [
+      "Annex1.19",
+      "ITGRCA.28",
+      "ITGRCA.29"
+    ],
+    "fisc": [
+      "FISC.O5"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.3"
+    ],
+    "hkma_tme1": [
+      "TME1.6.1",
+      "TME1.6.2"
+    ],
+    "mlps_2": [
+      "8.1.10.11"
+    ],
+    "dnb_good_practice": [
+      "DNB.11.1",
+      "DNB.11.4",
+      "DNB.8.3"
+    ],
+    "cra": [
+      "CRA.I.2h"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-14"
+    ],
+    "cbuae": [
+      "CR-13"
+    ],
+    "nca_ecc": [
+      "3-1",
+      "3-2",
+      "5-1"
+    ],
+    "qatar_nia": [
+      "BC"
+    ],
+    "uae_ia": [
+      "T12"
+    ],
+    "bog_cisd": [
+      "CISD-BCM"
+    ],
+    "bom_ctrm": [
+      "5.2"
+    ],
+    "cbe_csf": [
+      "OVM-2"
+    ],
+    "cbn_csf": [
+      "Part3.6",
+      "Part3.7"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-7.5"
+    ],
+    "bcbs_239": [
+      "Principle 2",
+      "Principle 5",
+      "Principle 6"
+    ],
+    "bot_cyber": [
+      "Ch4.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.RR",
+      "PFMI.P15",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.5(a)",
+      "3.7.1",
+      "3.7.2",
+      "3.7.3",
+      "3.7.5"
+    ],
+    "ecb_croe": [
+      "CROE.2.5.2",
+      "CROE.2.5.3"
+    ],
+    "ffiec_is": [
+      "III.D"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(7)(i)",
+      "§164.308(a)(7)(ii)(B)",
+      "§164.308(a)(7)(ii)(C)",
+      "§164.308(a)(7)(ii)(E)",
+      "§164.310(a)(2)(i)",
+      "§164.312(a)(2)(ii)"
+    ],
+    "iosco_cyber": [
+      "PFMI-17",
+      "RR-2",
+      "RR-5"
+    ],
+    "nydfs_500": [
+      "500.16",
+      "500.2"
+    ],
+    "sebi_cscrf": [
+      "BCP-DR",
+      "CCMP",
+      "RC.CO",
+      "RC.IM",
+      "RC.RP"
+    ],
+    "nerc_cip": [
+      "CIP-009-6"
+    ],
+    "nrc_73_54": [
+      "RG5.71-B-CP"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "RESPONSE"
+    ],
+    "api_1164": [
+      "Sec 11"
+    ],
+    "awia": [
+      "Sec 2013(b)"
+    ],
+    "iaea_nss": [
+      "Sec 8"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 4"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.8.1",
+      "SYSC 13.8.2",
+      "SYSC 13.9.5"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "SA-6"
+    ],
+    "hitrust_csf": [
+      "09.b",
+      "09.d",
+      "12.a",
+      "12.b"
+    ],
+    "iso_27799": [
+      "17.1",
+      "17.2",
+      "9.2"
+    ],
+    "lloyds_ms": [
+      "CRM.3",
+      "MS8.6",
+      "MS9.1"
+    ],
+    "naic_ds": [
+      "4",
+      "4F-b"
+    ],
+    "nhs_dspt": [
+      "NDG-7.1",
+      "NDG-7.2",
+      "NDG-7.4"
+    ],
+    "pra_ss1_23": [
+      "P-IT.3"
+    ],
+    "solvency_ii": [
+      "DR.266",
+      "DR.266-BCP",
+      "DR.274",
+      "EIOPA-Cloud-GL11",
+      "EIOPA-ICT-4.10"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "BCR-01",
+      "BCR-02",
+      "BCR-03",
+      "BCR-04",
+      "BCR-05",
+      "BCR-07",
+      "BCR-09",
+      "IVS-02"
+    ],
+    "csa_aicm": [
+      "BCR-01",
+      "BCR-02",
+      "BCR-03",
+      "BCR-04",
+      "BCR-05",
+      "BCR-07",
+      "BCR-09",
+      "I&S-02"
+    ],
+    "ccss_v9": [
+      "1.06.1",
+      "1.06.4"
+    ],
+    "mica": [
+      "Art.68(5)",
+      "Art.62(6)",
+      "Art.47(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.21",
+      "SCO60.23",
+      "SCO60.50",
+      "SCO60.53",
+      "SCO60.63"
+    ],
+    "bssc": [
+      "NOS-07",
+      "GSP-06"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-12"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1485",
+      "name": "Data Destruction",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency plans that define roles, responsibilities, and procedures for data destruction scenarios enable coordinated organizational response—including backup activation, forensic preservation, and service restoration—to minimize impact."
+    },
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency planning for ransomware scenarios—including decision frameworks for ransom payment, backup restoration priorities, and communication protocols—enables structured organizational response to encryption-based extortion attacks."
+    },
+    {
+      "id": "T1490",
+      "name": "Inhibit System Recovery",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency plans that account for adversary attempts to inhibit recovery—including procedures for alternative backup access, manual system restoration, and vendor engagement—ensure recovery capability even when primary mechanisms fail."
+    },
+    {
+      "id": "T1491",
+      "name": "Defacement",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency planning for defacement incidents—including pre-staged content, communication templates, and restoration procedures—enables rapid organizational response that minimizes reputational damage from public-facing defacement."
+    },
+    {
+      "id": "T1561",
+      "name": "Disk Wipe",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency plans addressing total system loss through disk wipe scenarios—including hardware procurement procedures, system rebuild priorities, and data restoration sequences—enable structured recovery from destructive attacks."
+    },
+    {
+      "id": "T1491.001",
+      "name": "Internal Defacement",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency plans for internal defacement—including procedures for content restoration, employee communication, and internal service recovery—enable coordinated response when adversaries target internal-facing applications."
+    },
+    {
+      "id": "T1491.002",
+      "name": "External Defacement",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency planning for external defacement—including public communication protocols, customer notification procedures, and web content restoration priorities—enables rapid response to protect organizational reputation."
+    },
+    {
+      "id": "T1561.001",
+      "name": "Disk Content Wipe",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency plans addressing disk content wipe scenarios—including bare-metal restore procedures, system priority rankings, and recovery time objectives—enable structured system reconstitution after destructive attacks."
+    },
+    {
+      "id": "T1561.002",
+      "name": "Disk Structure Wipe",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contingency planning for disk structure wipe attacks—including hardware replacement procedures, partition recovery techniques, and system rebuild sequences—ensures recovery capability from the most destructive disk attacks."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

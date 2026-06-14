@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AU-13",
+  "name": "Monitoring for Information Disclosure",
+  "family": "AU",
+  "family_name": "Audit and Accountability",
+  "control_class": "Technical",
+  "description": "Monitor [Assignment: organization-defined open-source information and/or information sites] [Assignment: organization-defined frequency] for evidence of unauthorized disclosure of organizational information.",
+  "supplemental_guidance": "Unauthorized disclosure of information is a form of data leakage. Open-source information includes social networking sites, news outlets, and publicly accessible web pages. Examples of organizational information include information in press releases or information disclosed during interviews.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AU-13",
+      "name": "Monitoring for Information Disclosure",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AU-13",
+      "name": "Monitoring for Information Disclosure",
+      "description": "Monitor [Assignment: organization-defined open-source information and/or information sites] [Assignment: organization-defined frequency] for evidence of unauthorized disclosure of organizational information.",
+      "discussion": "Unauthorized disclosure of information is a form of data leakage. Open-source information includes social networking sites, news outlets, and publicly accessible web pages. Examples of organizational information include information in press releases or information disclosed during interviews.",
+      "related_controls": [
+        "AC-22",
+        "PE-03",
+        "SC-07",
+        "SC-26",
+        "SI-04"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.5"
+    ],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.16"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.5.2"
+    ],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "nca_ecc": [
+      "2-12"
+    ],
+    "qatar_nia": [
+      "OS"
+    ],
+    "bom_ctrm": [
+      "4.2"
+    ],
+    "cbe_csf": [
+      "CD-1"
+    ],
+    "cbn_csf": [
+      "Part9"
+    ],
+    "bot_cyber": [
+      "Ch3.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.DE",
+      "CG.SA"
+    ],
+    "eba_ict": [
+      "3.4.5"
+    ],
+    "ecb_croe": [
+      "CROE.2.4",
+      "CROE.2.7.1"
+    ],
+    "ffiec_is": [
+      "II.D",
+      "III.B"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(ii)(D)"
+    ],
+    "iosco_cyber": [
+      "DET-1"
+    ],
+    "nydfs_500": [
+      "500.14"
+    ],
+    "sebi_cscrf": [
+      "DE.CM"
+    ],
+    "cmmc_2": [
+      "AU"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.5"
+    ],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FAU"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.12"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

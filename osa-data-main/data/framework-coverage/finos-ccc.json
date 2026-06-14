@@ -1,0 +1,279 @@
+{
+  "$schema": "../schema/framework-coverage.schema.json",
+  "framework_id": "finos_ccc",
+  "framework_name": "FINOS CCC",
+  "metadata": {
+    "source": "SP800-53v5_Control_Mappings",
+    "version": "2.0",
+    "disclaimer": "Based on publicly available crosswalks and expert analysis. Incorporates new SP 800-53 Rev 5 controls where they genuinely improve coverage. Validate with qualified assessors for compliance/audit use.",
+    "jurisdictions": [
+      "GLOBAL"
+    ],
+    "applicability_type": "voluntary"
+  },
+  "weight_scale": {
+    "full": {
+      "min": 85,
+      "max": 100,
+      "label": "Fully addressed"
+    },
+    "substantial": {
+      "min": 65,
+      "max": 84,
+      "label": "Well addressed, notable gaps"
+    },
+    "partial": {
+      "min": 40,
+      "max": 64,
+      "label": "Partially addressed"
+    },
+    "weak": {
+      "min": 1,
+      "max": 39,
+      "label": "Weakly addressed"
+    },
+    "none": {
+      "min": 0,
+      "max": 0,
+      "label": "No mapping"
+    }
+  },
+  "clauses": [
+    {
+      "id": "CCC-C01",
+      "title": "Prevent Unencrypted Requests",
+      "controls": [
+        "SC-08",
+        "SC-13",
+        "SC-23"
+      ],
+      "coverage_pct": 90,
+      "rationale": "SC-08 transmission confidentiality/integrity; SC-08(1) cryptographic protection; SC-13 cryptographic protection; SC-23 session authenticity.",
+      "gaps": "Minimal gap. SP 800-53 encryption-in-transit controls align well."
+    },
+    {
+      "id": "CCC-C02",
+      "title": "Ensure Data Encryption at Rest Utilizes Customer Managed Encryption Keys",
+      "controls": [
+        "SC-12",
+        "SC-28"
+      ],
+      "coverage_pct": 80,
+      "rationale": "SC-28 protection at rest; SC-28(1) cryptographic protection; SC-12 key establishment and management; SC-12(1) availability.",
+      "gaps": "FINOS CCC specifically requires customer-managed keys (CMEK/BYOK). SP 800-53 covers encryption and key management but customer key control in cloud is not explicitly addressed."
+    },
+    {
+      "id": "CCC-C03",
+      "title": "Implement Multi-Factor Authentication (MFA) for Access",
+      "controls": [
+        "IA-02"
+      ],
+      "coverage_pct": 95,
+      "rationale": "IA-02 MFA enhancements comprehensively cover multi-factor authentication.",
+      "gaps": "Minimal gap."
+    },
+    {
+      "id": "CCC-C04",
+      "title": "Log All Access and Changes",
+      "controls": [
+        "AU-02",
+        "AU-03",
+        "AU-06",
+        "AU-12",
+        "CM-13"
+      ],
+      "coverage_pct": 92,
+      "rationale": "AU-02 auditable events; AU-03 content of audit records; AU-06 audit review; AU-12 audit generation. CM-13 (new in Rev 5) data action mapping provides visibility into data processing actions, strengthening cloud access and change tracking.",
+      "gaps": "Minor: FINOS CCC is cloud-specific (API calls, console access). CM-13 improves data action visibility but cloud-native audit integration (e.g., CloudTrail) remains implementation-specific."
+    },
+    {
+      "id": "CCC-C05",
+      "title": "Prevent Access from Untrusted Entities",
+      "controls": [
+        "AC-03",
+        "AC-04",
+        "SC-07",
+        "AC-17",
+        "AC-20",
+        "CA-09"
+      ],
+      "coverage_pct": 88,
+      "rationale": "AC-03 access enforcement; AC-04 information flow; SC-07 boundary protection; AC-17 remote access; AC-20 use of external systems. CA-09 (new in Rev 5) internal system connections adds governance over internal cross-service connections relevant to cloud tenant boundaries.",
+      "gaps": "Minor: FINOS CCC specifically addresses cloud tenant isolation and untrusted entity prevention in multi-cloud context. CA-09 improves internal connection governance."
+    },
+    {
+      "id": "CCC-C06",
+      "title": "Ensure Resource Inventory",
+      "controls": [
+        "CM-08",
+        "CM-12",
+        "PM-05"
+      ],
+      "coverage_pct": 88,
+      "rationale": "CM-08 component inventory with automated discovery; PM-05 system inventory. CM-12 (new in Rev 5) information location tracks where data resides, improving cloud resource discovery across regions and providers.",
+      "gaps": "Minor: FINOS CCC specifically addresses cloud resource inventory across providers. CM-12 information location strengthens multi-region visibility."
+    },
+    {
+      "id": "CCC-C07",
+      "title": "Implement Change Management Procedures",
+      "controls": [
+        "CM-03",
+        "CM-04",
+        "CM-05",
+        "CM-09",
+        "CM-14"
+      ],
+      "coverage_pct": 92,
+      "rationale": "CM-03 change control; CM-04 impact analysis; CM-05 access restrictions; CM-09 configuration management plan. CM-14 (new in Rev 5) signed components ensures integrity of deployed cloud infrastructure components through cryptographic verification.",
+      "gaps": "Minimal gap. CM-14 strengthens change integrity verification for cloud deployments."
+    },
+    {
+      "id": "CCC-C08",
+      "title": "Enable Security Monitoring and Alerting",
+      "controls": [
+        "AU-06",
+        "CA-07",
+        "SC-48",
+        "SI-04"
+      ],
+      "coverage_pct": 92,
+      "rationale": "SI-04 system monitoring; AU-06 audit review; CA-07 continuous monitoring; SI-04(5) system-generated alerts. SC-48 (new in Rev 5) sensor relocation supports dynamic monitoring in cloud environments where workloads migrate across infrastructure.",
+      "gaps": "Minimal gap. SC-48 improves monitoring adaptability for dynamic cloud environments."
+    },
+    {
+      "id": "CCC-C09",
+      "title": "Implement Network Segmentation",
+      "controls": [
+        "SC-07",
+        "SC-32",
+        "AC-04",
+        "SC-46"
+      ],
+      "coverage_pct": 92,
+      "rationale": "SC-07 boundary protection; SC-32 system partitioning; AC-04 information flow enforcement. SC-46 (new in Rev 5) cross-domain policy enforcement strengthens network segmentation governance across cloud VPCs and security groups.",
+      "gaps": "Minimal gap. SC-46 improves cross-domain segmentation policy enforcement relevant to cloud network architectures."
+    },
+    {
+      "id": "CCC-C10",
+      "title": "Implement Vulnerability Management",
+      "controls": [
+        "RA-05",
+        "SI-02",
+        "SI-05",
+        "RA-07"
+      ],
+      "coverage_pct": 95,
+      "rationale": "RA-05 vulnerability monitoring and scanning; SI-02 flaw remediation; SI-05 security alerts and advisories. RA-07 (new in Rev 5) risk response provides explicit risk treatment actions following vulnerability discovery.",
+      "gaps": "Minimal gap. RA-07 strengthens the response side of vulnerability management."
+    },
+    {
+      "id": "CCC-C11",
+      "title": "Implement Identity and Access Management (IAM)",
+      "controls": [
+        "AC-02",
+        "AC-03",
+        "AC-06",
+        "IA-02",
+        "IA-04",
+        "IA-05"
+      ],
+      "coverage_pct": 90,
+      "rationale": "AC/IA families comprehensive for IAM. AC-02 account management; AC-03 enforcement; AC-06 least privilege; IA-02 authentication; IA-04 identifier management; IA-05 authenticator management.",
+      "gaps": "Minor: FINOS CCC is cloud-IAM specific (roles, policies, service accounts). SP 800-53 covers IAM generally but cloud-specific IAM constructs (e.g., assumed roles, service principals) are implementation-dependent."
+    },
+    {
+      "id": "CCC-C12",
+      "title": "Enforce Least Privilege Access",
+      "controls": [
+        "AC-06"
+      ],
+      "coverage_pct": 95,
+      "rationale": "AC-06 with comprehensive enhancements for least privilege enforcement.",
+      "gaps": "Minimal gap."
+    },
+    {
+      "id": "CCC-C13",
+      "title": "Implement Backup and Recovery",
+      "controls": [
+        "CP-09",
+        "CP-06",
+        "CP-10"
+      ],
+      "coverage_pct": 90,
+      "rationale": "CP-09 system backup; CP-06 alternate storage site; CP-10 system recovery and reconstitution.",
+      "gaps": "Minimal gap."
+    },
+    {
+      "id": "CCC-C14",
+      "title": "Maintain Secure Configuration Baselines",
+      "controls": [
+        "CM-02",
+        "CM-06",
+        "CM-07",
+        "PL-10",
+        "PL-11"
+      ],
+      "coverage_pct": 92,
+      "rationale": "CM-02 baseline configuration; CM-06 configuration settings; CM-07 least functionality. PL-10 (new in Rev 5) baseline selection provides structured approach to choosing control baselines; PL-11 (new in Rev 5) baseline tailoring formalises the process of adjusting baselines for specific cloud environments.",
+      "gaps": "Minimal gap. PL-10/PL-11 strengthen the governance of configuration baseline selection and tailoring for cloud services."
+    },
+    {
+      "id": "CCC-C15",
+      "title": "Implement Incident Response Procedures",
+      "controls": [
+        "IR-01",
+        "IR-04",
+        "IR-05",
+        "IR-06",
+        "IR-08",
+        "IR-09"
+      ],
+      "coverage_pct": 92,
+      "rationale": "IR family comprehensive for incident response. IR-09 (new in Rev 5) information spillage response adds handling for data exposure incidents common in cloud environments (misconfigured buckets, leaked credentials).",
+      "gaps": "Minimal gap. IR-09 addresses cloud-relevant data spillage scenarios."
+    },
+    {
+      "id": "CCC-C16",
+      "title": "Ensure Data Classification and Handling",
+      "controls": [
+        "RA-02",
+        "MP-01",
+        "MP-02",
+        "MP-03",
+        "MP-04",
+        "MP-05",
+        "MP-06",
+        "MP-07",
+        "AC-16",
+        "CM-12",
+        "CM-13"
+      ],
+      "coverage_pct": 88,
+      "rationale": "RA-02 categorization; MP family media handling; AC-16 security attributes. CM-12 (new in Rev 5) information location identifies where classified data resides; CM-13 (new in Rev 5) data action mapping tracks how classified data is processed and moved.",
+      "gaps": "Minor: FINOS CCC addresses cloud data classification. CM-12/CM-13 improve data location and action tracking. Cloud-specific classification tagging mechanisms remain implementation-dependent."
+    },
+    {
+      "id": "CCC-C17",
+      "title": "Enable Audit Logging for Cloud Services",
+      "controls": [
+        "AU-02",
+        "AU-03",
+        "AU-06",
+        "AU-12",
+        "AU-16"
+      ],
+      "coverage_pct": 90,
+      "rationale": "AU family comprehensive; AU-16 cross-organizational audit logging.",
+      "gaps": "Minor: FINOS CCC specifically addresses cloud service audit logs (CloudTrail, Activity Log equivalents). SP 800-53 AU family covers the logging requirements generally."
+    }
+  ],
+  "summary": {
+    "total_clauses": 17,
+    "average_coverage": 90.6,
+    "full_count": 16,
+    "substantial_count": 1,
+    "partial_count": 0,
+    "weak_count": 0,
+    "none_count": 0
+  }
+}

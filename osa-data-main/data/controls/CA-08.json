@@ -1,0 +1,295 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "CA-08",
+  "name": "Penetration Testing",
+  "family": "CA",
+  "family_name": "Security Assessment and Authorization",
+  "control_class": "Management",
+  "description": "Conduct penetration testing [Assignment: organization-defined frequency] on [Assignment: organization-defined systems or system components].",
+  "supplemental_guidance": "Penetration testing is a type of assessment that is conducted on a system or individual system components to identify vulnerabilities that could be exploited by adversaries. Penetration testing goes beyond automated vulnerability scanning and is conducted by agents and teams with demonstrable skills and experience that include technical expertise in network, operating system, and/or application level security. Penetration testing can be used to validate vulnerabilities or determine the degree of penetration resistance of systems to adversaries.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": true,
+  "nist_800_53": {
+    "rev4": {
+      "id": "CA-08",
+      "name": "Penetration Testing",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "CA-08",
+      "name": "Penetration Testing",
+      "description": "Conduct penetration testing [Assignment: organization-defined frequency] on [Assignment: organization-defined systems or system components].",
+      "discussion": "Penetration testing is a type of assessment that is conducted on a system or individual system components to identify vulnerabilities that could be exploited by adversaries. Penetration testing goes beyond automated vulnerability scanning and is conducted by agents and teams with demonstrable skills and experience that include technical expertise in network, operating system, and/or application level security. Penetration testing can be used to validate vulnerabilities or determine the degree of penetration resistance of systems to adversaries.",
+      "related_controls": [
+        "RA-05",
+        "RA-10",
+        "SA-11",
+        "SI-02",
+        "SI-06"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.34"
+    ],
+    "iso_27002_2022": [
+      "8.34"
+    ],
+    "cobit_2019": [
+      "MEA04"
+    ],
+    "pci_dss_v4": [
+      "11.4"
+    ],
+    "nist_csf_2": [
+      "ID.IM-02"
+    ],
+    "cis_controls_v8": [
+      "CIS 16.13",
+      "CIS 18",
+      "CIS 18.1",
+      "CIS 18.2",
+      "CIS 18.4",
+      "CIS 18.5"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(f)"
+    ],
+    "apra_cps_234": [
+      "Para 22-23",
+      "Para 24"
+    ],
+    "mas_trm": [
+      "13"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-6.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [
+      "Art.24(1)",
+      "Art.25(1)",
+      "Art.26"
+    ],
+    "bio2": [
+      "8.34"
+    ],
+    "rbi_csf": [
+      "Annex1.18",
+      "ITGRCA.26"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [
+      "BCB.Art.10"
+    ],
+    "hkma_tme1": [
+      "TME1.7.4"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.16.1",
+      "DNB.16.5",
+      "DNB.22.1"
+    ],
+    "cra": [
+      "CRA.I.2a",
+      "CRA.II.3"
+    ],
+    "swift_cscf": [
+      "SWIFT.7.3A"
+    ],
+    "cbuae": [
+      "CR-10"
+    ],
+    "nca_ecc": [
+      "1-8",
+      "2-11"
+    ],
+    "qatar_nia": [
+      "OS"
+    ],
+    "sama_csf": [
+      "1.9"
+    ],
+    "bog_cisd": [
+      "CISD-X"
+    ],
+    "bom_ctrm": [
+      "4.3"
+    ],
+    "cbe_csf": [
+      "OVM-3"
+    ],
+    "cbn_csf": [
+      "Part2.3",
+      "Part3.8"
+    ],
+    "sa_js2": [
+      "JS2-7.7"
+    ],
+    "bot_cyber": [
+      "Ch3.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.TE"
+    ],
+    "eba_ict": [
+      "3.4.6"
+    ],
+    "ecb_croe": [
+      "CROE.2.6.1",
+      "CROE.2.6.2"
+    ],
+    "ffiec_is": [
+      "II.A.2",
+      "IV.A",
+      "IV.A.1",
+      "IV.A.2",
+      "IV.A.3"
+    ],
+    "iosco_cyber": [
+      "SA-3",
+      "TEST-1",
+      "TEST-2",
+      "TEST-4"
+    ],
+    "nydfs_500": [
+      "500.5"
+    ],
+    "sebi_cscrf": [
+      "DE.VA",
+      "VAPT"
+    ],
+    "cmmc_2": [
+      "CA",
+      "RA"
+    ],
+    "nerc_cip": [
+      "CIP-010-4"
+    ],
+    "nrc_73_54": [
+      "RG5.71-C-CA"
+    ],
+    "tsa_psd": [
+      "SD-1 Sec 3",
+      "SD-2 Sec G"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 15"
+    ],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 11"
+    ],
+    "pci_pts": [],
+    "fips_140": [
+      "FIPS 140-3 §7.10"
+    ],
+    "cbest": [
+      "CBEST.3",
+      "CBEST.4"
+    ],
+    "tiber_eu": [
+      "TIBER.PREP",
+      "TIBER.RT"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 3 — SAR",
+      "CEM"
+    ],
+    "isae_3402": [
+      "Clause 6"
+    ],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.300(e)"
+    ],
+    "fda_cyber": [
+      "CRA-1",
+      "ST-2"
+    ],
+    "hitrust_csf": [
+      "06.c"
+    ],
+    "iso_27799": [
+      "18.3",
+      "18.4"
+    ],
+    "lloyds_ms": [
+      "MS8.11",
+      "MS9.2"
+    ],
+    "naic_ds": [
+      "4-monitoring"
+    ],
+    "nhs_dspt": [
+      "NDG-9.8"
+    ],
+    "pra_ss1_23": [
+      "P4.2",
+      "P5.4"
+    ],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "AA-02",
+      "AIS-05",
+      "TVM-06"
+    ],
+    "csa_aicm": [
+      "A&A-02",
+      "AIS-05",
+      "AIS-13",
+      "MDS-03",
+      "TVM-06",
+      "TVM-12"
+    ],
+    "ccss_v9": [
+      "1.02.7",
+      "2.01.2",
+      "2.01.3",
+      "2.03.2"
+    ],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [
+      "TIS-02",
+      "GSP-08",
+      "GSP-15"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

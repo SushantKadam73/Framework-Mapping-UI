@@ -1,0 +1,216 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PE-15",
+  "name": "Water Damage Protection",
+  "family": "PE",
+  "family_name": "Physical and Environmental Protection",
+  "control_class": "Operational",
+  "description": "The organization protects the information system from water damage resulting from broken plumbing lines or other sources of water leakage by providing master shutoff valves that are accessible, working properly, and known to key personnel.",
+  "supplemental_guidance": "None.",
+  "enhancements": "(1) The organization employs mechanisms that, without the need for manual intervention, protect the information system from water damage in the event of a significant water leak.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 109,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PE-15",
+      "name": "Water Damage Protection",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PE-15",
+      "name": "Water Damage Protection",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "9.1.4",
+    "9.2.1"
+  ],
+  "cobit41": [
+    "DS12.4"
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.5"
+    ],
+    "iso_27002_2022": [
+      "7.5"
+    ],
+    "cobit_2019": [
+      "DSS01",
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "PR.IR-02"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "A1.2"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "INF.1",
+      "INF.2"
+    ],
+    "anssi": [
+      "Hygiene.38",
+      "SecNumCloud.12.3"
+    ],
+    "osfi_b13": [
+      "B-13.2.6"
+    ],
+    "finma_circular": [
+      "IV.E(89)"
+    ],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [
+      "7.5"
+    ],
+    "rbi_csf": [
+      "Annex1.3",
+      "ITGRCA.18"
+    ],
+    "fisc": [
+      "FISC.F2"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.5.1"
+    ],
+    "mlps_2": [
+      "8.1.1.6"
+    ],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-10"
+    ],
+    "nca_ecc": [
+      "1-11"
+    ],
+    "qatar_nia": [
+      "PS"
+    ],
+    "sama_csf": [
+      "3.7"
+    ],
+    "uae_ia": [
+      "T6"
+    ],
+    "bog_cisd": [
+      "CISD-XIV"
+    ],
+    "bom_ctrm": [
+      "3.5"
+    ],
+    "cbe_csf": [
+      "CTO-10"
+    ],
+    "cbn_csf": [
+      "Part10"
+    ],
+    "sa_js2": [
+      "JS2-PE"
+    ],
+    "bot_cyber": [
+      "Ch2.8"
+    ],
+    "eba_ict": [
+      "3.4.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.6"
+    ],
+    "ffiec_is": [
+      "II.C.8"
+    ],
+    "iosco_cyber": [
+      "PROT-5"
+    ],
+    "sebi_cscrf": [
+      "PR.PE"
+    ],
+    "cmmc_2": [
+      "PE"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [
+      "RG5.71-B-PE"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [
+      "7"
+    ],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "08.b"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "PHYS.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.5"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-13"
+    ],
+    "csa_aicm": [
+      "DCS-13"
+    ],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

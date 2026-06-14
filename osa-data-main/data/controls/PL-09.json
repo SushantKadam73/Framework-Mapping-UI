@@ -1,0 +1,266 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PL-09",
+  "name": "Central Management",
+  "family": "PL",
+  "family_name": "Planning",
+  "control_class": "Management",
+  "description": "Centrally manage [Assignment: organization-defined parameters].",
+  "supplemental_guidance": "Central management refers to organization-wide management and implementation of selected controls and processes. This includes planning, implementing, assessing, authorizing, and monitoring the organization-defined, centrally managed controls and processes. As the central management of controls is generally associated with the concept of common (inherited) controls, such management promotes and facilitates standardization of control implementations and management and the judicious use of organizational resources. Centrally managed controls and processes may also meet independence requirements for assessments in support of initial and ongoing authorizations to operate and as part of organizational continuous monitoring.\n\nAutomated tools (e.g., security information and event management tools or enterprise security monitoring and management tools) can improve the accuracy, consistency, and availability of information associated with centrally managed controls and processes. Automation can also provide data aggregation and data correlation capabilities; alerting mechanisms; and dashboards to support risk-based decision-making within the organization.\n\nAs part of the control selection processes, organizations determine the controls that may be suitable for central management based on resources and capabilities. It is not always possible to centrally manage every aspect of a control. In such cases, the control can be treated as a hybrid control with the control managed and implemented centrally or at the system level. The controls and control enhancements that are candidates for full or partial central management include but are not limited to: AC-02(1), AC-02(2), AC-02(3), AC-02(4), [AC-04(all)](#ac-4), AC-17(1), AC-17(2), AC-17(3), AC-17(9), AC-18(1), AC-18(3), AC-18(4), AC-18(5), AC-19(4), AC-22, AC-23, AT-02(1), AT-02(2), AT-03(1), AT-03(2), AT-03(3), AT-04, AU-03, AU-06(1), AU-06(3), AU-06(5), AU-06(6), AU-06(9), AU-07(1), AU-07(2), AU-11, AU-13, AU-16, CA-02(1), CA-02(2), CA-02(3), CA-03(1), CA-03(2), CA-03(3), CA-07(1), CA-09, CM-02(2), CM-03(1), CM-03(4), CM-04, CM-06, CM-06(1), CM-07(2), CM-07(4), CM-07(5), [CM-08(all)](#cm-8), CM-09(1), CM-10, CM-11, [CP-07(all)](#cp-7), [CP-08(all)](#cp-8), SC-43, SI-02, SI-03, [SI-04(all)](#si-4), SI-07, SI-08.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "joomla_id": 0,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PL-09",
+      "name": "Central Management",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": null,
+      "baseline_moderate": null,
+      "baseline_high": null,
+      "baseline_privacy": true,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control in Rev 5."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "4.4",
+      "8.1"
+    ],
+    "iso_27002_2022": [],
+    "cobit_2019": [
+      "APO01",
+      "APO13",
+      "EDM01"
+    ],
+    "pci_dss_v4": [
+      "12.1"
+    ],
+    "nist_csf_2": [
+      "DE.AE-03",
+      "PR.PS-01"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "CC1.1",
+      "CC5.3"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.2.2"
+    ],
+    "iec_62443": [
+      "2-1 4.2"
+    ],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(a)"
+    ],
+    "apra_cps_234": [
+      "Para 15"
+    ],
+    "mas_trm": [
+      "4"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ISMS.1",
+      "ORP.1"
+    ],
+    "anssi": [
+      "Hygiene.36",
+      "RGS.1.3"
+    ],
+    "osfi_b13": [
+      "B-13.1.2",
+      "B-13.1.3"
+    ],
+    "finma_circular": [
+      "IV.A(23)",
+      "IV.A(24)",
+      "IV.A(31)"
+    ],
+    "gdpr": [
+      "Art.24(1)",
+      "Art.24(2)"
+    ],
+    "dora": [
+      "Art.5(1)",
+      "Art.5(2)",
+      "Art.6(1)"
+    ],
+    "bio2": [],
+    "rbi_csf": [
+      "ITGRCA.4"
+    ],
+    "fisc": [
+      "FISC.O1",
+      "FISC.T1"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.17",
+      "BCB.Art.2",
+      "LGPD.Art.50",
+      "LGPD.BCB.Integration"
+    ],
+    "hkma_tme1": [
+      "TME1.2.1",
+      "TME1.2.3",
+      "TME1.2.4",
+      "TME1.7.1"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-1",
+      "TM-2",
+      "TM-3",
+      "TM-4"
+    ],
+    "cbuae": [
+      "CR-1"
+    ],
+    "nca_ecc": [
+      "1-1",
+      "1-2"
+    ],
+    "qatar_nia": [
+      "GV"
+    ],
+    "sama_csf": [
+      "1.1",
+      "1.3",
+      "1.8"
+    ],
+    "uae_ia": [
+      "T1"
+    ],
+    "bog_cisd": [
+      "CISD-II"
+    ],
+    "bom_ctrm": [
+      "1.1",
+      "1.4"
+    ],
+    "cbe_csf": [
+      "GOV-1"
+    ],
+    "cbn_csf": [
+      "Part1.1",
+      "Part1.3"
+    ],
+    "sa_js2": [
+      "JS2-4",
+      "JS2-5"
+    ],
+    "bcbs_239": [
+      "Principle 1"
+    ],
+    "bot_cyber": [
+      "Ch1.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.GOV",
+      "PFMI.P2",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.2.1",
+      "3.2.2",
+      "3.3.1"
+    ],
+    "ecb_croe": [
+      "CROE.2.1.1"
+    ],
+    "ffiec_is": [
+      "II.C.2"
+    ],
+    "iosco_cyber": [
+      "GOV-1",
+      "GOV-2",
+      "PFMI-2",
+      "PFMI-3"
+    ],
+    "sebi_cscrf": [
+      "GV.RM"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FMT"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.1-2",
+      "SYSC 13.G.1"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "05.a"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "CRM.1",
+      "GOV.1",
+      "MS8.1"
+    ],
+    "naic_ds": [
+      "4B"
+    ],
+    "nhs_dspt": [
+      "NDG-9.1"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "Art.41(1)",
+      "Art.44(1)",
+      "DR.258",
+      "EIOPA-ICT-4.1",
+      "EIOPA-ICT-4.2"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

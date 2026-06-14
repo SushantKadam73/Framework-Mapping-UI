@@ -1,0 +1,227 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "MP-03",
+  "name": "Media Labeling",
+  "family": "MP",
+  "family_name": "Media Protection",
+  "control_class": "Operational",
+  "description": "The organization: (i) affixes external labels to removable information system media and information system output indicating the distribution limitations, handling caveats and applicable security markings (if any) of the information; and (ii) exempts [Assignment: organization-defined list of media types or hardware components] from labeling so long as they remain within [Assignment: organization-defined protected environment].",
+  "supplemental_guidance": "An organizational assessment of risk guides the selection of media requiring labeling. Organizations document in policy and procedures, the media requiring labeling and the specific measures taken to afford such protection. The rigor with which this control is applied is commensurate with the FIPS 199 security categorization of the information contained on the media. For example, labeling is not required for media containing information determined by the organization to be in the public domain or to be publicly releasable.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 124,
+  "nist_800_53": {
+    "rev4": {
+      "id": "MP-03",
+      "name": "Media Labeling",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "MP-03",
+      "name": "Media Marking",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "7.2.2",
+    "10.7.3",
+    "10.8.2",
+    "15.1.3"
+  ],
+  "cobit41": [
+    "DS11.6"
+  ],
+  "pci_dss_v2": [
+    "9.7",
+    "12.3.4"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.13",
+      "A.7.10"
+    ],
+    "iso_27002_2022": [
+      "5.13",
+      "7.10"
+    ],
+    "cobit_2019": [
+      "APO14",
+      "BAI09"
+    ],
+    "pci_dss_v4": [
+      "9.4"
+    ],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 3"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [
+      "CCC-C16"
+    ],
+    "iso_42001_2023": [
+      "A.7.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "11"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.8",
+      "SecNumCloud.9.2"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.D(78)",
+      "IV.D(79)",
+      "IV.D(80)"
+    ],
+    "gdpr": [
+      "Art.5(1)(f)",
+      "Art.9(1)"
+    ],
+    "dora": [
+      "Art.8(1)"
+    ],
+    "bio2": [
+      "5.13",
+      "7.10"
+    ],
+    "rbi_csf": [
+      "Annex1.12"
+    ],
+    "fisc": [
+      "FISC.F4",
+      "FISC.O9"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.11"
+    ],
+    "hkma_tme1": [
+      "TME1.7.2"
+    ],
+    "mlps_2": [
+      "8.1.10.1"
+    ],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-9"
+    ],
+    "cbuae": [
+      "CR-5"
+    ],
+    "nca_ecc": [
+      "2-7"
+    ],
+    "qatar_nia": [
+      "AM"
+    ],
+    "sama_csf": [
+      "3.9"
+    ],
+    "uae_ia": [
+      "T4"
+    ],
+    "bog_cisd": [
+      "CISD-V"
+    ],
+    "cbe_csf": [
+      "CTO-2"
+    ],
+    "cbn_csf": [
+      "Part3.4"
+    ],
+    "sa_js2": [
+      "JS2-8.2"
+    ],
+    "bcbs_239": [
+      "Principle 11"
+    ],
+    "bot_cyber": [
+      "Ch2.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.3"
+    ],
+    "ffiec_is": [
+      "II.C.13"
+    ],
+    "hipaa_sr": [
+      "§164.310(d)(1)"
+    ],
+    "cmmc_2": [
+      "MP"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "07.b",
+      "09.f"
+    ],
+    "iso_27799": [
+      "5.3",
+      "8.2"
+    ],
+    "lloyds_ms": [
+      "MS8.7"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "DR.266-DataSec"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

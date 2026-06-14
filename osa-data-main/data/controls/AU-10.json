@@ -1,0 +1,238 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AU-10",
+  "name": "Non-Repudiation",
+  "family": "AU",
+  "family_name": "Audit and Accountability",
+  "control_class": "Technical",
+  "description": "The information system provides the capability to determine whether a given individual took a particular action.",
+  "supplemental_guidance": "Examples of particular actions taken by individuals include creating information, sending a message, approving information (e.g., indicating concurrence or signing a contract), and receiving a message. Non-repudiation protects against later false claims by an individual of not having taken a specific action. Non-repudiation protects individuals against later claims by an author of not having authored a particular document, a sender of not having transmitted a message, a receiver of not having received a message, or a signatory of not having signed a document. Non-repudiation services can be used to determine if information originated from an individual, or if an individual took specific actions (e.g., sending an email, signing a contract, approving a procurement request) or received specific information. Non-repudiation services are obtained by employing various techniques or mechanisms (e.g., digital signatures, digital message receipts, time stamps).",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 179,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AU-10",
+      "name": "Non-Repudiation",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AU-10",
+      "name": "Non-Repudiation",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "10.8.2",
+    "10.9.1",
+    "12.3.1"
+  ],
+  "cobit41": [
+    "DS5.11"
+  ],
+  "pci_dss_v2": [
+    "10.5",
+    "10.5.5"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.5",
+      "A.8.15"
+    ],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 8"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.7.5"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "OPS.1.1.5"
+    ],
+    "anssi": [
+      "Hygiene.29",
+      "RGS.2.1",
+      "SecNumCloud.13.7"
+    ],
+    "osfi_b13": [
+      "B-13.3.3"
+    ],
+    "finma_circular": [
+      "IV.C(66)",
+      "IV.C(67)"
+    ],
+    "gdpr": [
+      "Art.5(2)"
+    ],
+    "dora": [
+      "Art.10(1)"
+    ],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.17"
+    ],
+    "fisc": [
+      "FISC.O11",
+      "FISC.T11",
+      "FISC.T12"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.42-45"
+    ],
+    "hkma_tme1": [
+      "TME1.10.3",
+      "TME1.11.2",
+      "TME1.9.3"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [
+      "CRA.I.2f"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-12"
+    ],
+    "cbuae": [
+      "CR-3"
+    ],
+    "nca_ecc": [
+      "2-12"
+    ],
+    "qatar_nia": [
+      "OS"
+    ],
+    "uae_ia": [
+      "T7"
+    ],
+    "bom_ctrm": [
+      "4.2"
+    ],
+    "bcbs_239": [
+      "Principle 3",
+      "Principle 7"
+    ],
+    "hipaa_sr": [
+      "§164.312(c)(2)",
+      "§164.312(e)(2)(i)"
+    ],
+    "iosco_cyber": [
+      "DET-1"
+    ],
+    "sebi_cscrf": [
+      "DE.AU",
+      "RS.AN"
+    ],
+    "cmmc_2": [
+      "AU"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FAU"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.10(e)",
+      "§11.30",
+      "§11.50",
+      "§11.70"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS5.1",
+      "MS8.12"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P-IT.2",
+      "P3.2",
+      "P4.4"
+    ],
+    "solvency_ii": [
+      "Pillar3-Reporting"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "IAM-12"
+    ],
+    "csa_aicm": [
+      "IAM-12"
+    ],
+    "ccss_v9": [
+      "1.01.7",
+      "1.04.5",
+      "1.05.1",
+      "1.05.2",
+      "2.02.2",
+      "2.02.3",
+      "2.04.2"
+    ],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.11",
+      "SCO60.55",
+      "SCO60.62",
+      "SCO60.63",
+      "SCO60.66",
+      "SCO60.70",
+      "SCO60.71",
+      "SCO60.73",
+      "SCO60.82"
+    ],
+    "bssc": [
+      "TIS-05",
+      "KMS-08"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-05",
+      "SEC-CD-15",
+      "SEC-CD-16"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

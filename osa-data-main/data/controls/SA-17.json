@@ -1,0 +1,331 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-17",
+  "name": "Developer Security and Privacy Architecture and Design",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "Management",
+  "description": "Require the developer of the system, system component, or system service to produce a design specification and security and privacy architecture that: a. Is consistent with the organization's security and privacy architecture that is an integral part of the organization's enterprise architecture; b. Accurately and completely describes the required security and privacy functionality, and the allocation of controls among physical and logical components; and c. Expresses how individual security and privacy functions, mechanisms, and services work together to provide required security and privacy capabilities and a unified approach to protection.",
+  "supplemental_guidance": "Developer security and privacy architecture and design are directed at external developers, although they could also be applied to internal (in-house) development. In contrast, PL-08 is directed at internal developers to ensure that organizations develop a security and privacy architecture that is integrated with the enterprise architecture.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": true,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-17",
+      "name": "Developer Security Architecture and Design",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-17",
+      "name": "Developer Security and Privacy Architecture and Design",
+      "description": "Require the developer of the system, system component, or system service to produce a design specification and security and privacy architecture that: a. Is consistent with the organization's security and privacy architecture that is an integral part of the organization's enterprise architecture; b. Accurately and completely describes the required security and privacy functionality, and the allocation of controls among physical and logical components; and c. Expresses how individual security and privacy functions, mechanisms, and services work together to provide required security and privacy capabilities and a unified approach to protection.",
+      "discussion": "Developer security and privacy architecture and design are directed at external developers, although they could also be applied to internal (in-house) development. In contrast, PL-08 is directed at internal developers to ensure that organizations develop a security and privacy architecture that is integrated with the enterprise architecture.",
+      "related_controls": [
+        "PL-02",
+        "PL-08",
+        "PM-07",
+        "SA-03",
+        "SA-04",
+        "SA-08",
+        "SC-07"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.25",
+      "A.8.27",
+      "A.8.28"
+    ],
+    "iso_27002_2022": [
+      "8.25",
+      "8.27"
+    ],
+    "cobit_2019": [
+      "APO03",
+      "BAI03"
+    ],
+    "pci_dss_v4": [
+      "6.2"
+    ],
+    "nist_csf_2": [
+      "PR.PS-06"
+    ],
+    "cis_controls_v8": [
+      "CIS 16",
+      "CIS 16.10",
+      "CIS 16.14"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "5",
+      "6"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [
+      "8.25",
+      "8.27"
+    ],
+    "rbi_csf": [
+      "Annex1.6"
+    ],
+    "fisc": [
+      "FISC.O10",
+      "FISC.T1",
+      "FISC.T6"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.3.2",
+      "TME1.7.3"
+    ],
+    "mlps_2": [
+      "8.1.2.3",
+      "8.1.3.6",
+      "8.1.4.6"
+    ],
+    "dnb_good_practice": [
+      "DNB.2.1"
+    ],
+    "cra": [
+      "CRA.I.1"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-7"
+    ],
+    "cbuae": [
+      "CR-6"
+    ],
+    "nca_ecc": [
+      "1-6"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "1.4",
+      "3.2"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-SDLC"
+    ],
+    "bom_ctrm": [
+      "3.1",
+      "3.11"
+    ],
+    "cbe_csf": [
+      "CTO-4"
+    ],
+    "cbn_csf": [
+      "Part5.1"
+    ],
+    "sa_js2": [
+      "JS2-SA"
+    ],
+    "bcbs_239": [
+      "Principle 2",
+      "Principle 6"
+    ],
+    "bot_cyber": [
+      "Ch2.5",
+      "Ch6.2"
+    ],
+    "eba_ict": [
+      "3.6.2"
+    ],
+    "ffiec_is": [
+      "II.C.17",
+      "II.C.2"
+    ],
+    "iosco_cyber": [
+      "PROT-6"
+    ],
+    "nydfs_500": [
+      "500.8"
+    ],
+    "sebi_cscrf": [
+      "PR.AS"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [
+      "SD-2 Sec F"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "ARCHITECTURE"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "F"
+    ],
+    "fips_140": [
+      "FIPS 140-3 §7.2"
+    ],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 1 — ST",
+      "CC Part 3 — SAR"
+    ],
+    "isae_3402": [
+      "Clause 9"
+    ],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.10(a)"
+    ],
+    "fda_cyber": [
+      "SPDF-1",
+      "SPDF-3",
+      "TM-2"
+    ],
+    "hitrust_csf": [
+      "10.b",
+      "10.d"
+    ],
+    "iso_27799": [
+      "14.2"
+    ],
+    "lloyds_ms": [
+      "BP2.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P3.1",
+      "P3.5"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.11"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.51"
+    ],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Requiring developers to design security architectures with proper authentication, least privilege, and account management controls reduces the attack surface for valid account exploitation by building credential protections into system design."
+    },
+    {
+      "id": "T1482",
+      "name": "Domain Trust Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Developer security architecture requirements that specify trust boundary isolation, domain trust minimization, and proper inter-domain authentication reduce adversary ability to discover and exploit domain trust relationships."
+    },
+    {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security architecture requirements mandating elimination of default accounts, unique credential provisioning, and secure-by-design authentication directly prevent adversary exploitation of unchanged default credentials."
+    },
+    {
+      "id": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Developer security architecture requiring centralized identity management, elimination of local-only accounts where possible, and strong local authentication design reduces the attack surface for local account exploitation."
+    },
+    {
+      "id": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security architecture requirements for cloud deployments—including federated identity, conditional access, and least-privilege IAM design—reduce adversary ability to exploit cloud account vulnerabilities."
+    },
+    {
+      "id": "T1134.005",
+      "name": "SID-History Injection",
+      "tactics": [
+        "defense-evasion",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Developer security architecture that designs proper SID filtering, eliminates unnecessary trust relationships, and implements domain isolation prevents SID-History injection by removing the architectural conditions that enable it."
+    },
+    {
+      "id": "T1574.002",
+      "name": "DLL Side-Loading",
+      "tactics": [
+        "defense-evasion",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security architecture requirements mandating proper DLL search order configuration, manifest-based loading, and elimination of side-loading opportunities prevent DLL side-loading by designing out the vulnerable loading patterns."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

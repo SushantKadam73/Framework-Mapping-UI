@@ -1,0 +1,167 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AC-09",
+  "name": "Previous Logon Notification",
+  "family": "AC",
+  "family_name": "Access Control",
+  "control_class": "Technical",
+  "description": "The information system notifies the user, upon successful logon, of the date and time of the last logon, and the number of unsuccessful logon attempts since the last successful logon.",
+  "supplemental_guidance": "None.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 31,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AC-09",
+      "name": "Previous Logon Notification",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AC-09",
+      "name": "Previous Logon Notification",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "11.5.1"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(i)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "9"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.4"
+    ],
+    "anssi": [
+      "Hygiene.29",
+      "SecNumCloud.13.7"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)"
+    ],
+    "gdpr": [
+      "Art.32(1)(d)",
+      "Art.5(1)(f)"
+    ],
+    "dora": [
+      "Art.10(1)"
+    ],
+    "bio2": [],
+    "rbi_csf": [],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "qatar_nia": [
+      "AC"
+    ],
+    "sama_csf": [
+      "3.1"
+    ],
+    "uae_ia": [
+      "T9"
+    ],
+    "bom_ctrm": [
+      "3.3"
+    ],
+    "bot_cyber": [
+      "Ch2.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.1"
+    ],
+    "ffiec_is": [
+      "II.C.15"
+    ],
+    "iosco_cyber": [
+      "PROT-1"
+    ],
+    "cmmc_2": [
+      "AC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "01.c"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

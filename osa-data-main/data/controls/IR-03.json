@@ -1,0 +1,283 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "IR-03",
+  "name": "Incident Response Testing And Exercises",
+  "family": "IR",
+  "family_name": "Incident Response",
+  "control_class": "Operational",
+  "description": "The organization tests and/or exercises the incident response capability for the information system [Assignment: organization-defined frequency, at least annually] using [Assignment: organization-defined tests and/or exercises] to determine the incident response effectiveness and documents the results.",
+  "supplemental_guidance": "NIST Special Publication 800-84 provides guidance on test, training, and exercise programs for information technology plans and capabilities.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 137,
+  "nist_800_53": {
+    "rev4": {
+      "id": "IR-03",
+      "name": "Incident Response Testing And Exercises",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "IR-03",
+      "name": "Incident Response Testing",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "14.1.5"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "12.9.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.24",
+      "A.5.27"
+    ],
+    "iso_27002_2022": [
+      "5.24",
+      "5.27"
+    ],
+    "cobit_2019": [
+      "DSS02"
+    ],
+    "pci_dss_v4": [
+      "12.10"
+    ],
+    "nist_csf_2": [
+      "ID.IM-02",
+      "ID.IM-04",
+      "RC.RP-06"
+    ],
+    "cis_controls_v8": [
+      "CIS 16.3",
+      "CIS 17",
+      "CIS 17.7",
+      "CIS 17.8"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.8.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(b)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "SS1/21-6.1",
+      "SS1/21-6.2"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.35",
+      "SecNumCloud.17.2"
+    ],
+    "osfi_b13": [
+      "B-13.2.5",
+      "B-13.3.4",
+      "B-13.3.5"
+    ],
+    "finma_circular": [
+      "IV.A(41)",
+      "IV.D(75)",
+      "IV.D(76)",
+      "IV.D(77)"
+    ],
+    "gdpr": [
+      "Art.32(1)(d)",
+      "Art.33(5)"
+    ],
+    "dora": [
+      "Art.17(2)",
+      "Art.24(1)"
+    ],
+    "bio2": [
+      "5.24",
+      "5.27"
+    ],
+    "rbi_csf": [
+      "Annex1.19",
+      "ITGRCA.27"
+    ],
+    "fisc": [
+      "FISC.O4"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.5"
+    ],
+    "hkma_tme1": [
+      "TME1.6.3",
+      "TME1.7.5"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.11.2"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-13"
+    ],
+    "cbuae": [
+      "CR-9"
+    ],
+    "nca_ecc": [
+      "2-13"
+    ],
+    "qatar_nia": [
+      "IM"
+    ],
+    "sama_csf": [
+      "3.6"
+    ],
+    "uae_ia": [
+      "T11"
+    ],
+    "bog_cisd": [
+      "CISD-VII",
+      "CISD-X"
+    ],
+    "bom_ctrm": [
+      "5.1"
+    ],
+    "cbe_csf": [
+      "CD-2"
+    ],
+    "cbn_csf": [
+      "Part3.6",
+      "Part3.8"
+    ],
+    "sa_js2": [
+      "JS2-7.4"
+    ],
+    "bot_cyber": [
+      "Ch4.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.RR",
+      "CG.TE",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.5(d)",
+      "3.7.4"
+    ],
+    "ecb_croe": [
+      "CROE.2.5.1",
+      "CROE.2.6.1"
+    ],
+    "ffiec_is": [
+      "III.D"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(6)(i)"
+    ],
+    "iosco_cyber": [
+      "RR-1",
+      "RR-5",
+      "TEST-1",
+      "TEST-4"
+    ],
+    "nydfs_500": [
+      "500.16"
+    ],
+    "sebi_cscrf": [
+      "CCMP",
+      "RS.MA"
+    ],
+    "cmmc_2": [
+      "IR"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "RESPONSE"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.10"
+    ],
+    "tiber_eu": [
+      "TIBER.BT",
+      "TIBER.CLOSE"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "INC-1"
+    ],
+    "hitrust_csf": [
+      "11.a"
+    ],
+    "iso_27799": [
+      "16.1"
+    ],
+    "lloyds_ms": [
+      "CRM.3",
+      "MS8.5",
+      "MS9.2"
+    ],
+    "naic_ds": [
+      "4F-a"
+    ],
+    "nhs_dspt": [
+      "NDG-6.1"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.9"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "BCR-10",
+      "SEF-04"
+    ],
+    "csa_aicm": [
+      "BCR-10",
+      "SEF-04"
+    ],
+    "ccss_v9": [
+      "1.06.3"
+    ],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": [
+      "SEC-CD-11"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "corrective"
+}

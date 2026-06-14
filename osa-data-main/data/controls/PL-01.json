@@ -1,0 +1,394 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PL-01",
+  "name": "Security Planning Policy And Procedures",
+  "family": "PL",
+  "family_name": "Planning",
+  "control_class": "Management",
+  "description": "The organization develops, disseminates, and periodically reviews/updates: (i) a formal, documented, security planning policy that addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and (ii) formal, documented procedures to facilitate the implementation of the security planning policy and associated security planning controls.",
+  "supplemental_guidance": "The security planning policy and procedures are consistent with applicable laws, Executive Orders, directives, policies, regulations, standards, and guidance. The security planning policy addresses the overall policy requirements for confidentiality, integrity, and availability and can be included as part of the general information security policy for the organization. Security planning procedures can be developed for the security program in general, and for a particular information system, when required. NIST Special Publication 800-18 provides guidance on security planning. NIST Special Publication 800-12 provides guidance on security policies and procedures.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 89,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PL-01",
+      "name": "Security Planning Policy And Procedures",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PL-01",
+      "name": "Policy and Procedures",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Security Planning Policy and Procedures' Requires the selection (one or more) of organization-level; mission/business process-level; system-level planning policies Adds text requiring consistency with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines Requires the designation of a specific official to manage the development, documentation, and dissemination of the planning policy and procedures New parameters require update to policy and procedures as a result of specified events in addition to specified frequency Discussion amplifies the need for policy and procedures for risk management, and to help provide security and privacy assurance, adds \"privacy to discussion"
+    }
+  },
+  "iso17799": [
+    "6.1",
+    "15.1.1"
+  ],
+  "cobit41": [
+    "DS5.2",
+    "PC5"
+  ],
+  "pci_dss_v2": [
+    "12.5.1"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "5.2",
+      "5.3",
+      "A.5.1",
+      "A.5.2"
+    ],
+    "iso_27002_2022": [
+      "5.1",
+      "5.2"
+    ],
+    "cobit_2019": [
+      "APO01",
+      "APO13"
+    ],
+    "pci_dss_v4": [
+      "1.1",
+      "10.1",
+      "11.1",
+      "12.1",
+      "3.1",
+      "4.1",
+      "5.1",
+      "7.1",
+      "8.1",
+      "9.1"
+    ],
+    "nist_csf_2": [
+      "GV.PO-01",
+      "GV.PO-02",
+      "GV.RR-02"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "CC1.2-POF1",
+      "CC1.4-POF1",
+      "CC1.5",
+      "CC2.2",
+      "CC2.2-POF1",
+      "CC2.2-POF7",
+      "CC2.3",
+      "CC3.1",
+      "CC3.4",
+      "CC5.2",
+      "CC5.3",
+      "CC5.3-POF1",
+      "CC5.3-POF6",
+      "CC7.2-POF1",
+      "P1.1-POF5",
+      "PI1.2",
+      "PI1.3"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.2.2",
+      "A.2.3",
+      "A.9.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(a)"
+    ],
+    "apra_cps_234": [
+      "Para 18"
+    ],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "SS1/21-3.2"
+    ],
+    "bsi_grundschutz": [
+      "ORP.1"
+    ],
+    "anssi": [
+      "Hygiene.2",
+      "Hygiene.36",
+      "RGS.1.3",
+      "SecNumCloud.6.1"
+    ],
+    "osfi_b13": [
+      "B-13.1.2",
+      "B-13.1.3"
+    ],
+    "finma_circular": [
+      "IV.A(23)",
+      "IV.A(24)",
+      "IV.B.a(48)"
+    ],
+    "gdpr": [
+      "Art.24(1)",
+      "Art.25(1)"
+    ],
+    "dora": [
+      "Art.5(1)",
+      "Art.6(1)"
+    ],
+    "bio2": [
+      "5.1",
+      "5.2"
+    ],
+    "rbi_csf": [
+      "ITGRCA.4",
+      "ITGRCA.24"
+    ],
+    "fisc": [
+      "FISC.O1",
+      "FISC.T1"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.2",
+      "LGPD.Art.50",
+      "LGPD.BCB.Integration"
+    ],
+    "hkma_tme1": [
+      "TME1.2.5",
+      "TME1.7.1"
+    ],
+    "mlps_2": [
+      "8.1.5.3",
+      "8.1.6"
+    ],
+    "dnb_good_practice": [
+      "DNB.1.1",
+      "DNB.1.2",
+      "DNB.5.1",
+      "DNB.5.2"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-2",
+      "TM-3"
+    ],
+    "cbuae": [
+      "CR-14"
+    ],
+    "nca_ecc": [
+      "1-1",
+      "1-3",
+      "1-4"
+    ],
+    "qatar_nia": [
+      "GV"
+    ],
+    "sama_csf": [
+      "1.1",
+      "1.2",
+      "1.5"
+    ],
+    "uae_ia": [
+      "T1",
+      "T3"
+    ],
+    "bog_cisd": [
+      "CISD-COMP",
+      "CISD-I",
+      "CISD-ISMS"
+    ],
+    "bom_ctrm": [
+      "1.3",
+      "3.1"
+    ],
+    "cbe_csf": [
+      "GOV-1",
+      "GOV-3"
+    ],
+    "cbn_csf": [
+      "Part1.3",
+      "Part6.2"
+    ],
+    "popia": [
+      "s19",
+      "s8"
+    ],
+    "sa_js2": [
+      "JS2-4",
+      "JS2-5"
+    ],
+    "bcbs_239": [
+      "Principle 1"
+    ],
+    "bot_cyber": [
+      "Ch1.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.GOV",
+      "PFMI.P2"
+    ],
+    "eba_ict": [
+      "3.2.1",
+      "3.2.2",
+      "3.3.1",
+      "3.4.1",
+      "3.6.1"
+    ],
+    "ecb_croe": [
+      "CROE.2.1.1"
+    ],
+    "ffiec_is": [
+      "I.B",
+      "II.C.1"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(i)",
+      "§164.308(a)(2)",
+      "§164.316(a)"
+    ],
+    "iosco_cyber": [
+      "GOV-1",
+      "GOV-2",
+      "PFMI-2"
+    ],
+    "nydfs_500": [
+      "500.2",
+      "500.3",
+      "500.4"
+    ],
+    "sebi_cscrf": [
+      "GV.PO"
+    ],
+    "cmmc_2": [
+      "CA"
+    ],
+    "nerc_cip": [
+      "CIP-003-9"
+    ],
+    "nrc_73_54": [
+      "73.54(b)",
+      "RG5.71-C-PL"
+    ],
+    "tsa_psd": [
+      "SD-2 Sec E"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [
+      "Order 706"
+    ],
+    "doe_c2m2": [
+      "PROGRAM"
+    ],
+    "api_1164": [],
+    "awia": [
+      "AWWA Sec 1"
+    ],
+    "iaea_nss": [
+      "Sec 3"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.1"
+    ],
+    "tiber_eu": [
+      "TIBER.PREP"
+    ],
+    "pci_hsm": [
+      "1"
+    ],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 1"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.1-2",
+      "SYSC 13.3",
+      "SYSC 13.6.5"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(j)"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "00.a",
+      "04.a",
+      "05.a",
+      "13.a"
+    ],
+    "iso_27799": [
+      "5.1",
+      "5.2",
+      "6.2"
+    ],
+    "lloyds_ms": [
+      "MS8.1",
+      "MS8.2"
+    ],
+    "naic_ds": [
+      "4",
+      "4C"
+    ],
+    "nhs_dspt": [
+      "NDG-9.1"
+    ],
+    "pra_ss1_23": [
+      "P2.1",
+      "P2.3"
+    ],
+    "solvency_ii": [
+      "Art.41(1)",
+      "Art.41(3)",
+      "DR.258",
+      "EIOPA-ICT-4.1"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DSP-01",
+      "GRC-01",
+      "GRC-03"
+    ],
+    "csa_aicm": [
+      "DSP-01",
+      "GRC-01",
+      "GRC-03",
+      "MDS-01"
+    ],
+    "ccss_v9": [
+      "1.01.5",
+      "1.02.5"
+    ],
+    "mica": [
+      "Art.34(1)",
+      "Art.59(1)",
+      "Art.62(7)"
+    ],
+    "basel_sco60": [
+      "SCO60.1",
+      "SCO60.3",
+      "SCO60.60"
+    ],
+    "bssc": [
+      "NOS-01",
+      "TIS-01",
+      "KMS-01",
+      "GSP-01"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-01",
+      "SEC-CD-19"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

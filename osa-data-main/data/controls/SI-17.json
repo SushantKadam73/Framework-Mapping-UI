@@ -1,0 +1,167 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SI-17",
+  "name": "Fail-safe Procedures",
+  "family": "SI",
+  "family_name": "System and Information Integrity",
+  "control_class": "Operational",
+  "description": "Implement the indicated fail-safe procedures when the indicated failures occur: [Assignment: organization-defined parameters].",
+  "supplemental_guidance": "Failure conditions include the loss of communications among critical system components or between system components and operational facilities. Fail-safe procedures include alerting operator personnel and providing specific instructions on subsequent steps to take. Subsequent steps may include doing nothing, reestablishing system settings, shutting down processes, restarting the system, or contacting designated organizational personnel.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "joomla_id": 0,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SI-17",
+      "name": "Fail-safe Procedures",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SI-17",
+      "name": "Fail-safe Procedures",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": null,
+      "baseline_moderate": null,
+      "baseline_high": null,
+      "baseline_privacy": null,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant title changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(c)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "8"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [
+      "B-13.2.6"
+    ],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.19"
+    ],
+    "fisc": [
+      "FISC.O5"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.6.2"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [
+      "CRA.I.2h"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-14"
+    ],
+    "cbuae": [
+      "CR-13"
+    ],
+    "nca_ecc": [
+      "3-1"
+    ],
+    "bog_cisd": [
+      "CISD-BCM"
+    ],
+    "bom_ctrm": [
+      "5.2"
+    ],
+    "cbe_csf": [
+      "OVM-2"
+    ],
+    "cbn_csf": [
+      "Part3.7"
+    ],
+    "sa_js2": [
+      "JS2-7.5"
+    ],
+    "bcbs_239": [
+      "Principle 5"
+    ],
+    "bot_cyber": [
+      "Ch4.2"
+    ],
+    "sebi_cscrf": [
+      "RC.RP"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.8.2"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "SA-6"
+    ],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.6"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-7.4"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "corrective"
+}

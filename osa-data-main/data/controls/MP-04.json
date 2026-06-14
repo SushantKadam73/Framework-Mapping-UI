@@ -1,0 +1,309 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "MP-04",
+  "name": "Media Storage",
+  "family": "MP",
+  "family_name": "Media Protection",
+  "control_class": "Operational",
+  "description": "The organization physically controls and securely stores information system media within controlled areas.",
+  "supplemental_guidance": "Information system media includes both digital media (e.g., diskettes, magnetic tapes, external/removable hard drives, flash/thumb drives, compact disks, digital video disks) and non-digital media (e.g., paper, microfilm). A controlled area is any area or space for which the organization has confidence that the physical and procedural protections provided are sufficient to meet the requirements established for protecting the information and/or information system. This control applies to portable and mobile computing and communications devices with information storage capability (e.g., notebook computers, personal digital assistants, cellular telephones). Telephone systems are also considered information systems and may have the capability to store information on internal media (e.g., on voicemail systems). Since telephone systems do not have, in most cases, the identification, authentication, and access control mechanisms typically employed in other information systems, organizational personnel exercise extreme caution in the types of information stored on telephone voicemail systems. An organizational assessment of risk guides the selection of media and associated information contained on that media requiring physical protection. Organizations document in policy and procedures, the media requiring physical protection and the specific measures taken to afford such protection. The rigor with which this control is applied is commensurate with the FIPS 199 security categorization of the information contained on the media. For example, fewer protection measures are needed for media containing information determined by the organization to be in the public domain, to be publicly releasable, or to have limited or no adverse impact on the organization or individuals if accessed by other than authorized personnel. In these situations, it is assumed that the physical access controls to the facility where the media resides provide adequate protection. The organization protects information system media identified by the organization until the media are destroyed or sanitized using approved equipment, techniques, and procedures. As part of a defense-in-depth protection strategy, the organization considers routinely encrypting information at rest on selected secondary storage devices. FIPS 199 security categorization guides the selection of appropriate candidates for secondary storage encryption. The organization implements effective cryptographic key management in support of secondary storage encryption and provides protections to maintain the availability of the information in the event of the loss of cryptographic keys by users. NIST Special Publications 800-56 and 800-57 provide guidance on cryptographic key establishment and cryptographic key management. Related security controls: CP-09, RA-02.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 125,
+  "nist_800_53": {
+    "rev4": {
+      "id": "MP-04",
+      "name": "Media Storage",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "MP-04",
+      "name": "Media Storage",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "10.7.1",
+    "10.7.2",
+    "10.7.3",
+    "10.7.4",
+    "15.1.3"
+  ],
+  "cobit41": [
+    "DS11.2",
+    "DS11.6"
+  ],
+  "pci_dss_v2": [
+    "9.5",
+    "9.6"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.10",
+      "A.7.7"
+    ],
+    "iso_27002_2022": [
+      "7.10",
+      "7.7"
+    ],
+    "cobit_2019": [
+      "APO14",
+      "BAI09"
+    ],
+    "pci_dss_v4": [
+      "9.4"
+    ],
+    "nist_csf_2": [
+      "PR.DS-01"
+    ],
+    "cis_controls_v8": [
+      "CIS 3",
+      "CIS 3.9"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [
+      "CCC-C16"
+    ],
+    "iso_42001_2023": [
+      "A.4.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "11"
+    ],
+    "pra_op_resilience": [
+      "SS2/21-11.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.19",
+      "Hygiene.37",
+      "SecNumCloud.12.1",
+      "SecNumCloud.9.2"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.D(78)",
+      "IV.D(81)",
+      "IV.D(82)"
+    ],
+    "gdpr": [
+      "Art.32(1)(a)",
+      "Art.5(1)(f)"
+    ],
+    "dora": [
+      "Art.9(4)(a)",
+      "Art.9(4)(b)"
+    ],
+    "bio2": [
+      "7.10",
+      "7.7"
+    ],
+    "rbi_csf": [
+      "Annex1.12",
+      "Annex1.15"
+    ],
+    "fisc": [
+      "FISC.F4"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.46"
+    ],
+    "hkma_tme1": [
+      "TME1.6.5",
+      "TME1.7.2",
+      "TME1.9.2"
+    ],
+    "mlps_2": [
+      "8.1.10.1"
+    ],
+    "dnb_good_practice": [
+      "DNB.11.3",
+      "DNB.12.1",
+      "DNB.12.3",
+      "DNB.2.2"
+    ],
+    "cra": [
+      "CRA.I.2e"
+    ],
+    "swift_cscf": [
+      "SWIFT.3.1"
+    ],
+    "cbb_tm": [
+      "TM-9"
+    ],
+    "cbuae": [
+      "CR-5"
+    ],
+    "nca_ecc": [
+      "2-6",
+      "2-7",
+      "2-9"
+    ],
+    "qatar_nia": [
+      "AM"
+    ],
+    "sama_csf": [
+      "3.9"
+    ],
+    "uae_ia": [
+      "T4"
+    ],
+    "bog_cisd": [
+      "CISD-V"
+    ],
+    "cbe_csf": [
+      "CTO-2"
+    ],
+    "cbn_csf": [
+      "Part3.4"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-8.2"
+    ],
+    "bcbs_239": [
+      "Principle 11"
+    ],
+    "bot_cyber": [
+      "Ch2.3"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.3"
+    ],
+    "ffiec_is": [
+      "II.C.13",
+      "II.C.13(a)",
+      "II.C.5"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(7)(ii)(A)",
+      "§164.310(d)(1)",
+      "§164.310(d)(2)(iii)",
+      "§164.310(d)(2)(iv)"
+    ],
+    "nydfs_500": [
+      "500.15"
+    ],
+    "sebi_cscrf": [
+      "PR.DS"
+    ],
+    "cmmc_2": [
+      "MP"
+    ],
+    "nerc_cip": [
+      "CIP-011-3"
+    ],
+    "nrc_73_54": [
+      "RG5.71-B-MA"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 8"
+    ],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.9"
+    ],
+    "tiber_eu": [],
+    "pci_hsm": [
+      "5"
+    ],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.10(c)"
+    ],
+    "fda_cyber": [
+      "SA-4"
+    ],
+    "hitrust_csf": [
+      "07.b",
+      "09.d",
+      "09.f"
+    ],
+    "iso_27799": [
+      "12.3"
+    ],
+    "lloyds_ms": [
+      "MS8.7"
+    ],
+    "naic_ds": [
+      "4-encryption",
+      "4B"
+    ],
+    "nhs_dspt": [
+      "NDG-1.1"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "DR.266-DataSec"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-05"
+    ],
+    "csa_aicm": [
+      "DCS-05"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.40(1)",
+      "Art.55(1)",
+      "Art.63(1)",
+      "Art.97(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.61",
+      "SCO60.63"
+    ],
+    "bssc": [
+      "NOS-08",
+      "TIS-07",
+      "KMS-03",
+      "KMS-05",
+      "KMS-09",
+      "KMS-10"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-04",
+      "SEC-CD-06",
+      "SEC-CD-16"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

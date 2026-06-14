@@ -1,0 +1,260 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-22",
+  "name": "Architecture And Provisioning For Name / Address Resolution Service",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "The information systems that collectively provide name/address resolution service for an organization are fault tolerant and implement role separation.",
+  "supplemental_guidance": "A domain name system (DNS) server is an example of an information system that provides name/address resolution service. To eliminate single points of failure and to enhance redundancy, there are typically at least two authoritative domain name system (DNS) servers, one configured as primary and the other as secondary. Additionally, the two servers are commonly located in two different network subnets and geographically separated (i.e., not located in the same physical facility). If organizational information technology resources are divided into those resources belonging to internal networks and those resources belonging to external networks, authoritative DNS servers with two roles (internal and external) are established. The DNS server with the internal role provides name/address resolution information pertaining to both internal and external information technology resources while the DNS server with the external role only provides name/address resolution information pertaining to external information technology resources. The list of clients who can access the authoritative DNS server of a particular role is also specified. NIST Special Publication 800-81 provides guidance on secure DNS deployment.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 82,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-22",
+      "name": "Architecture And Provisioning For Name / Address Resolution Service",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-22",
+      "name": "Architecture and Provisioning for Name/Address Resolution Service",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "None."
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "2.2.1"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 4.9"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.23",
+      "SecNumCloud.14.1"
+    ],
+    "osfi_b13": [
+      "B-13.2.2",
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.C(62)"
+    ],
+    "gdpr": [
+      "Art.32(1)(a)"
+    ],
+    "dora": [
+      "Art.9(4)(a)"
+    ],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.4"
+    ],
+    "fisc": [
+      "FISC.T3"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.18.4"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-8"
+    ],
+    "cbuae": [
+      "CR-7"
+    ],
+    "nca_ecc": [
+      "2-5"
+    ],
+    "qatar_nia": [
+      "CS"
+    ],
+    "sama_csf": [
+      "3.3"
+    ],
+    "uae_ia": [
+      "T8"
+    ],
+    "bog_cisd": [
+      "CISD-VI"
+    ],
+    "bom_ctrm": [
+      "3.2"
+    ],
+    "cbe_csf": [
+      "CTO-6"
+    ],
+    "cbn_csf": [
+      "Part3.3"
+    ],
+    "sa_js2": [
+      "JS2-7.2"
+    ],
+    "bcbs_239": [
+      "Principle 2"
+    ],
+    "bot_cyber": [
+      "Ch2.4"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.5"
+    ],
+    "ffiec_is": [
+      "II.C.6"
+    ],
+    "sebi_cscrf": [
+      "PR.NS"
+    ],
+    "cmmc_2": [
+      "SC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "09.e"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.9"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.6"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1071",
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Fault-tolerant DNS architecture with role separation between internal and external resolvers prevents adversaries from leveraging single-point DNS failures to redirect application-layer C2 traffic."
+    },
+    {
+      "id": "T1568",
+      "name": "Dynamic Resolution",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Redundant, integrity-protected DNS infrastructure with DNSSEC validation detects and prevents dynamic resolution techniques where adversaries use DNS to locate C2 infrastructure dynamically."
+    },
+    {
+      "id": "T1071.001",
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Reliable DNS resolution through redundant authoritative servers ensures that web protocol connections resolve to legitimate endpoints rather than adversary-controlled IP addresses."
+    },
+    {
+      "id": "T1071.002",
+      "name": "File Transfer Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Fault-tolerant DNS ensures file transfer protocol connections resolve correctly, preventing adversaries from exploiting DNS failures to redirect FTP sessions to malicious servers."
+    },
+    {
+      "id": "T1071.003",
+      "name": "Mail Protocols",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Redundant DNS with internal/external role separation ensures mail protocol MX record resolution integrity, preventing adversaries from redirecting email through DNS manipulation."
+    },
+    {
+      "id": "T1071.004",
+      "name": "DNS",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Authoritative DNS architecture with DNSSEC signing and validation directly protects against DNS-based C2 by ensuring query responses have not been forged or manipulated by adversaries."
+    },
+    {
+      "id": "T1568.002",
+      "name": "Domain Generation Algorithms",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Fault-tolerant DNS with response policy zones and DNSSEC validation enables detection and blocking of domain generation algorithm queries by identifying anomalous resolution patterns and unsigned responses."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

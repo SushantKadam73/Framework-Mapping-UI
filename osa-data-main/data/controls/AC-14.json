@@ -1,0 +1,192 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AC-14",
+  "name": "Permitted Actions Without Identification Or Authentication",
+  "family": "AC",
+  "family_name": "Access Control",
+  "control_class": "Technical",
+  "description": "The organization identifies and documents specific user actions that can be performed on the information system without identification or authentication.",
+  "supplemental_guidance": "The organization allows limited user activity without identification and authentication for public websites or other publicly available information systems (e.g., individuals accessing a federal information system at http://www.firstgov.gov). Related security control: IA-02.",
+  "enhancements": "(1) The organization permits actions to be performed without identification and authentication only to the extent necessary to accomplish mission objectives.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 38,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AC-14",
+      "name": "Permitted Actions Without Identification Or Authentication",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AC-14",
+      "name": "Permitted Actions Without Identification or Authentication",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "None."
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [
+      "5.15"
+    ],
+    "cobit_2019": [
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(i)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "9"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.4"
+    ],
+    "anssi": [
+      "Hygiene.11",
+      "SecNumCloud.10.1"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)"
+    ],
+    "gdpr": [
+      "Art.25(2)"
+    ],
+    "dora": [
+      "Art.9(4)(c)"
+    ],
+    "bio2": [
+      "5.15"
+    ],
+    "rbi_csf": [
+      "Annex1.8"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-6"
+    ],
+    "cbuae": [
+      "CR-4"
+    ],
+    "nca_ecc": [
+      "2-2"
+    ],
+    "qatar_nia": [
+      "AC"
+    ],
+    "sama_csf": [
+      "3.1"
+    ],
+    "uae_ia": [
+      "T9"
+    ],
+    "bog_cisd": [
+      "CISD-VIII"
+    ],
+    "cbe_csf": [
+      "CTO-1"
+    ],
+    "bot_cyber": [
+      "Ch2.2"
+    ],
+    "hipaa_sr": [
+      "§164.312(a)(2)(ii)"
+    ],
+    "cmmc_2": [
+      "AC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "SA-1"
+    ],
+    "hitrust_csf": [],
+    "iso_27799": [
+      "9.2"
+    ],
+    "lloyds_ms": [
+      "MS8.3"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1137.002",
+      "name": "Office Test",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Restricting unauthenticated actions ensures that Office Test registry key modifications require proper identification and authentication, preventing adversaries from anonymously configuring persistent Office startup code execution."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

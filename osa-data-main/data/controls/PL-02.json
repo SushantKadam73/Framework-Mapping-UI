@@ -1,0 +1,376 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PL-02",
+  "name": "System Security Plan",
+  "family": "PL",
+  "family_name": "Planning",
+  "control_class": "Management",
+  "description": "The organization develops and implements a security plan for the information system that provides an overview of the security requirements for the system and a description of the security controls in place or planned for meeting those requirements. Designated officials within the organization review and approve the plan.",
+  "supplemental_guidance": "The security plan is aligned with the organization’s information system architecture and information security architecture. NIST Special Publication 800-18 provides guidance on security planning.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 90,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PL-02",
+      "name": "System Security Plan",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PL-02",
+      "name": "System Security and Privacy Plans",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'System Security Plan' Adds requirements to identify individuals and information types; adds requirement to describe specific threats; adds requirement to provide results of privacy risk assessment for systems processing PII Numerous changes to control text wording New parameter for specifying individuals or groups for coordination Discussion significantly expanded; reference to CNSSI No. 1253 removed Incorporates withdrawn control PL-02(3)"
+    }
+  },
+  "iso17799": [
+    "6.1"
+  ],
+  "cobit41": [
+    "PO1.4",
+    "DS5.2"
+  ],
+  "pci_dss_v2": [
+    "12.1"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.5",
+      "8.1",
+      "A.5.37"
+    ],
+    "iso_27002_2022": [
+      "5.37"
+    ],
+    "cobit_2019": [
+      "APO13",
+      "BAI02"
+    ],
+    "pci_dss_v4": [
+      "12.5"
+    ],
+    "nist_csf_2": [
+      "GV.PO-01"
+    ],
+    "cis_controls_v8": [
+      "CIS 12.4"
+    ],
+    "soc2_tsc": [
+      "C1.1-POF1",
+      "CC2.1",
+      "CC4.1"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.2.2",
+      "A.6.2.7"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.2",
+      "Hygiene.36",
+      "Hygiene.5",
+      "SecNumCloud.6.2"
+    ],
+    "osfi_b13": [
+      "B-13.1.2",
+      "B-13.1.3"
+    ],
+    "finma_circular": [
+      "IV.A(23)",
+      "IV.A(24)",
+      "IV.A(25)",
+      "IV.B.a(48)"
+    ],
+    "gdpr": [
+      "Art.25(1)",
+      "Art.35(1)",
+      "Art.35(7)"
+    ],
+    "dora": [
+      "Art.6(1)",
+      "Art.6(2)"
+    ],
+    "bio2": [
+      "5.37"
+    ],
+    "rbi_csf": [
+      "ITGRCA.4",
+      "ITGRCA.24"
+    ],
+    "fisc": [
+      "FISC.T1"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.37-38",
+      "LGPD.Art.50",
+      "LGPD.BCB.Integration"
+    ],
+    "hkma_tme1": [
+      "TME1.7.1"
+    ],
+    "mlps_2": [
+      "8.1.6",
+      "8.1.9.2"
+    ],
+    "dnb_good_practice": [
+      "DNB.1.1",
+      "DNB.19.3",
+      "DNB.6.1"
+    ],
+    "cra": [
+      "CRA.Info.4",
+      "CRA.Info.8a"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-2",
+      "TM-3"
+    ],
+    "cbuae": [
+      "CR-14"
+    ],
+    "qatar_nia": [
+      "GV",
+      "RM"
+    ],
+    "uae_ia": [
+      "T3"
+    ],
+    "bog_cisd": [
+      "CISD-COMP",
+      "CISD-I",
+      "CISD-ISMS"
+    ],
+    "bom_ctrm": [
+      "1.3",
+      "3.1"
+    ],
+    "cbe_csf": [
+      "GOV-1",
+      "GOV-3"
+    ],
+    "cbn_csf": [
+      "Part1.3",
+      "Part3.1",
+      "Part6.2"
+    ],
+    "popia": [
+      "s17",
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-5",
+      "JS2-9"
+    ],
+    "bcbs_239": [
+      "Principle 1",
+      "Principle 8",
+      "Principle 9"
+    ],
+    "cpmi_pfmi": [
+      "PFMI.P15",
+      "PFMI.P17",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.2.2",
+      "3.6.1"
+    ],
+    "ecb_croe": [
+      "CROE.2.1.1"
+    ],
+    "ffiec_is": [
+      "I.B",
+      "II.C.1",
+      "II.C.3",
+      "II.C.4",
+      "IV.A.4"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(i)",
+      "§164.308(a)(1)(ii)(B)",
+      "§164.310(a)(2)(ii)",
+      "§164.316(a)",
+      "§164.316(b)(1)",
+      "§164.316(b)(2)(ii)",
+      "§164.316(b)(2)(iii)"
+    ],
+    "iosco_cyber": [
+      "GOV-1",
+      "PFMI-3"
+    ],
+    "nydfs_500": [
+      "500.19",
+      "500.2",
+      "500.3"
+    ],
+    "sebi_cscrf": [
+      "CLASSIFY",
+      "GV.PO"
+    ],
+    "cmmc_2": [
+      "CA"
+    ],
+    "nerc_cip": [
+      "CIP-003-9"
+    ],
+    "nrc_73_54": [
+      "73.54(b)",
+      "RG5.71-C-PL"
+    ],
+    "tsa_psd": [
+      "SD-2 Sec E"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [
+      "Order 706"
+    ],
+    "doe_c2m2": [
+      "PROGRAM"
+    ],
+    "api_1164": [],
+    "awia": [
+      "AWWA Sec 1"
+    ],
+    "iaea_nss": [
+      "Sec 3"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.1"
+    ],
+    "tiber_eu": [
+      "TIBER.PREP"
+    ],
+    "pci_hsm": [
+      "1"
+    ],
+    "common_criteria": [
+      "CC Part 1 — PP",
+      "CC Part 1 — ST"
+    ],
+    "isae_3402": [
+      "Clause 1",
+      "Clause 2",
+      "Clause 3",
+      "Clause 8",
+      "Clause 9"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.1-2",
+      "SYSC 13.6.5"
+    ],
+    "fda_21_cfr_11": [
+      "§11.1",
+      "§11.10(j)",
+      "§11.10(k)"
+    ],
+    "fda_cyber": [
+      "524B-4",
+      "CRA-3",
+      "SPDF-1",
+      "SPDF-3",
+      "TM-3",
+      "TR-1",
+      "TR-3"
+    ],
+    "hitrust_csf": [
+      "00.a",
+      "00.c",
+      "03.b",
+      "04.a",
+      "04.b",
+      "06.a"
+    ],
+    "iso_27799": [
+      "12.1",
+      "H.1"
+    ],
+    "lloyds_ms": [
+      "MS8.1"
+    ],
+    "naic_ds": [
+      "4",
+      "4B",
+      "4E",
+      "9"
+    ],
+    "nhs_dspt": [
+      "NDG-5.1",
+      "NDG-9.1"
+    ],
+    "pra_ss1_23": [
+      "P1.1",
+      "P1.3",
+      "P2.3",
+      "P3.5",
+      "P5.1"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.1"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "BCR-05",
+      "CCC-08",
+      "CEK-02",
+      "DSP-05",
+      "GRC-04",
+      "GRC-06",
+      "GRC-07",
+      "HRS-09",
+      "IVS-08"
+    ],
+    "csa_aicm": [
+      "BCR-05",
+      "CCC-08",
+      "CEK-02",
+      "DSP-05",
+      "GRC-04",
+      "GRC-06",
+      "GRC-07",
+      "HRS-09",
+      "I&S-08"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.34(5)"
+    ],
+    "basel_sco60": [
+      "SCO60.1",
+      "SCO60.3",
+      "SCO60.60"
+    ],
+    "bssc": [
+      "NOS-01",
+      "TIS-08",
+      "GSP-01"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

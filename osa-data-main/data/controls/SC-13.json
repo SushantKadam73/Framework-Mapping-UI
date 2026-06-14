@@ -1,0 +1,461 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-13",
+  "name": "Use Of Cryptography",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "For information requiring cryptographic protection, the information system implements cryptographic mechanisms that comply with applicable laws, Executive Orders, directives, policies, regulations, standards, and guidance.",
+  "supplemental_guidance": "The applicable federal standard for employing cryptography in nonnational security information systems is FIPS 140-2 (as amended). Validation certificates issued by the NIST Cryptographic Module Validation Program (including FIPS 140-1, FIPS 140-2, and future amendments) remain in effect and the modules remain available for continued use and purchase until a validation certificate is specifically revoked. NIST Special Publications 800-56 and 800-57 provide guidance on cryptographic key establishment and cryptographic key management. Additional information on the use of validated cryptography is available at http://csrc.nist.gov/cryptval.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 73,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-13",
+      "name": "Use Of Cryptography",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-13",
+      "name": "Cryptographic Protection",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Control text adds 'need to determine cryptographic protection in addition to implementing' Single previous parameter split into two separate parameters: Determine the specific cryptographic uses and types of cryptography for each specified cryptographic use"
+    }
+  },
+  "iso17799": [
+    "None."
+  ],
+  "cobit41": [
+    "DS5.8"
+  ],
+  "pci_dss_v2": [
+    "3.6",
+    "4.1.c"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.24"
+    ],
+    "iso_27002_2022": [
+      "8.24"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "2.2.7",
+      "3.5",
+      "4.1",
+      "4.2"
+    ],
+    "nist_csf_2": [
+      "PR.DS-02"
+    ],
+    "cis_controls_v8": [
+      "CIS 16.11"
+    ],
+    "soc2_tsc": [
+      "CC6.1",
+      "CC6.6-POF2",
+      "CC6.7"
+    ],
+    "finos_ccc": [
+      "CCC-C01"
+    ],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(h)",
+      "Art. 21(2)(j)"
+    ],
+    "apra_cps_234": [
+      "Para 22-23"
+    ],
+    "mas_trm": [
+      "10",
+      "14"
+    ],
+    "pra_op_resilience": [
+      "SS2/21-11.1"
+    ],
+    "bsi_grundschutz": [
+      "CON.1"
+    ],
+    "anssi": [
+      "Hygiene.12",
+      "Hygiene.19",
+      "RGS.2.3",
+      "SecNumCloud.11.1"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.C(63)",
+      "IV.C(64)"
+    ],
+    "gdpr": [
+      "Art.32(1)(a)",
+      "Art.5(1)(f)",
+      "Rec.83"
+    ],
+    "dora": [
+      "Art.9(3)"
+    ],
+    "bio2": [
+      "8.24"
+    ],
+    "rbi_csf": [
+      "ITGRCA.16"
+    ],
+    "fisc": [
+      "FISC.T11",
+      "FISC.T12",
+      "FISC.T4",
+      "FISC.T8"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.3",
+      "BCB.OpenFinance",
+      "BCB.PIX",
+      "LGPD.Art.46"
+    ],
+    "hkma_tme1": [
+      "TME1.10.1",
+      "TME1.10.2",
+      "TME1.10.3",
+      "TME1.11.2",
+      "TME1.8.5",
+      "TME1.9.1",
+      "TME1.9.3"
+    ],
+    "mlps_2": [
+      "8.1.10.7",
+      "8.1.2.2",
+      "8.1.4.8"
+    ],
+    "dnb_good_practice": [
+      "DNB.18.3",
+      "DNB.18.5"
+    ],
+    "cra": [
+      "CRA.I.2e"
+    ],
+    "swift_cscf": [
+      "SWIFT.2.1",
+      "SWIFT.2.4A"
+    ],
+    "cbb_tm": [
+      "TM-9"
+    ],
+    "cbuae": [
+      "CR-5",
+      "CR-8"
+    ],
+    "nca_ecc": [
+      "2-4",
+      "2-8"
+    ],
+    "qatar_nia": [
+      "CS"
+    ],
+    "sama_csf": [
+      "3.4",
+      "4.3"
+    ],
+    "uae_ia": [
+      "T8"
+    ],
+    "bog_cisd": [
+      "CISD-IX",
+      "CISD-VI",
+      "CISD-XI"
+    ],
+    "bom_ctrm": [
+      "3.13",
+      "3.4"
+    ],
+    "cbe_csf": [
+      "CTO-2",
+      "CTO-3",
+      "CTO-5"
+    ],
+    "cbn_csf": [
+      "Part3.3",
+      "Part3.4",
+      "Part5.2"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-8.3"
+    ],
+    "bcbs_239": [
+      "Principle 11",
+      "Principle 3"
+    ],
+    "bot_cyber": [
+      "Ch2.3",
+      "Ch2.7",
+      "Ch9.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR",
+      "PFMI.P22"
+    ],
+    "eba_ict": [
+      "3.8(b)"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.3"
+    ],
+    "ffiec_is": [
+      "II.C.13(b)",
+      "II.C.15(c)",
+      "II.C.16",
+      "II.C.19"
+    ],
+    "hipaa_sr": [
+      "§164.312(a)(1)",
+      "§164.312(a)(2)(iv)",
+      "§164.312(e)(1)",
+      "§164.312(e)(2)(ii)"
+    ],
+    "iosco_cyber": [
+      "PROT-3"
+    ],
+    "nydfs_500": [
+      "500.15"
+    ],
+    "sebi_cscrf": [
+      "DATALOC",
+      "EMAIL-SEC",
+      "PR.DS"
+    ],
+    "cmmc_2": [
+      "SC"
+    ],
+    "nerc_cip": [
+      "CIP-012-1"
+    ],
+    "nrc_73_54": [
+      "RG5.71-A-SC"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [
+      "5.5"
+    ],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 8"
+    ],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 5.6"
+    ],
+    "pci_pts": [
+      "C",
+      "D",
+      "E",
+      "J"
+    ],
+    "fips_140": [
+      "FIPS 140-3 §7.2",
+      "FIPS 140-3 §7.3",
+      "FIPS 140-3 §7.9"
+    ],
+    "cbest": [
+      "CBEST.9"
+    ],
+    "tiber_eu": [],
+    "pci_hsm": [
+      "3",
+      "4",
+      "5",
+      "9"
+    ],
+    "common_criteria": [
+      "CC Part 2 — FCS"
+    ],
+    "isae_3402": [
+      "Clause 4"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.7.3"
+    ],
+    "fda_21_cfr_11": [
+      "§11.30",
+      "§11.300(d)"
+    ],
+    "fda_cyber": [
+      "SA-2"
+    ],
+    "hitrust_csf": [
+      "01.c",
+      "10.c"
+    ],
+    "iso_27799": [
+      "10.1",
+      "13.2",
+      "H.2",
+      "H.5"
+    ],
+    "lloyds_ms": [
+      "BP2.1"
+    ],
+    "naic_ds": [
+      "4-encryption",
+      "4B"
+    ],
+    "nhs_dspt": [
+      "NDG-1.1",
+      "NDG-9.6"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "DR.266-DataSec",
+      "EIOPA-ICT-4.7"
+    ],
+    "owasp_masvs_v2": [
+      "MASVS-CRYPTO-1",
+      "MASVS-NETWORK-1",
+      "MASVS-AUTH-2",
+      "MASVS-RESILIENCE-2",
+      "MASVS-RESILIENCE-3",
+      "MASVS-RESILIENCE-4"
+    ],
+    "csa_ccm_v4": [
+      "CEK-01",
+      "CEK-03",
+      "CEK-04",
+      "CEK-05",
+      "CEK-06",
+      "CEK-07",
+      "CEK-10",
+      "DSP-10",
+      "LOG-10",
+      "UEM-08"
+    ],
+    "csa_aicm": [
+      "AIS-14",
+      "CEK-01",
+      "CEK-03",
+      "CEK-04",
+      "CEK-05",
+      "CEK-06",
+      "CEK-07",
+      "CEK-10",
+      "DSP-10",
+      "DSP-22",
+      "LOG-10",
+      "MDS-06",
+      "UEM-08"
+    ],
+    "ccss_v9": [
+      "1.01.2",
+      "1.01.6",
+      "1.02.1",
+      "1.02.2",
+      "1.03.1"
+    ],
+    "mica": [
+      "Art.40(1)",
+      "Art.55(1)",
+      "Art.63(1)",
+      "Art.67(1)",
+      "Art.76(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.11",
+      "SCO60.21",
+      "SCO60.23",
+      "SCO60.51",
+      "SCO60.61",
+      "SCO60.63",
+      "SCO60.64",
+      "SCO60.66",
+      "SCO60.71"
+    ],
+    "bssc": [
+      "NOS-08",
+      "KMS-01",
+      "KMS-02",
+      "KMS-03",
+      "KMS-08",
+      "GSP-13"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-02",
+      "SEC-CD-03",
+      "SEC-CD-06",
+      "SEC-CD-07",
+      "SEC-CD-08"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Encrypting sensitive data at rest using FIPS-validated cryptographic modules ensures that adversaries who access local system storage cannot read the collected data without the decryption keys."
+    },
+    {
+      "id": "T1025",
+      "name": "Data from Removable Media",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Encrypting removable media using approved cryptographic mechanisms ensures that adversaries who gain physical access to portable storage cannot read sensitive organizational data."
+    },
+    {
+      "id": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Enforcing approved encryption standards for data in transit ensures that even if adversaries intercept exfiltrated data on C2 channels, the content remains protected by validated cryptography."
+    },
+    {
+      "id": "T1048.003",
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Mandating encryption for all data in transit eliminates the effectiveness of exfiltration over unencrypted protocols by ensuring sensitive data is never transmitted in cleartext."
+    },
+    {
+      "id": "T1557.004",
+      "name": "Evil Twin",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Implementing strong cryptographic protocols for wireless communications (WPA3, 802.1X with EAP-TLS) prevents adversaries from intercepting credentials and data through evil twin wireless access points."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

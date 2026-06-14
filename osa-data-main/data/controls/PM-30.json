@@ -1,0 +1,181 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PM-30",
+  "name": "Supply Chain Risk Management Strategy",
+  "family": "PM",
+  "family_name": "Program Management",
+  "control_class": "Management",
+  "description": "a. Develop an organization-wide strategy for managing supply chain risks associated with the development, acquisition, maintenance, and disposal of systems, system components, and system services; b. Implement the supply chain risk management strategy consistently across the organization; and c. Review and update the supply chain risk management strategy on [Assignment: organization-defined frequency] or as required, to address organizational changes.",
+  "supplemental_guidance": "An organization-wide supply chain risk management strategy includes an unambiguous expression of the supply chain risk appetite and tolerance for the organization, acceptable supply chain risk mitigation strategies or controls, a process for consistently evaluating and monitoring supply chain risk, and approaches for implementing and communicating the supply chain risk management strategy.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PM-30",
+      "name": "Supply Chain Risk Management Strategy",
+      "description": "a. Develop an organization-wide strategy for managing supply chain risks associated with the development, acquisition, maintenance, and disposal of systems, system components, and system services; b. Implement the supply chain risk management strategy consistently across the organization; and c. Review and update the supply chain risk management strategy on [Assignment: organization-defined frequency] or as required, to address organizational changes.",
+      "discussion": "An organization-wide supply chain risk management strategy includes an unambiguous expression of the supply chain risk appetite and tolerance for the organization, acceptable supply chain risk mitigation strategies or controls, a process for consistently evaluating and monitoring supply chain risk, and approaches for implementing and communicating the supply chain risk management strategy.",
+      "related_controls": [
+        "PM-09",
+        "SR-01",
+        "SR-02",
+        "SR-03"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control in Rev 5. Formalizes supply chain risk management strategy."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "GV.SC-01",
+      "GV.SC-03",
+      "GV.SC-09"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "SS2/21-16.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.11",
+      "ITGRCA.10"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [
+      "CRA.I.1"
+    ],
+    "swift_cscf": [],
+    "cbuae": [
+      "CR-12"
+    ],
+    "qatar_nia": [
+      "GV"
+    ],
+    "sama_csf": [
+      "1.8",
+      "4.1"
+    ],
+    "bog_cisd": [
+      "CISD-XVI"
+    ],
+    "bom_ctrm": [
+      "1.5",
+      "3.9"
+    ],
+    "cbe_csf": [
+      "CTO-11",
+      "OVM-1"
+    ],
+    "cbn_csf": [
+      "Part2.4"
+    ],
+    "sa_js2": [
+      "JS2-8.7"
+    ],
+    "bcbs_239": [
+      "Principle 1"
+    ],
+    "bot_cyber": [
+      "Ch5.1",
+      "Ch5.2"
+    ],
+    "ffiec_is": [
+      "II.C.20"
+    ],
+    "nydfs_500": [
+      "500.11"
+    ],
+    "sebi_cscrf": [
+      "GV.RM",
+      "GV.SC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "THIRD"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 7"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.9.1"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS10.1"
+    ],
+    "naic_ds": [
+      "4D"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings extracted from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

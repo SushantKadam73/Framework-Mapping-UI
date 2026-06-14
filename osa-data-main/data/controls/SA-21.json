@@ -1,0 +1,210 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-21",
+  "name": "Developer Screening",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "Management",
+  "description": "Require that the developer of [Assignment: organization-defined parameters]: Has appropriate access authorizations as determined by assigned [Assignment: organization-defined parameters] ; and Satisfies the following additional personnel screening criteria: [Assignment: organization-defined parameters].",
+  "supplemental_guidance": "Developer screening is directed at external developers. Internal developer screening is addressed by PS-03 . Because the system, system component, or system service may be used in critical activities essential to the national or economic security interests of the United States, organizations have a strong interest in ensuring that developers are trustworthy. The degree of trust required of developers may need to be consistent with that of the individuals who access the systems, system components, or system services once deployed. Authorization and personnel screening criteria include clearances, background checks, citizenship, and nationality. Developer trustworthiness may also include a review and analysis of company ownership and relationships that the company has with entities that may potentially affect the quality and reliability of the systems, components, or services being developed. Satisfying the required access authorizations and personnel screening criteria includes providing a list of all individuals who are authorized to perform development activities on the selected system, system component, or system service so that organizations can validate that the developer has satisfied the authorization and screening requirements.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": true,
+  "joomla_id": 0,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-21",
+      "name": "Developer Screening",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-21",
+      "name": "Developer Screening",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": null,
+      "baseline_moderate": null,
+      "baseline_high": true,
+      "baseline_privacy": null,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant title changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [
+      "8.30"
+    ],
+    "cobit_2019": [
+      "BAI03"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(d)"
+    ],
+    "apra_cps_234": [
+      "Para 29-33"
+    ],
+    "mas_trm": [
+      "16",
+      "6"
+    ],
+    "pra_op_resilience": [
+      "SS2/21-5.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.42",
+      "SecNumCloud.15.1",
+      "SecNumCloud.16.1"
+    ],
+    "osfi_b13": [
+      "B-13.4.1"
+    ],
+    "finma_circular": [
+      "IV.F(100)",
+      "V(101)",
+      "V(103)",
+      "VII.A(113)"
+    ],
+    "gdpr": [],
+    "dora": [
+      "Art.28(5)"
+    ],
+    "bio2": [
+      "8.30"
+    ],
+    "rbi_csf": [
+      "Annex1.6"
+    ],
+    "fisc": [
+      "FISC.O10",
+      "FISC.O6"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.12.1",
+      "TME1.3.2"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-15",
+      "TM-7"
+    ],
+    "cbuae": [
+      "CR-12",
+      "CR-6"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "3.2",
+      "4.1",
+      "4.2"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-SDLC"
+    ],
+    "bom_ctrm": [
+      "3.11",
+      "3.9"
+    ],
+    "cbe_csf": [
+      "CTO-4",
+      "OVM-1"
+    ],
+    "cbn_csf": [
+      "Part2.4"
+    ],
+    "sa_js2": [
+      "JS2-8.7"
+    ],
+    "bot_cyber": [
+      "Ch2.5",
+      "Ch5.1"
+    ],
+    "eba_ict": [
+      "3.6.2"
+    ],
+    "iosco_cyber": [
+      "PROT-7"
+    ],
+    "sebi_cscrf": [
+      "GV.SC",
+      "PR.AS"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "H"
+    ],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.8"
+    ],
+    "tiber_eu": [
+      "TIBER.PROV"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.9.2"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.8"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "Art.49(1)"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

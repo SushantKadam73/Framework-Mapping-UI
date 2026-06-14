@@ -1,0 +1,531 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "CA-02",
+  "name": "Security Assessments",
+  "family": "CA",
+  "family_name": "Security Assessment and Authorization",
+  "control_class": "Management",
+  "description": "The organization conducts an assessment of the security controls in the information system [Assignment: organization-defined frequency, at least annually] to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security requirements for the system.",
+  "supplemental_guidance": "This control is intended to support the FISMA requirement that the management, operational, and technical controls in each information system contained in the inventory of major information systems be assessed with a frequency depending on risk, but no less than annually. The FISMA requirement for (at least) annual security control assessments should not be interpreted by organizations as adding additional assessment requirements to those requirements already in place in the security certification and accreditation process. To satisfy the annual FISMA assessment requirement, organizations can draw upon the security control assessment results from any of the following sources, including but not limited to: (i) security certifications conducted as part of an information system accreditation or reaccreditation process (see CA-04); (ii) continuous monitoring activities (see CA-07); or (iii) testing and evaluation of the information system as part of the ongoing system development life cycle process (provided that the testing and evaluation results are current and relevant to the determination of security control effectiveness). Existing security assessment results are reused to the extent that they are still valid and are supplemented with additional assessments as needed. Reuse of assessment information is critical in achieving a broad-based, cost-effective, and fully integrated security program capable of producing the needed evidence to determine the actual security status of the information system. OMB does not require an annual assessment of all security controls employed in an organizational information system. In accordance with OMB policy, organizations must annually assess a subset of the security controls based on: (i) the FIPS 199 security categorization of the information system; (ii) the specific security controls selected and employed by the organization to protect the information system; and (iii) the level of assurance (or confidence) that the organization must have in determining the effectiveness of the security controls in the information system. It is expected that the organization will assess all of the security controls in the information system during the three-year accreditation cycle. The organization can use the current year’s assessment results obtained during security certification to meet the annual FISMA assessment requirement (see CA- 4). NIST Special Publication 800-53A provides guidance on security control assessments to include reuse of existing assessment results. Related security controls: CA-04, CA-06, CA-07, SA- 11.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 161,
+  "nist_800_53": {
+    "rev4": {
+      "id": "CA-02",
+      "name": "Security Assessments",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "CA-02",
+      "name": "Control Assessments",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Security Assessments' Control text is more generic and drops security emphasis Discussion includes need to ensure control assessors possess required skills and technical expertise and results reviewed and approved by the authorizing official or designee Addresses withdrawn App J control AR-04"
+    }
+  },
+  "iso17799": [
+    "6.1.8",
+    "15.2.1",
+    "15.2.2"
+  ],
+  "cobit41": [
+    "DS5.5"
+  ],
+  "pci_dss_v2": [
+    "11.1",
+    "11.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "8.1",
+      "9.2",
+      "A.5.35",
+      "A.5.36",
+      "A.8.29",
+      "A.8.34"
+    ],
+    "iso_27002_2022": [
+      "5.35",
+      "5.36",
+      "8.29",
+      "8.34"
+    ],
+    "cobit_2019": [
+      "APO11",
+      "APO13",
+      "BAI07",
+      "MEA02",
+      "MEA03",
+      "MEA04"
+    ],
+    "pci_dss_v4": [
+      "12.4",
+      "12.5"
+    ],
+    "nist_csf_2": [
+      "GV.OV-02",
+      "GV.OV-03",
+      "ID.IM-01"
+    ],
+    "cis_controls_v8": [
+      "CIS 15.5",
+      "CIS 18.4"
+    ],
+    "soc2_tsc": [
+      "CC1.1-POF3",
+      "CC3.1",
+      "CC4.1",
+      "CC5.2",
+      "CC6.1-POF2"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.5.2",
+      "A.5.3",
+      "A.6.2.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(f)",
+      "Art. 24",
+      "Art. 32"
+    ],
+    "apra_cps_234": [
+      "Para 22-23",
+      "Para 24",
+      "Para 27-28"
+    ],
+    "mas_trm": [
+      "13"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-7.1",
+      "SS2/21-6.2"
+    ],
+    "bsi_grundschutz": [
+      "ORP.5"
+    ],
+    "anssi": [
+      "Hygiene.3",
+      "Hygiene.31",
+      "Hygiene.41",
+      "RGS.4.1",
+      "SecNumCloud.19.2"
+    ],
+    "osfi_b13": [
+      "B-13.1.3",
+      "B-13.3.5"
+    ],
+    "finma_circular": [
+      "IV.D(75)",
+      "IV.D(76)",
+      "IV.D(77)"
+    ],
+    "gdpr": [
+      "Art.32(1)(d)",
+      "Art.35(1)",
+      "Art.35(7)"
+    ],
+    "dora": [
+      "Art.24(1)",
+      "Art.24(2)",
+      "Art.25(1)",
+      "Art.6(4)"
+    ],
+    "bio2": [
+      "5.35",
+      "5.36",
+      "8.29",
+      "8.34"
+    ],
+    "rbi_csf": [
+      "Annex1.18",
+      "ITGRCA.26",
+      "ITGRCA.30"
+    ],
+    "fisc": [
+      "FISC.O7"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.10",
+      "BCB.Art.18",
+      "BCB.Art.19",
+      "LGPD.Art.37-38",
+      "LGPD.Art.50"
+    ],
+    "hkma_tme1": [
+      "TME1.2.6",
+      "TME1.3.3",
+      "TME1.7.4"
+    ],
+    "mlps_2": [
+      "8.1.7.2",
+      "8.1.9.5",
+      "8.1.9.6"
+    ],
+    "dnb_good_practice": [
+      "DNB.10.4",
+      "DNB.16.1",
+      "DNB.16.2",
+      "DNB.16.3",
+      "DNB.16.4",
+      "DNB.16.5",
+      "DNB.22.1"
+    ],
+    "cra": [
+      "CRA.I.2a",
+      "CRA.II.3"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-16"
+    ],
+    "cbuae": [
+      "CR-10",
+      "CR-14"
+    ],
+    "nca_ecc": [
+      "1-7",
+      "1-8"
+    ],
+    "qatar_nia": [
+      "GV",
+      "OS",
+      "RM",
+      "SD"
+    ],
+    "sama_csf": [
+      "1.3",
+      "1.9",
+      "2.2",
+      "4.2"
+    ],
+    "bog_cisd": [
+      "CISD-COMP",
+      "CISD-ISMS",
+      "CISD-IV"
+    ],
+    "bom_ctrm": [
+      "1.5",
+      "3.1",
+      "4.3",
+      "5.4"
+    ],
+    "cbe_csf": [
+      "GOV-3",
+      "OVM-3"
+    ],
+    "cbn_csf": [
+      "Part2.3",
+      "Part5.1",
+      "Part6.2",
+      "Part7.2"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-6.2",
+      "JS2-7.7",
+      "JS2-9"
+    ],
+    "bcbs_239": [
+      "Principle 12",
+      "Principle 7",
+      "Principle 8"
+    ],
+    "bot_cyber": [
+      "Ch1.3",
+      "Ch3.2",
+      "Ch6.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.LE",
+      "CG.TE",
+      "PFMI.P17",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.3.6",
+      "3.4.6"
+    ],
+    "ecb_croe": [
+      "CROE.2.2.1",
+      "CROE.2.6.1",
+      "CROE.2.8.1"
+    ],
+    "ffiec_is": [
+      "Appendix A",
+      "II.A",
+      "II.A.2",
+      "II.B",
+      "II.C.3",
+      "II.C.4",
+      "II.D",
+      "IV.A",
+      "IV.A.1",
+      "IV.A.2",
+      "IV.A.3",
+      "IV.A.4"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(i)",
+      "§164.308(a)(1)(ii)(A)",
+      "§164.308(a)(7)(ii)(D)",
+      "§164.308(a)(8)"
+    ],
+    "iosco_cyber": [
+      "LE-2",
+      "SA-3",
+      "TEST-1",
+      "TEST-3",
+      "TEST-4"
+    ],
+    "nydfs_500": [
+      "500.2",
+      "500.9"
+    ],
+    "sebi_cscrf": [
+      "AUDIT",
+      "CCI",
+      "CERTIF",
+      "DE.VA",
+      "GV.OV",
+      "RC.IM",
+      "RS.IM",
+      "VAPT"
+    ],
+    "cmmc_2": [
+      "CA",
+      "RA"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [
+      "RG5.71-C-PL",
+      "RG5.71-C-CA"
+    ],
+    "tsa_psd": [
+      "SD-1 Sec 3",
+      "SD-2 Sec G"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 15"
+    ],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 11"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.10",
+      "CBEST.7"
+    ],
+    "tiber_eu": [
+      "TIBER.CLOSE",
+      "TIBER.REM"
+    ],
+    "pci_hsm": [
+      "10"
+    ],
+    "common_criteria": [
+      "CC Part 3 — SAR",
+      "CEM"
+    ],
+    "isae_3402": [
+      "Clause 10",
+      "Clause 2",
+      "Clause 3",
+      "Clause 5",
+      "Clause 6"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.5.3",
+      "SYSC 13.G.3"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(a)",
+      "§11.300(e)"
+    ],
+    "fda_cyber": [
+      "524B-4",
+      "SPDF-2"
+    ],
+    "hitrust_csf": [
+      "00.b",
+      "04.b",
+      "06.c",
+      "12.c"
+    ],
+    "iso_27799": [
+      "18.3",
+      "18.4"
+    ],
+    "lloyds_ms": [
+      "MS10.2"
+    ],
+    "naic_ds": [
+      "4",
+      "4-monitoring",
+      "4A",
+      "4E",
+      "7"
+    ],
+    "nhs_dspt": [
+      "NDG-5.1",
+      "NDG-7.3"
+    ],
+    "pra_ss1_23": [
+      "P2.2",
+      "P4.1",
+      "P4.2"
+    ],
+    "solvency_ii": [
+      "Art.45",
+      "Art.46",
+      "Art.47",
+      "DR.266",
+      "EIOPA-Cloud-GL7",
+      "EIOPA-ICT-4.2"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "AA-01",
+      "AA-02",
+      "AA-03",
+      "AA-04",
+      "AA-05",
+      "AA-06",
+      "CEK-09",
+      "GRC-07",
+      "STA-05",
+      "STA-06",
+      "STA-11",
+      "STA-12",
+      "STA-13"
+    ],
+    "csa_aicm": [
+      "A&A-01",
+      "A&A-02",
+      "A&A-03",
+      "A&A-04",
+      "A&A-05",
+      "A&A-06",
+      "CEK-09",
+      "GRC-07",
+      "GRC-12",
+      "STA-05",
+      "STA-06",
+      "STA-11",
+      "STA-12",
+      "STA-13"
+    ],
+    "ccss_v9": [
+      "1.01.6",
+      "2.01.1",
+      "2.01.2",
+      "2.01.3",
+      "2.02.3",
+      "2.03.1",
+      "2.03.2"
+    ],
+    "mica": [
+      "Art.34(5)",
+      "Art.43(1)",
+      "Art.94(1)",
+      "Art.111(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.5",
+      "SCO60.14",
+      "SCO60.21",
+      "SCO60.41",
+      "SCO60.51",
+      "SCO60.52",
+      "SCO60.64",
+      "SCO60.65",
+      "SCO60.74",
+      "SCO60.85"
+    ],
+    "bssc": [
+      "TIS-02",
+      "TIS-06",
+      "GSP-10",
+      "GSP-15"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-01",
+      "SEC-CD-10",
+      "SEC-CD-13",
+      "SEC-CD-14",
+      "SEC-CD-17"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Regular security assessments identify vulnerabilities in public-facing applications before adversaries can exploit them for initial access, validating that input validation, patching, and protective controls are implemented correctly and operating as intended."
+    },
+    {
+      "id": "T1195",
+      "name": "Supply Chain Compromise",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security assessments that include supply chain risk evaluation verify the integrity of third-party software and hardware components, increasing the likelihood of detecting tampered or compromised elements before they are deployed into the operational environment."
+    },
+    {
+      "id": "T1210",
+      "name": "Exploitation of Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Periodic assessment of internal service configurations and patch levels identifies exploitable vulnerabilities in remote services, enabling remediation before adversaries can leverage these weaknesses for lateral movement across the network."
+    },
+    {
+      "id": "T1195.001",
+      "name": "Compromise Software Dependencies and Development Tools",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security assessments covering development tool chains and dependency management practices detect compromised software libraries or build tools, reducing the risk that adversaries inject malicious code through trusted development dependencies."
+    },
+    {
+      "id": "T1195.002",
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Assessing the software supply chain—including vendor integrity verification, code signing validation, and distribution channel security—increases the probability of detecting compromised software packages before they enter the production environment."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

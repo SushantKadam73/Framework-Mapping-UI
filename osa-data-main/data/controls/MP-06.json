@@ -1,0 +1,305 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "MP-06",
+  "name": "Media Sanitization And Disposal",
+  "family": "MP",
+  "family_name": "Media Protection",
+  "control_class": "Operational",
+  "description": "The organization sanitizes information system media, both digital and non-digital, prior to disposal or release for reuse.",
+  "supplemental_guidance": "Sanitization is the process used to remove information from information system media such that there is reasonable assurance, in proportion to the confidentiality of the information, that the information cannot be retrieved or reconstructed. Sanitization techniques, including clearing, purging, and destroying media information, prevent the disclosure of organizational information to unauthorized individuals when such media is reused or disposed. The organization uses its discretion on sanitization techniques and procedures for media containing information deemed to be in the public domain or publicly releasable, or deemed to have no adverse impact on the organization or individuals if released for reuse or disposed. NIST Special Publication 800-88 provides guidance on media sanitization. The National Security Agency also provides media sanitization guidance and maintains a listing of approved sanitization products at http://www.nsa.gov/ia/government/mdg.cfm.",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 127,
+  "nist_800_53": {
+    "rev4": {
+      "id": "MP-06",
+      "name": "Media Sanitization And Disposal",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "MP-06",
+      "name": "Media Sanitization",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Removes ‘in accordance with applicable federal and organizational standards and policies’ from control text Discussion adds reference to NARA Incorporates media sanitization elements of withdrawn App J control DM-02"
+    }
+  },
+  "iso17799": [
+    "9.2.6",
+    "10.7.1",
+    "10.7.2"
+  ],
+  "cobit41": [
+    "DS11.4",
+    "DS11.6"
+  ],
+  "pci_dss_v2": [
+    "9.10",
+    "9.10.1",
+    "9.10.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.10",
+      "A.7.14",
+      "A.8.10"
+    ],
+    "iso_27002_2022": [
+      "7.10",
+      "7.14",
+      "8.10"
+    ],
+    "cobit_2019": [
+      "APO14",
+      "BAI09"
+    ],
+    "pci_dss_v4": [
+      "9.4"
+    ],
+    "nist_csf_2": [
+      "GV.SC-10",
+      "ID.AM-08"
+    ],
+    "cis_controls_v8": [
+      "CIS 15.7",
+      "CIS 3",
+      "CIS 3.5",
+      "CIS 4.11"
+    ],
+    "soc2_tsc": [
+      "CC6.5"
+    ],
+    "finos_ccc": [
+      "CCC-C16"
+    ],
+    "iso_42001_2023": [
+      "A.4.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "11"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "CON.6"
+    ],
+    "anssi": [
+      "Hygiene.19",
+      "SecNumCloud.9.3"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.D(78)",
+      "IV.E(83)",
+      "IV.E(84)"
+    ],
+    "gdpr": [
+      "Art.17(1)",
+      "Art.32(1)(a)",
+      "Art.5(1)(f)"
+    ],
+    "dora": [
+      "Art.9(4)(b)"
+    ],
+    "bio2": [
+      "7.10",
+      "7.14",
+      "8.10"
+    ],
+    "rbi_csf": [
+      "Annex1.12"
+    ],
+    "fisc": [
+      "FISC.F4",
+      "FISC.O9"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.15-16"
+    ],
+    "hkma_tme1": [
+      "TME1.7.2"
+    ],
+    "mlps_2": [
+      "8.1.10.1",
+      "8.1.4.10"
+    ],
+    "dnb_good_practice": [
+      "DNB.12.2"
+    ],
+    "cra": [
+      "CRA.I.2m",
+      "CRA.Info.8d"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-9"
+    ],
+    "cbuae": [
+      "CR-5"
+    ],
+    "nca_ecc": [
+      "2-7"
+    ],
+    "qatar_nia": [
+      "AM"
+    ],
+    "sama_csf": [
+      "3.9"
+    ],
+    "uae_ia": [
+      "T4"
+    ],
+    "bog_cisd": [
+      "CISD-V"
+    ],
+    "cbe_csf": [
+      "CTO-2"
+    ],
+    "cbn_csf": [
+      "Part3.4"
+    ],
+    "popia": [
+      "s14",
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-8.2"
+    ],
+    "bot_cyber": [
+      "Ch2.3"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.3"
+    ],
+    "ffiec_is": [
+      "II.C.13",
+      "II.C.13(c)"
+    ],
+    "hipaa_sr": [
+      "§164.310(d)(1)",
+      "§164.310(d)(2)(i)",
+      "§164.310(d)(2)(ii)"
+    ],
+    "nydfs_500": [
+      "500.13"
+    ],
+    "sebi_cscrf": [
+      "PR.DS"
+    ],
+    "cmmc_2": [
+      "MP"
+    ],
+    "nerc_cip": [
+      "CIP-011-3"
+    ],
+    "nrc_73_54": [
+      "RG5.71-B-MA"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "K"
+    ],
+    "fips_140": [
+      "FIPS 140-3 §7.9"
+    ],
+    "cbest": [
+      "CBEST.9"
+    ],
+    "tiber_eu": [
+      "TIBER.CONF"
+    ],
+    "pci_hsm": [
+      "5"
+    ],
+    "common_criteria": [
+      "CC Part 2 — FDP"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "SA-4"
+    ],
+    "hitrust_csf": [
+      "06.b",
+      "09.f"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "MS8.7"
+    ],
+    "naic_ds": [
+      "4-asset",
+      "4B"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P5.5"
+    ],
+    "solvency_ii": [
+      "DR.266-DataSec"
+    ],
+    "owasp_masvs_v2": [
+      "MASVS-STORAGE-1"
+    ],
+    "csa_ccm_v4": [
+      "CEK-14",
+      "DCS-01",
+      "DSP-02",
+      "DSP-16",
+      "UEM-13"
+    ],
+    "csa_aicm": [
+      "CEK-14",
+      "DCS-01",
+      "DSP-02",
+      "DSP-16",
+      "UEM-13"
+    ],
+    "ccss_v9": [
+      "2.02.1",
+      "2.02.2",
+      "2.02.3"
+    ],
+    "mica": [
+      "Art.62(9)"
+    ],
+    "basel_sco60": [
+      "SCO60.63"
+    ],
+    "bssc": [
+      "GSP-09"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

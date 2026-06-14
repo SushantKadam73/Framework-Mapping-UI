@@ -1,0 +1,424 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AC-07",
+  "name": "Unsuccessful Login Attempts",
+  "family": "AC",
+  "family_name": "Access Control",
+  "control_class": "Technical",
+  "description": "The information system enforces a limit of [Assignment: organization-defined number] consecutive invalid access attempts by a user during a [Assignment: organization-defined time period] time period. The information system automatically [Selection: locks the account/node for an [Assignment: organization-defined time period], delays next login prompt according to [Assignment: organization-defined delay algorithm.]] when the maximum number of unsuccessful attempts is exceeded.",
+  "supplemental_guidance": "Due to the potential for denial of service, automatic lockouts initiated by the information system are usually temporary and automatically release after a predetermined time period established by the organization.",
+  "enhancements": "(1) The information system automatically locks the account/node until released by an administrator when the maximum number of unsuccessful attempts is exceeded.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 29,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AC-07",
+      "name": "Unsuccessful Login Attempts",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AC-07",
+      "name": "Unsuccessful Logon Attempts",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Parameter includes additional selection options when the number of allowed consecutive invalid logon attempts threshold is exceeded Discussion amplifies the control text with examples of addition actions to help prevent brute force attacks"
+    }
+  },
+  "iso17799": [
+    "11.5.1"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "8.5.13"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [
+      "5.15"
+    ],
+    "cobit_2019": [
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 4.10"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(i)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "9"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.4"
+    ],
+    "anssi": [
+      "Hygiene.10",
+      "Hygiene.12",
+      "SecNumCloud.10.5"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)",
+      "IV.C(61)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)",
+      "Art.32(1)(d)"
+    ],
+    "dora": [
+      "Art.9(4)(c)"
+    ],
+    "bio2": [
+      "5.15"
+    ],
+    "rbi_csf": [
+      "Annex1.8"
+    ],
+    "fisc": [
+      "FISC.T2"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.4.1"
+    ],
+    "dnb_good_practice": [
+      "DNB.17.2"
+    ],
+    "cra": [
+      "CRA.I.2d"
+    ],
+    "swift_cscf": [
+      "SWIFT.4.1"
+    ],
+    "cbb_tm": [
+      "TM-6"
+    ],
+    "cbuae": [
+      "CR-4"
+    ],
+    "nca_ecc": [
+      "2-2"
+    ],
+    "qatar_nia": [
+      "AC"
+    ],
+    "sama_csf": [
+      "3.1"
+    ],
+    "uae_ia": [
+      "T9"
+    ],
+    "bog_cisd": [
+      "CISD-VIII"
+    ],
+    "bom_ctrm": [
+      "3.3"
+    ],
+    "cbe_csf": [
+      "CTO-1"
+    ],
+    "cbn_csf": [
+      "Part3.2"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-7.1",
+      "JS2-8.1"
+    ],
+    "bot_cyber": [
+      "Ch2.2",
+      "Ch8.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR"
+    ],
+    "eba_ict": [
+      "3.4.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.1"
+    ],
+    "ffiec_is": [
+      "II.C.15"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(5)(ii)(C)",
+      "§164.312(a)(1)"
+    ],
+    "iosco_cyber": [
+      "PROT-1"
+    ],
+    "sebi_cscrf": [
+      "PR.AA"
+    ],
+    "cmmc_2": [
+      "AC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [
+      "RG5.71-A-AC"
+    ],
+    "tsa_psd": [
+      "SD-2 Sec B"
+    ],
+    "ieee_1686": [
+      "5.7"
+    ],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "ACCESS"
+    ],
+    "api_1164": [
+      "Sec 6"
+    ],
+    "awia": [
+      "AWWA Sec 3"
+    ],
+    "iaea_nss": [
+      "Sec 5.3"
+    ],
+    "pci_pts": [],
+    "fips_140": [
+      "FIPS 140-3 §7.4"
+    ],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FIA",
+      "CC Part 2 — FRU/FTA/FTP"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.7.3"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(d)",
+      "§11.200(a)(1)(ii)"
+    ],
+    "fda_cyber": [
+      "SA-1"
+    ],
+    "hitrust_csf": [
+      "01.c"
+    ],
+    "iso_27799": [
+      "9.5"
+    ],
+    "lloyds_ms": [
+      "MS8.3"
+    ],
+    "naic_ds": [
+      "4-access"
+    ],
+    "nhs_dspt": [
+      "NDG-4.3"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.4"
+    ],
+    "owasp_masvs_v2": [
+      "MASVS-AUTH-2"
+    ],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout after consecutive failed login attempts prevents adversaries from systematically testing credentials against remote service endpoints such as RDP and SSH for lateral movement."
+    },
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Enforcing limits on consecutive unsuccessful login attempts directly counters brute force attacks by locking accounts or introducing progressive delays that make exhaustive password testing infeasible."
+    },
+    {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+        "initial-access",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Failed login attempt limits on VPN gateways and external remote access portals lock accounts after repeated authentication failures, preventing sustained credential guessing against externally exposed services."
+    },
+    {
+      "id": "T1530",
+      "name": "Data from Cloud Storage",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout policies on cloud storage authentication endpoints prevent adversaries from systematically testing credentials to gain access to cloud-hosted data repositories."
+    },
+    {
+      "id": "T1556",
+      "name": "Modify Authentication Process",
+      "tactics": [
+        "credential-access",
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Monitoring unsuccessful authentication attempts against modified authentication mechanisms detects adversary-introduced backdoors that generate unusual patterns of authentication failures and successes."
+    },
+    {
+      "id": "T1021.001",
+      "name": "Remote Desktop Protocol",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout after failed RDP authentication attempts prevents adversaries from brute-forcing Remote Desktop credentials, blocking automated password attacks against RDP-exposed systems."
+    },
+    {
+      "id": "T1021.004",
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "SSH account lockout or progressive delays after failed login attempts prevent adversaries from systematically testing SSH passwords for lateral movement to Linux and Unix systems."
+    },
+    {
+      "id": "T1078.002",
+      "name": "Domain Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Failed login attempt limits on domain authentication prevent adversaries from systematically testing compromised domain credentials across multiple domain-joined systems and services."
+    },
+    {
+      "id": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout policies on cloud identity providers lock cloud accounts after consecutive failed authentications, preventing brute force attacks against cloud-based identities and services."
+    },
+    {
+      "id": "T1110.001",
+      "name": "Password Guessing",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout after consecutive failed attempts directly prevents online password guessing by locking accounts before adversaries can exhaust their password dictionaries against live authentication endpoints."
+    },
+    {
+      "id": "T1110.002",
+      "name": "Password Cracking",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "While password cracking occurs offline, lockout policies limit the online validation of cracked credentials and encourage stronger password requirements that increase offline cracking complexity."
+    },
+    {
+      "id": "T1110.003",
+      "name": "Password Spraying",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Failed login thresholds across multiple accounts detect password spraying patterns where adversaries test a small number of common passwords against many accounts simultaneously."
+    },
+    {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Account lockout after consecutive failed attempts blocks credential stuffing campaigns by locking targeted accounts before adversaries can successfully validate stolen credential pairs from data breaches."
+    },
+    {
+      "id": "T1556.001",
+      "name": "Domain Controller Authentication",
+      "tactics": [
+        "credential-access",
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Monitoring unsuccessful authentication patterns at domain controllers detects backdoored authentication processes that generate anomalous login failure patterns inconsistent with normal user behavior."
+    },
+    {
+      "id": "T1556.003",
+      "name": "Pluggable Authentication Modules",
+      "tactics": [
+        "credential-access",
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Failed login tracking against PAM-authenticated services detects malicious PAM modules that alter authentication behavior, as backdoored modules may produce unusual authentication failure patterns."
+    },
+    {
+      "id": "T1556.004",
+      "name": "Network Device Authentication",
+      "tactics": [
+        "credential-access",
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Monitoring unsuccessful login attempts on network devices detects backdoored authentication mechanisms that generate authentication anomalies when adversary-modified authentication processes fail for legitimate users."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

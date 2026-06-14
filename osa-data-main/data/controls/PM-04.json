@@ -1,0 +1,238 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PM-04",
+  "name": "Plan of Action and Milestones Process",
+  "family": "PM",
+  "family_name": "Program Management",
+  "control_class": "Management",
+  "description": "a. Implement a process to ensure that plans of action and milestones for the information security, privacy, and supply chain risk management programs and associated organizational systems are maintained and document the remedial information security, privacy, and supply chain risk management actions to adequately respond to risk to organizational operations and assets, individuals, other organizations, and the Nation; and b. Review plans of action and milestones for consistency with the organizational risk management strategy and organization-wide priorities for risk response actions.",
+  "supplemental_guidance": "The plan of action and milestones is a key organizational document and is subject to reporting requirements established by OMB. Organizations develop plans of action and milestones with an organizational perspective, prioritizing risk response actions and ensuring consistency with the goals and objectives of the organization. Plan of action and milestones updates are based on findings from control assessments and continuous monitoring activities. There can be multiple plans of action and milestones corresponding to the information system level and the organization level.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PM-04",
+      "name": "Plan of Action and Milestones Process",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PM-04",
+      "name": "Plan of Action and Milestones Process",
+      "description": "a. Implement a process to ensure that plans of action and milestones for the information security, privacy, and supply chain risk management programs and associated organizational systems are maintained and document the remedial information security, privacy, and supply chain risk management actions to adequately respond to risk to organizational operations and assets, individuals, other organizations, and the Nation; and b. Review plans of action and milestones for consistency with the organizational risk management strategy and organization-wide priorities for risk response actions.",
+      "discussion": "The plan of action and milestones is a key organizational document and is subject to reporting requirements established by OMB. Organizations develop plans of action and milestones with an organizational perspective, prioritizing risk response actions and ensuring consistency with the goals and objectives of the organization. Plan of action and milestones updates are based on findings from control assessments and continuous monitoring activities. There can be multiple plans of action and milestones corresponding to the information system level and the organization level.",
+      "related_controls": [
+        "CA-05",
+        "CA-07",
+        "PM-09",
+        "SI-12"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Privacy and supply chain risk management added. Review of POA&M consistency with risk management strategy added."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "10.2",
+      "6.1.3",
+      "8.3"
+    ],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "GV.PO-02",
+      "ID.IM-01",
+      "ID.RA-06"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [
+      "Para 26"
+    ],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "PS6/21-1.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.18",
+      "ITGRCA.26"
+    ],
+    "fisc": [
+      "FISC.O1"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.19",
+      "BCB.Art.5",
+      "LGPD.Art.49"
+    ],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.10.3"
+    ],
+    "dnb_good_practice": [
+      "DNB.4.3"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-11",
+      "TM-4"
+    ],
+    "cbuae": [
+      "CR-14"
+    ],
+    "nca_ecc": [
+      "1-5"
+    ],
+    "qatar_nia": [
+      "RM"
+    ],
+    "bog_cisd": [
+      "CISD-COMP",
+      "CISD-III",
+      "CISD-IV"
+    ],
+    "bom_ctrm": [
+      "1.5",
+      "5.4"
+    ],
+    "cbe_csf": [
+      "GOV-3"
+    ],
+    "cbn_csf": [
+      "Part1.3",
+      "Part2.2",
+      "Part6.1",
+      "Part6.2",
+      "Part7.2"
+    ],
+    "sa_js2": [
+      "JS2-5",
+      "JS2-9"
+    ],
+    "bcbs_239": [
+      "Principle 13"
+    ],
+    "bot_cyber": [
+      "Ch1.3"
+    ],
+    "cpmi_pfmi": [
+      "CG.LE",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.3.4"
+    ],
+    "ecb_croe": [
+      "CROE.2.2.1",
+      "CROE.2.8.1"
+    ],
+    "ffiec_is": [
+      "Appendix A",
+      "II.C.1",
+      "II.C.3",
+      "II.C.4"
+    ],
+    "iosco_cyber": [
+      "LE-2"
+    ],
+    "nydfs_500": [
+      "500.2"
+    ],
+    "sebi_cscrf": [
+      "RC.IM",
+      "RS.IM"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [
+      "SD-1 Sec 4"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "PROGRAM"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.6"
+    ],
+    "tiber_eu": [
+      "TIBER.CLOSE",
+      "TIBER.REM"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.G.4"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "524B-2",
+      "INC-3",
+      "VR-2"
+    ],
+    "hitrust_csf": [
+      "03.b",
+      "11.b"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [],
+    "naic_ds": [
+      "4",
+      "4E"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P4.5"
+    ],
+    "solvency_ii": [
+      "Art.46"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.5",
+      "SCO60.82"
+    ],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings extracted from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

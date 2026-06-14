@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PE-23",
+  "name": "Facility Location",
+  "family": "PE",
+  "family_name": "Physical and Environmental Protection",
+  "control_class": "Operational",
+  "description": "Plan the location or site of the facility where the system resides considering physical and environmental hazards; and For existing facilities, consider the physical and environmental hazards in the organizational risk management strategy.",
+  "supplemental_guidance": "Physical and environmental hazards include floods, fires, tornadoes, earthquakes, hurricanes, terrorism, vandalism, an electromagnetic pulse, electrical interference, and other forms of incoming electromagnetic radiation. The location of system components within the facility is addressed in PE-18.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "joomla_id": 0,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PE-23",
+      "name": "Facility Location",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": null,
+      "baseline_moderate": null,
+      "baseline_high": null,
+      "baseline_privacy": null,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control in Rev 5."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.5",
+      "A.7.8"
+    ],
+    "iso_27002_2022": [
+      "7.5",
+      "7.8"
+    ],
+    "cobit_2019": [
+      "DSS01"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "INF.1",
+      "INF.2"
+    ],
+    "anssi": [
+      "Hygiene.37",
+      "SecNumCloud.12.1"
+    ],
+    "osfi_b13": [],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.E(89)",
+      "IV.E(91)"
+    ],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [
+      "7.5",
+      "7.8"
+    ],
+    "rbi_csf": [
+      "ITGRCA.18"
+    ],
+    "fisc": [
+      "FISC.F5"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.5.1",
+      "TME1.6.4"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-10"
+    ],
+    "nca_ecc": [
+      "1-11"
+    ],
+    "qatar_nia": [
+      "PS"
+    ],
+    "sama_csf": [
+      "3.7"
+    ],
+    "uae_ia": [
+      "T6"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [
+      "11.2"
+    ],
+    "lloyds_ms": [
+      "PHYS.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

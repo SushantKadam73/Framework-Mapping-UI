@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-40",
+  "name": "Wireless Link Protection",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "Protect external and internal [Assignment: organization-defined parameters] from the following signal parameter attacks: [Assignment: organization-defined parameters].",
+  "supplemental_guidance": "Wireless link protection applies to internal and external wireless communication links that may be visible to individuals who are not authorized system users. Adversaries can exploit the signal parameters of wireless links if such links are not adequately protected. There are many ways to exploit the signal parameters of wireless links to gain intelligence, deny service, or spoof system users. Protection of wireless links reduces the impact of attacks that are unique to wireless systems. If organizations rely on commercial service providers for transmission services as commodity items rather than as fully dedicated services, it may not be possible to implement wireless link protections to the extent necessary to meet organizational security requirements.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "joomla_id": 0,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-40",
+      "name": "Wireless Link Protection",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-40",
+      "name": "Wireless Link Protection",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": null,
+      "baseline_moderate": null,
+      "baseline_high": null,
+      "baseline_privacy": null,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant title changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(h)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "10"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.25",
+      "SecNumCloud.14.3"
+    ],
+    "osfi_b13": [],
+    "finma_circular": [
+      "IV.C(63)"
+    ],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.4"
+    ],
+    "fisc": [
+      "FISC.T10",
+      "FISC.T4"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.8.5"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-8"
+    ],
+    "cbuae": [
+      "CR-8"
+    ],
+    "qatar_nia": [
+      "CS"
+    ],
+    "sama_csf": [
+      "3.3",
+      "3.4"
+    ],
+    "bog_cisd": [
+      "CISD-VI"
+    ],
+    "bom_ctrm": [
+      "3.4"
+    ],
+    "cbe_csf": [
+      "CTO-3"
+    ],
+    "sa_js2": [
+      "JS2-8.3"
+    ],
+    "bot_cyber": [
+      "Ch2.4",
+      "Ch2.7"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "J"
+    ],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [],
+    "lloyds_ms": [],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1557.004",
+      "name": "Evil Twin",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Wireless link protection that defends against signal parameter attacks directly mitigates evil twin access point attacks by implementing authentication mechanisms (802.1X, certificate validation) that detect unauthorized wireless infrastructure impersonating legitimate access points."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

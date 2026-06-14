@@ -1,0 +1,173 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PE-16",
+  "name": "Delivery And Removal",
+  "family": "PE",
+  "family_name": "Physical and Environmental Protection",
+  "control_class": "Operational",
+  "description": "The organization authorizes and controls information system-related items entering and exiting the facility and maintains appropriate records of those items.",
+  "supplemental_guidance": "The organization controls delivery areas and, if possible, isolates the areas from the information system and media libraries to avoid unauthorized physical access.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 110,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PE-16",
+      "name": "Delivery And Removal",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PE-16",
+      "name": "Delivery and Removal",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Changes control text by removing 'monitors'"
+    }
+  },
+  "iso17799": [
+    "9.1.6",
+    "9.2.7",
+    "10.7.1"
+  ],
+  "cobit41": [
+    "DS12.2"
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [
+      "DSS01",
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "A1.2"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "INF.1",
+      "INF.2"
+    ],
+    "anssi": [
+      "Hygiene.37",
+      "SecNumCloud.12.2"
+    ],
+    "osfi_b13": [
+      "B-13.2.1"
+    ],
+    "finma_circular": [],
+    "gdpr": [
+      "Art.32(1)(b)"
+    ],
+    "dora": [],
+    "bio2": [],
+    "rbi_csf": [
+      "Annex1.1"
+    ],
+    "fisc": [
+      "FISC.F3"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "qatar_nia": [
+      "AM",
+      "PS"
+    ],
+    "sama_csf": [
+      "3.9"
+    ],
+    "uae_ia": [
+      "T6"
+    ],
+    "bog_cisd": [
+      "CISD-XIV"
+    ],
+    "ffiec_is": [
+      "II.C.13(d)",
+      "II.C.8"
+    ],
+    "hipaa_sr": [
+      "§164.310(d)(2)(iii)"
+    ],
+    "cmmc_2": [
+      "PE"
+    ],
+    "nerc_cip": [
+      "CIP-006-6"
+    ],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "08.b",
+      "09.f"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "PHYS.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-02"
+    ],
+    "csa_aicm": [
+      "DCS-02"
+    ],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

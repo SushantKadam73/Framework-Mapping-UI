@@ -1,0 +1,183 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "MA-05",
+  "name": "Maintenance Personnel",
+  "family": "MA",
+  "family_name": "Maintenance",
+  "control_class": "Operational",
+  "description": "The organization allows only authorized personnel to perform maintenance on the information system.",
+  "supplemental_guidance": "Maintenance personnel (whether performing maintenance locally or remotely) have appropriate access authorizations to the information system when maintenance activities allow access to organizational information or could result in a future compromise of confidentiality, integrity, or availability. When maintenance personnel do not have needed access authorizations, organizational personnel with appropriate access authorizations supervise maintenance personnel during the performance of maintenance activities on the information system.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 132,
+  "nist_800_53": {
+    "rev4": {
+      "id": "MA-05",
+      "name": "Maintenance Personnel",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "MA-05",
+      "name": "Maintenance Personnel",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "6.2.3",
+    "9.2.4"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "8.5.6"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.13"
+    ],
+    "iso_27002_2022": [
+      "7.13"
+    ],
+    "cobit_2019": [
+      "DSS01"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.15",
+      "Hygiene.7",
+      "SecNumCloud.8.1"
+    ],
+    "osfi_b13": [
+      "B-13.2.3",
+      "B-13.4.1"
+    ],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.F(100)",
+      "V(101)"
+    ],
+    "gdpr": [
+      "Art.28(3)(b)",
+      "Art.32(4)"
+    ],
+    "dora": [
+      "Art.28(5)"
+    ],
+    "bio2": [
+      "7.13"
+    ],
+    "rbi_csf": [
+      "Annex1.7",
+      "Annex1.11"
+    ],
+    "fisc": [
+      "FISC.F3"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.10.2"
+    ],
+    "dnb_good_practice": [
+      "DNB.18.2"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbe_csf": [
+      "CTO-10"
+    ],
+    "cbn_csf": [
+      "Part3.3"
+    ],
+    "bot_cyber": [
+      "Ch10.1"
+    ],
+    "cpmi_pfmi": [
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.5(a)"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.4"
+    ],
+    "hipaa_sr": [
+      "§164.310(a)(2)(iv)"
+    ],
+    "sebi_cscrf": [
+      "PR.MA"
+    ],
+    "cmmc_2": [
+      "MA"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [
+      "RG5.71-B-MA"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [],
+    "iso_27799": [
+      "11.2"
+    ],
+    "lloyds_ms": [],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

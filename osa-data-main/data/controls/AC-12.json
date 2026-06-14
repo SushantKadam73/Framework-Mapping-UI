@@ -1,0 +1,279 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AC-12",
+  "name": "Session Termination",
+  "family": "AC",
+  "family_name": "Access Control",
+  "control_class": "Technical",
+  "description": "The information system automatically terminates a remote session after [Assignment: organization-defined time period] of inactivity.",
+  "supplemental_guidance": "A remote session is initiated whenever an organizational information system is accessed by a user (or an information system) communicating through an external, non- organization-controlled network (e.g., the Internet).",
+  "enhancements": "(1) Automatic session termination applies to local and remote sessions.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 34,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AC-12",
+      "name": "Session Termination",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AC-12",
+      "name": "Session Termination",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "11.3.2",
+    "11.5.5"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "8.5.15"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [
+      "5.15"
+    ],
+    "cobit_2019": [
+      "DSS05"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(i)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "9"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "ORP.4"
+    ],
+    "anssi": [
+      "Hygiene.12",
+      "SecNumCloud.10.6"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)",
+      "IV.C(61)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)"
+    ],
+    "dora": [
+      "Art.9(4)(c)"
+    ],
+    "bio2": [
+      "5.15"
+    ],
+    "rbi_csf": [
+      "Annex1.8"
+    ],
+    "fisc": [
+      "FISC.T2"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.8.4"
+    ],
+    "mlps_2": [
+      "8.1.3.2",
+      "8.1.4.10"
+    ],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [
+      "SWIFT.2.6"
+    ],
+    "cbb_tm": [
+      "TM-6"
+    ],
+    "cbuae": [
+      "CR-4"
+    ],
+    "nca_ecc": [
+      "2-2"
+    ],
+    "qatar_nia": [
+      "AC"
+    ],
+    "sama_csf": [
+      "3.1"
+    ],
+    "uae_ia": [
+      "T9"
+    ],
+    "bog_cisd": [
+      "CISD-VIII"
+    ],
+    "bom_ctrm": [
+      "3.3"
+    ],
+    "cbe_csf": [
+      "CTO-1"
+    ],
+    "cbn_csf": [
+      "Part3.2"
+    ],
+    "sa_js2": [
+      "JS2-7.1"
+    ],
+    "bot_cyber": [
+      "Ch2.2"
+    ],
+    "eba_ict": [
+      "3.4.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.1"
+    ],
+    "hipaa_sr": [
+      "§164.312(a)(2)(iii)"
+    ],
+    "iosco_cyber": [
+      "PROT-1"
+    ],
+    "sebi_cscrf": [
+      "PR.AA"
+    ],
+    "cmmc_2": [
+      "AC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [
+      "5.8"
+    ],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FRU/FTA/FTP"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [
+      "§11.10(d)",
+      "§11.200(a)(1)(i)"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "01.c"
+    ],
+    "iso_27799": [
+      "9.4"
+    ],
+    "lloyds_ms": [
+      "MS8.3"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "EIOPA-ICT-4.4"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1072",
+      "name": "Software Deployment Tools",
+      "tactics": [
+        "execution",
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Automatic session termination for software deployment tool consoles after inactivity limits adversary abuse of unattended management sessions by ensuring idle deployment tool connections are closed before they can be exploited."
+    },
+    {
+      "id": "T1185",
+      "name": "Browser Session Hijacking",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Session termination after defined inactivity periods limits browser session hijacking by reducing the window during which authenticated browser sessions remain valid for adversary interception and exploitation."
+    },
+    {
+      "id": "T1563",
+      "name": "Remote Service Session Hijacking",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Automatic termination of idle remote service sessions—including RDP, SSH, and VNC—limits adversary session hijacking by ensuring dormant sessions are not available for takeover during lateral movement."
+    },
+    {
+      "id": "T1021.001",
+      "name": "Remote Desktop Protocol",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Automatic RDP session termination after inactivity prevents adversaries from hijacking disconnected but active Remote Desktop sessions by ensuring idle sessions are fully terminated rather than left in a disconnected state."
+    },
+    {
+      "id": "T1505.005",
+      "name": "Terminal Services DLL",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Session termination policies for Terminal Services that close idle sessions prevent adversary exploitation of persistent RDP sessions, limiting the effectiveness of Terminal Services DLL-based persistence mechanisms."
+    },
+    {
+      "id": "T1563.002",
+      "name": "RDP Hijacking",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Automatic termination of disconnected RDP sessions directly counters RDP hijacking by ensuring that disconnected sessions are fully closed rather than remaining available for adversary takeover via tscon or session shadowing."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

@@ -1,0 +1,14 @@
+{
+  "status_options": [
+    "Not Started",
+    "In Progress",
+    "Submitted for Review",
+    "AI Reviewed",
+    "Approved",
+    "Rejected",
+    "Satisfied by Crosswalk",
+    "Partially Satisfied by Crosswalk",
+    "Related Evidence Available"
+  ],
+  "default_status": "Not Started"
+}

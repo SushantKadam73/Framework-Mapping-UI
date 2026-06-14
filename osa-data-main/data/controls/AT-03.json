@@ -1,0 +1,323 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "AT-03",
+  "name": "Security Training",
+  "family": "AT",
+  "family_name": "Awareness and Training",
+  "control_class": "Operational",
+  "description": "The organization identifies personnel that have significant information system security roles and responsibilities during the system development life cycle, documents those roles and responsibilities, and provides appropriate information system security training: (i) before authorizing access to the system or performing assigned duties; (ii) when required by system changes; and (iii) [Assignment: organization-defined frequency] thereafter.",
+  "supplemental_guidance": "The organization determines the appropriate content of security training based on the specific requirements of the organization and the information systems to which personnel have authorized access. In addition, the organization provides system managers, system and network administrators, and other personnel having access to system-level software, adequate technical training to perform their assigned duties. The organization’s security training program is consistent with the requirements contained in C.F.R. Part 5 Subpart C (5 C.F.R 930.301) and with the guidance in NIST Special Publication 800-50.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 169,
+  "nist_800_53": {
+    "rev4": {
+      "id": "AT-03",
+      "name": "Security Training",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "AT-03",
+      "name": "Role-Based Training",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Role-Based Security Training' Adds privacy to control text, to imply training includes privacy, as well as security; adds text to incorporate lessons learned from internal or external security or privacy incidents into training Adds parameter requiring role-based security and privacy training for personnel with specific roles and responsibilities Adds new control text with a parameter to update role-based training at a specific frequency Discussion adds examples of personnel to be trained as well as events that may precipitate an update to role-based training Incorporates role-based training elements of withdrawn App J control AR-05"
+    }
+  },
+  "iso17799": [
+    "8.2.2",
+    "10.3.2",
+    "11.7.1",
+    "13.1.1",
+    "14.1.4"
+  ],
+  "cobit41": [
+    "PO7.4",
+    "DS7.2"
+  ],
+  "pci_dss_v2": [
+    "12.6.1b",
+    "12.9.4"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "7.2",
+      "A.6.3"
+    ],
+    "iso_27002_2022": [
+      "6.3"
+    ],
+    "cobit_2019": [
+      "APO07",
+      "BAI08"
+    ],
+    "pci_dss_v4": [
+      "12.6",
+      "6.2.1"
+    ],
+    "nist_csf_2": [
+      "GV.RR-04",
+      "PR.AT-01",
+      "PR.AT-02"
+    ],
+    "cis_controls_v8": [
+      "CIS 14",
+      "CIS 14.3",
+      "CIS 14.4",
+      "CIS 14.5",
+      "CIS 14.7",
+      "CIS 14.8",
+      "CIS 14.9",
+      "CIS 16.9"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.4.6"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(g)"
+    ],
+    "apra_cps_234": [
+      "Para 19-20"
+    ],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "SS2/21-17.1"
+    ],
+    "bsi_grundschutz": [
+      "ORP.2",
+      "ORP.3"
+    ],
+    "anssi": [
+      "Hygiene.4",
+      "SecNumCloud.8.3"
+    ],
+    "osfi_b13": [
+      "B-13.1.1"
+    ],
+    "finma_circular": [
+      "IV.B.a(48)",
+      "IV.B.a(49)",
+      "IV.B.b(50)"
+    ],
+    "gdpr": [
+      "Art.29",
+      "Art.32(4)",
+      "Art.47(2)(n)"
+    ],
+    "dora": [
+      "Art.13(6)",
+      "Art.5(4)"
+    ],
+    "bio2": [
+      "6.3"
+    ],
+    "rbi_csf": [
+      "Annex1.23"
+    ],
+    "fisc": [
+      "FISC.O8"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.4",
+      "LGPD.Art.47"
+    ],
+    "hkma_tme1": [],
+    "mlps_2": [
+      "8.1.8.2"
+    ],
+    "dnb_good_practice": [
+      "DNB.8.2",
+      "DNB.9.2"
+    ],
+    "cra": [],
+    "swift_cscf": [
+      "SWIFT.7.2"
+    ],
+    "cbb_tm": [
+      "TM-3"
+    ],
+    "cbuae": [
+      "CR-11"
+    ],
+    "nca_ecc": [
+      "1-10"
+    ],
+    "qatar_nia": [
+      "HR"
+    ],
+    "sama_csf": [
+      "1.6"
+    ],
+    "uae_ia": [
+      "T5"
+    ],
+    "bog_cisd": [
+      "CISD-X",
+      "CISD-XV"
+    ],
+    "bom_ctrm": [
+      "3.8"
+    ],
+    "cbe_csf": [
+      "GOV-4"
+    ],
+    "cbn_csf": [
+      "Part1.2",
+      "Part8"
+    ],
+    "sa_js2": [
+      "JS2-8.6"
+    ],
+    "bot_cyber": [
+      "Ch7.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.GOV",
+      "CG.LE"
+    ],
+    "eba_ict": [
+      "3.4.7"
+    ],
+    "ecb_croe": [
+      "CROE.2.1.2",
+      "CROE.2.3.2",
+      "CROE.2.8.2"
+    ],
+    "ffiec_is": [
+      "I.A",
+      "I.C",
+      "II.C.7",
+      "II.C.7(e)",
+      "IV.A.1"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(5)(i)"
+    ],
+    "iosco_cyber": [
+      "PROT-4"
+    ],
+    "nydfs_500": [
+      "500.10",
+      "500.14"
+    ],
+    "sebi_cscrf": [
+      "CAPACITY",
+      "PR.AT"
+    ],
+    "cmmc_2": [
+      "AT"
+    ],
+    "nerc_cip": [
+      "CIP-004-7"
+    ],
+    "nrc_73_54": [
+      "RG5.71-C-AT"
+    ],
+    "tsa_psd": [
+      "SD-2 Sec H"
+    ],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "WORKFORCE"
+    ],
+    "api_1164": [
+      "Sec 13"
+    ],
+    "awia": [
+      "AWWA Sec 8"
+    ],
+    "iaea_nss": [
+      "Sec 9"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.5.1",
+      "SYSC 13.6.1"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(i)"
+    ],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "02.b"
+    ],
+    "iso_27799": [
+      "7.2"
+    ],
+    "lloyds_ms": [
+      "CRM.1",
+      "MS8.13"
+    ],
+    "naic_ds": [
+      "4-training",
+      "4B"
+    ],
+    "nhs_dspt": [
+      "NDG-1.3",
+      "NDG-2.2",
+      "NDG-2.3",
+      "NDG-3.1",
+      "NDG-3.2"
+    ],
+    "pra_ss1_23": [
+      "P2.3",
+      "P3.6"
+    ],
+    "solvency_ii": [
+      "DR.266"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-11",
+      "HRS-11",
+      "HRS-12"
+    ],
+    "csa_aicm": [
+      "DCS-11",
+      "HRS-11",
+      "HRS-12",
+      "HRS-14"
+    ],
+    "ccss_v9": [
+      "1.04.4"
+    ],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.60",
+      "SCO60.74"
+    ],
+    "bssc": [
+      "GSP-03"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-19"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

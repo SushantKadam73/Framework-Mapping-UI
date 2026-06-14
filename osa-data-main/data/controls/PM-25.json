@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PM-25",
+  "name": "Minimization of Personally Identifiable Information Used in Testing, Training, and Research",
+  "family": "PM",
+  "family_name": "Program Management",
+  "control_class": "Management",
+  "description": "a. Develop, implement, and update policies and procedures that address the use of personally identifiable information for internal testing, training, and research; b. Take measures to minimize the use of personally identifiable information for internal testing, training, and research purposes; and c. Where possible, use techniques to minimize the risk to privacy of using personally identifiable information for internal testing, training, and research, including de-identification and synthetic data generation.",
+  "supplemental_guidance": "Organizations can minimize the risk to privacy of using personally identifiable information for internal testing, training, and research by implementing privacy-protective techniques such as de-identification, anonymization, synthetic data generation, and other methods that reduce the risk of exposing PII during such activities. The use of production data containing PII for testing purposes introduces risk that the PII could be misused, improperly accessed, or disclosed.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PM-25",
+      "name": "Minimization of Personally Identifiable Information Used in Testing, Training, and Research",
+      "description": "a. Develop, implement, and update policies and procedures that address the use of personally identifiable information for internal testing, training, and research; b. Take measures to minimize the use of personally identifiable information for internal testing, training, and research purposes; and c. Where possible, use techniques to minimize the risk to privacy of using personally identifiable information for internal testing, training, and research, including de-identification and synthetic data generation.",
+      "discussion": "Organizations can minimize the risk to privacy of using personally identifiable information for internal testing, training, and research by implementing privacy-protective techniques such as de-identification, anonymization, synthetic data generation, and other methods that reduce the risk of exposing PII during such activities. The use of production data containing PII for testing purposes introduces risk that the PII could be misused, improperly accessed, or disclosed.",
+      "related_controls": [
+        "PM-23",
+        "PT-03",
+        "SA-03",
+        "SA-08",
+        "SI-12",
+        "SI-19"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": true,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control in Rev 5. PII minimization in testing/training."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.34"
+    ],
+    "iso_27002_2022": [
+      "5.34"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "3.2"
+    ],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "CON.2"
+    ],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [
+      "5.34"
+    ],
+    "rbi_csf": [
+      "Annex1.15"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [
+      "CRA.I.2g"
+    ],
+    "swift_cscf": [],
+    "bot_cyber": [
+      "Ch9.2"
+    ],
+    "iosco_cyber": [
+      "REG-1"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "06.b",
+      "13.c",
+      "13.e"
+    ],
+    "iso_27799": [
+      "18.2"
+    ],
+    "lloyds_ms": [
+      "MS7.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-5.2",
+      "NDG-5.4"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [
+      "MASVS-PRIVACY-1",
+      "MASVS-PRIVACY-2"
+    ],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings extracted from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

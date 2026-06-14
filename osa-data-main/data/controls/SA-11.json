@@ -1,0 +1,704 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-11",
+  "name": "Developer Security Testing",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "",
+  "description": "The organization requires that information system developers create a security test and evaluation plan, implement the plan, and document the results.",
+  "supplemental_guidance": "",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "joomla_id": 249,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-11",
+      "name": "Developer Security Testing",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-11",
+      "name": "Developer Testing and Evaluation",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Developer Security Testing and Evaluation' Control text adds 'ongoing' and  'privacy'   New parameter to specify frequency Discussion expanded to include privacy considerations"
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.25",
+      "A.8.28",
+      "A.8.29",
+      "A.8.30",
+      "A.8.31",
+      "A.8.33"
+    ],
+    "iso_27002_2022": [
+      "8.25",
+      "8.26",
+      "8.28",
+      "8.29",
+      "8.30",
+      "8.31",
+      "8.33"
+    ],
+    "cobit_2019": [
+      "APO11",
+      "BAI03",
+      "BAI07"
+    ],
+    "pci_dss_v4": [
+      "6.2",
+      "6.2.3",
+      "6.4"
+    ],
+    "nist_csf_2": [
+      "PR.PS-06"
+    ],
+    "cis_controls_v8": [
+      "CIS 16",
+      "CIS 16.12",
+      "CIS 16.13",
+      "CIS 16.2",
+      "CIS 16.3",
+      "CIS 16.8"
+    ],
+    "soc2_tsc": [
+      "CC4.1-POF1"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.6.2.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(e)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "6"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "APP.3.1",
+      "OPS.1.1.6"
+    ],
+    "anssi": [
+      "Hygiene.31",
+      "Hygiene.33",
+      "SecNumCloud.15.5"
+    ],
+    "osfi_b13": [
+      "B-13.3.2",
+      "B-13.3.5"
+    ],
+    "finma_circular": [
+      "IV.A(36)",
+      "IV.A(37)",
+      "IV.D(75)",
+      "IV.D(76)"
+    ],
+    "gdpr": [
+      "Art.25(1)",
+      "Art.32(1)(d)"
+    ],
+    "dora": [
+      "Art.25(1)",
+      "Art.25(2)",
+      "Art.9(4)(e)"
+    ],
+    "bio2": [
+      "8.25",
+      "8.26",
+      "8.28",
+      "8.29",
+      "8.30",
+      "8.31",
+      "8.33"
+    ],
+    "rbi_csf": [
+      "Annex1.6",
+      "Annex1.18"
+    ],
+    "fisc": [
+      "FISC.O10",
+      "FISC.T6"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.10"
+    ],
+    "hkma_tme1": [
+      "TME1.3.2",
+      "TME1.3.3"
+    ],
+    "mlps_2": [
+      "8.1.9.4",
+      "8.1.9.5"
+    ],
+    "dnb_good_practice": [
+      "DNB.10.3",
+      "DNB.10.4",
+      "DNB.22.1"
+    ],
+    "cra": [
+      "CRA.I.1",
+      "CRA.I.2a",
+      "CRA.II.2",
+      "CRA.II.3"
+    ],
+    "swift_cscf": [
+      "SWIFT.2.10"
+    ],
+    "cbb_tm": [
+      "TM-7"
+    ],
+    "cbuae": [
+      "CR-6"
+    ],
+    "nca_ecc": [
+      "1-6",
+      "2-10",
+      "2-11",
+      "2-14",
+      "2-3"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "3.2"
+    ],
+    "uae_ia": [
+      "T10",
+      "T7"
+    ],
+    "bog_cisd": [
+      "CISD-IX",
+      "CISD-SDLC"
+    ],
+    "bom_ctrm": [
+      "3.11"
+    ],
+    "cbe_csf": [
+      "CTO-4"
+    ],
+    "cbn_csf": [
+      "Part5.2"
+    ],
+    "sa_js2": [
+      "JS2-7.7",
+      "JS2-SA"
+    ],
+    "bcbs_239": [
+      "Principle 3",
+      "Principle 7"
+    ],
+    "bot_cyber": [
+      "Ch2.5"
+    ],
+    "cpmi_pfmi": [
+      "CG.TE",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.4.6",
+      "3.6.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.4",
+      "CROE.2.6.1"
+    ],
+    "ffiec_is": [
+      "II.C.15(b)",
+      "II.C.17",
+      "IV.A",
+      "IV.A.2"
+    ],
+    "iosco_cyber": [
+      "PROT-6",
+      "SA-3",
+      "TEST-1",
+      "TEST-3"
+    ],
+    "nydfs_500": [
+      "500.5",
+      "500.8"
+    ],
+    "sebi_cscrf": [
+      "PR.AS",
+      "PR.IP"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [
+      "SD-2 Sec G"
+    ],
+    "ieee_1686": [
+      "5.10"
+    ],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "F"
+    ],
+    "fips_140": [
+      "FIPS 140-3 §7.11",
+      "FIPS 140-3 §7.12",
+      "FIPS 140-3 §7.5"
+    ],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FPT",
+      "CC Part 3 — SAR",
+      "CEM"
+    ],
+    "isae_3402": [
+      "Clause 4"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.7.1",
+      "SYSC 13.7.4"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(a)",
+      "§11.10(f)"
+    ],
+    "fda_cyber": [
+      "524B-4",
+      "CRA-1",
+      "PU-1",
+      "ST-1",
+      "ST-2",
+      "ST-3",
+      "ST-4",
+      "TM-1"
+    ],
+    "hitrust_csf": [
+      "09.b",
+      "10.b",
+      "10.d"
+    ],
+    "iso_27799": [
+      "14.2",
+      "14.3"
+    ],
+    "lloyds_ms": [
+      "BP2.1",
+      "MS8.11",
+      "MS8.4"
+    ],
+    "naic_ds": [
+      "4-config"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P3.3",
+      "P4.2",
+      "P4.3"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.11"
+    ],
+    "owasp_masvs_v2": [
+      "MASVS-PLATFORM-2",
+      "MASVS-CODE-3",
+      "MASVS-CODE-4",
+      "MASVS-RESILIENCE-1"
+    ],
+    "csa_ccm_v4": [
+      "AIS-02",
+      "AIS-03",
+      "AIS-04",
+      "AIS-05",
+      "AIS-07",
+      "CCC-02",
+      "TVM-05"
+    ],
+    "csa_aicm": [
+      "AIS-02",
+      "AIS-03",
+      "AIS-04",
+      "AIS-05",
+      "AIS-07",
+      "AIS-09",
+      "AIS-10",
+      "AIS-13",
+      "AIS-15",
+      "CCC-02",
+      "MDS-03",
+      "MDS-08",
+      "TVM-05",
+      "TVM-12"
+    ],
+    "ccss_v9": [
+      "1.02.7"
+    ],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.14",
+      "SCO60.21",
+      "SCO60.51",
+      "SCO60.52"
+    ],
+    "bssc": [
+      "NOS-02",
+      "TIS-02",
+      "TIS-04",
+      "GSP-08",
+      "GSP-15"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing validates that default and test accounts are removed before production deployment, preventing adversaries from exploiting well-known credentials left in released software."
+    },
+    {
+      "id": "T1495",
+      "name": "Firmware Corruption",
+      "tactics": [
+        "impact"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of firmware update mechanisms identifies vulnerabilities in image verification and signing that adversaries exploit to corrupt device firmware for permanent damage."
+    },
+    {
+      "id": "T1505",
+      "name": "Server Software Component",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of server software identifies extensibility vulnerabilities in web servers, mail servers, and databases that adversaries exploit to install persistent server-side components."
+    },
+    {
+      "id": "T1528",
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of OAuth implementations and token handling identifies token generation weaknesses and scope validation flaws that adversaries exploit to steal application access tokens."
+    },
+    {
+      "id": "T1542",
+      "name": "Pre-OS Boot",
+      "tactics": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of firmware update mechanisms and boot processes identifies vulnerabilities that adversaries could exploit for pre-OS boot persistence through bootkit or UEFI implant installation."
+    },
+    {
+      "id": "T1552",
+      "name": "Unsecured Credentials",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies hardcoded credentials, insecure credential storage, and secrets exposure in source code and configuration files before adversaries can discover them."
+    },
+    {
+      "id": "T1553",
+      "name": "Subvert Trust Controls",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of code signing and certificate validation implementations identifies trust control weaknesses that adversaries could exploit to execute unsigned malicious code."
+    },
+    {
+      "id": "T1601",
+      "name": "Modify System Image",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of firmware update mechanisms identifies vulnerabilities in image validation and integrity checking that adversaries exploit to modify network device system images."
+    },
+    {
+      "id": "T1612",
+      "name": "Build Image on Host",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of container build processes identifies vulnerabilities in image construction that adversaries exploit to build malicious container images on production hosts."
+    },
+    {
+      "id": "T1647",
+      "name": "Plist File Modification",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies plist file handling vulnerabilities on macOS that adversaries exploit to modify application and system configurations for persistence and defense evasion."
+    },
+    {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing validates that all default accounts are disabled or removed and that default passwords are changed, eliminating the known credential set adversaries commonly target."
+    },
+    {
+      "id": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies local accounts with weak passwords, excessive privileges, or missing lockout policies that adversaries exploit for persistent access on individual systems."
+    },
+    {
+      "id": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of cloud IAM configurations identifies overly-permissive cloud accounts, missing MFA, and excessive role assignments that adversaries exploit for cloud-based access."
+    },
+    {
+      "id": "T1134.005",
+      "name": "SID-History Injection",
+      "tactics": [
+        "defense-evasion",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of Active Directory configurations identifies SID-History vulnerabilities and excessive trust relationships that adversaries exploit to inject security identifiers for privilege escalation."
+    },
+    {
+      "id": "T1195.001",
+      "name": "Compromise Software Dependencies and Development Tools",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Dependency scanning and SBOM analysis in the development pipeline detects compromised or vulnerable third-party libraries before adversaries can exploit supply chain compromises."
+    },
+    {
+      "id": "T1195.003",
+      "name": "Compromise Hardware Supply Chain",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Hardware security testing validates component authenticity and firmware integrity, detecting supply chain modifications to hardware before deployment in production environments."
+    },
+    {
+      "id": "T1213.003",
+      "name": "Code Repositories",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of code repository access controls identifies overly-permissive permissions, missing branch protections, and exposed secrets that adversaries exploit to access source code."
+    },
+    {
+      "id": "T1505.001",
+      "name": "SQL Stored Procedures",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies SQL injection vulnerabilities that adversaries exploit to install malicious stored procedures for persistent database-level code execution and data exfiltration."
+    },
+    {
+      "id": "T1505.002",
+      "name": "Transport Agent",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of Exchange transport agent interfaces identifies extensibility vulnerabilities that adversaries exploit to install malicious mail transport agents for email interception."
+    },
+    {
+      "id": "T1505.004",
+      "name": "IIS Components",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of IIS module loading identifies web server extensibility vulnerabilities that adversaries exploit to install malicious ISAPI filters and managed modules."
+    },
+    {
+      "id": "T1542.001",
+      "name": "System Firmware",
+      "tactics": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of UEFI firmware update mechanisms identifies validation bypasses that adversaries exploit to install persistent system firmware implants."
+    },
+    {
+      "id": "T1542.003",
+      "name": "Bootkit",
+      "tactics": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of boot integrity mechanisms identifies Secure Boot bypasses and MBR protection weaknesses that adversaries exploit for bootkit installation."
+    },
+    {
+      "id": "T1542.004",
+      "name": "ROMMONkit",
+      "tactics": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of network device ROM Monitor access controls identifies authentication weaknesses that adversaries exploit to install ROMMONkit firmware implants."
+    },
+    {
+      "id": "T1542.005",
+      "name": "TFTP Boot",
+      "tactics": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of network boot configurations identifies TFTP authentication and integrity weaknesses that adversaries exploit to redirect boot processes to compromised images."
+    },
+    {
+      "id": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing scans source code and configuration files for hardcoded credentials, API keys, and plaintext passwords that adversaries discover through file system enumeration."
+    },
+    {
+      "id": "T1552.002",
+      "name": "Credentials in Registry",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies applications storing credentials in registry keys without proper encryption, eliminating the accessible credential stores that adversaries target."
+    },
+    {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies exposed private keys, insecure key storage, and missing key rotation that adversaries exploit to authenticate using stolen cryptographic material."
+    },
+    {
+      "id": "T1552.006",
+      "name": "Group Policy Preferences",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies Group Policy Preferences containing cpassword values and validates that credential storage policies prevent plaintext password exposure in SYSVOL."
+    },
+    {
+      "id": "T1553.006",
+      "name": "Code Signing Policy Modification",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of code signing policy enforcement identifies configuration weaknesses that adversaries exploit to modify signing requirements and execute unsigned binaries."
+    },
+    {
+      "id": "T1558.004",
+      "name": "AS-REP Roasting",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies Kerberos accounts configured without pre-authentication requirements, which adversaries target for offline AS-REP roasting credential attacks."
+    },
+    {
+      "id": "T1559.003",
+      "name": "XPC Services",
+      "tactics": [
+        "execution"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of macOS XPC service implementations identifies inter-process communication vulnerabilities that adversaries exploit for privilege escalation through insecure XPC connections."
+    },
+    {
+      "id": "T1574.002",
+      "name": "DLL Side-Loading",
+      "tactics": [
+        "defense-evasion",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing identifies DLL side-loading vulnerabilities in applications that load unsigned libraries from writable locations, which adversaries exploit to inject malicious code."
+    },
+    {
+      "id": "T1601.001",
+      "name": "Patch System Image",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing of network device firmware update mechanisms identifies authentication and validation weaknesses that adversaries exploit to apply malicious patches to system images."
+    },
+    {
+      "id": "T1601.002",
+      "name": "Downgrade System Image",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security testing validates firmware version enforcement controls to prevent adversaries from downgrading network devices to older, vulnerable system images."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

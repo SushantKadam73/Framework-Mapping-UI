@@ -1,0 +1,287 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "PE-02",
+  "name": "Physical Access Authorizations",
+  "family": "PE",
+  "family_name": "Physical and Environmental Protection",
+  "control_class": "Operational",
+  "description": "The organization develops and keeps current a list of personnel with authorized access to the facility where the information system resides (except for those areas within the facility officially designated as publicly accessible) and issues appropriate authorization credentials. Designated officials within the organization review and approve the access list and authorization credentials [Assignment: organization-defined frequency, at least annually].",
+  "supplemental_guidance": "Appropriate authorization credentials include, for example, badges, identification cards, and smart cards. The organization promptly removes from the access list personnel no longer requiring access to the facility where the information system resides.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 96,
+  "nist_800_53": {
+    "rev4": {
+      "id": "PE-02",
+      "name": "Physical Access Authorizations",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "PE-02",
+      "name": "Physical Access Authorizations",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "9.1.2",
+    "9.1.6"
+  ],
+  "cobit41": [
+    "DS12.3"
+  ],
+  "pci_dss_v2": [
+    "9.1"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.7.2",
+      "A.7.6"
+    ],
+    "iso_27002_2022": [
+      "7.2",
+      "7.6"
+    ],
+    "cobit_2019": [
+      "DSS01",
+      "DSS05"
+    ],
+    "pci_dss_v4": [
+      "9.2",
+      "9.3"
+    ],
+    "nist_csf_2": [
+      "PR.AA-06"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "CC6.4"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "INF.1",
+      "INF.2"
+    ],
+    "anssi": [
+      "Hygiene.37",
+      "SecNumCloud.12.2"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.B.d(59)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)"
+    ],
+    "dora": [
+      "Art.9(1)"
+    ],
+    "bio2": [
+      "7.2",
+      "7.6"
+    ],
+    "rbi_csf": [
+      "Annex1.3",
+      "ITGRCA.18"
+    ],
+    "fisc": [
+      "FISC.F1"
+    ],
+    "lgpd_bcb": [
+      "LGPD.Art.46"
+    ],
+    "hkma_tme1": [
+      "TME1.11.1",
+      "TME1.5.1"
+    ],
+    "mlps_2": [
+      "8.1.1.2",
+      "8.1.10.1",
+      "8.1.8.3"
+    ],
+    "dnb_good_practice": [
+      "DNB.21.1",
+      "DNB.21.2",
+      "DNB.8.5"
+    ],
+    "cra": [],
+    "swift_cscf": [
+      "SWIFT.3.1"
+    ],
+    "cbb_tm": [
+      "TM-10"
+    ],
+    "nca_ecc": [
+      "1-11"
+    ],
+    "qatar_nia": [
+      "HR",
+      "PS"
+    ],
+    "sama_csf": [
+      "3.7"
+    ],
+    "uae_ia": [
+      "T6"
+    ],
+    "bog_cisd": [
+      "CISD-XIV"
+    ],
+    "bom_ctrm": [
+      "3.5"
+    ],
+    "cbe_csf": [
+      "CTO-10"
+    ],
+    "cbn_csf": [
+      "Part10"
+    ],
+    "popia": [
+      "s19"
+    ],
+    "sa_js2": [
+      "JS2-PE"
+    ],
+    "bot_cyber": [
+      "Ch2.8"
+    ],
+    "cpmi_pfmi": [
+      "CG.PR",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.4.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.6"
+    ],
+    "ffiec_is": [
+      "II.C.8"
+    ],
+    "hipaa_sr": [
+      "§164.310(a)(1)",
+      "§164.310(a)(2)(ii)",
+      "§164.310(a)(2)(iii)",
+      "§164.310(c)"
+    ],
+    "iosco_cyber": [
+      "PROT-5"
+    ],
+    "sebi_cscrf": [
+      "PR.PE"
+    ],
+    "cmmc_2": [
+      "PE"
+    ],
+    "nerc_cip": [
+      "CIP-006-6"
+    ],
+    "nrc_73_54": [
+      "RG5.71-B-PE"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [
+      "Sec 14"
+    ],
+    "awia": [
+      "AWWA Sec 3"
+    ],
+    "iaea_nss": [
+      "Sec 10"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [
+      "6"
+    ],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 4"
+    ],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "02.c",
+      "08.a"
+    ],
+    "iso_27799": [
+      "11.1"
+    ],
+    "lloyds_ms": [
+      "PHYS.1"
+    ],
+    "naic_ds": [
+      "4B"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P-IT.3"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.5"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-03",
+      "DCS-09"
+    ],
+    "csa_aicm": [
+      "DCS-03",
+      "DCS-09"
+    ],
+    "ccss_v9": [
+      "1.01.1",
+      "1.01.7",
+      "1.03.6"
+    ],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.61",
+      "SCO60.62",
+      "SCO60.63",
+      "SCO60.64",
+      "SCO60.65"
+    ],
+    "bssc": [
+      "NOS-09"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-02",
+      "SEC-CD-06",
+      "SEC-CD-08",
+      "SEC-CD-16"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

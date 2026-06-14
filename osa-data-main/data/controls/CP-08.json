@@ -1,0 +1,260 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "CP-08",
+  "name": "Telecommunications Services",
+  "family": "CP",
+  "family_name": "Contingency Planning",
+  "control_class": "Operational",
+  "description": "The organization identifies primary and alternate telecommunications services to support the information system and initiates necessary agreements to permit the resumption of system operations for critical mission/business functions within [Assignment: organization-defined time period] when the primary telecommunications capabilities are unavailable.",
+  "supplemental_guidance": "In the event that the primary and/or alternate telecommunications services are provided by a common carrier, the organization requests Telecommunications Service Priority (TSP) for all telecommunications services used for national security emergency preparedness (see http://tsp.ncs.gov for a full explanation of the TSP program).",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 149,
+  "nist_800_53": {
+    "rev4": {
+      "id": "CP-08",
+      "name": "Telecommunications Services",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "CP-08",
+      "name": "Telecommunications Services",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "14.1.4"
+  ],
+  "cobit41": [
+    "DS4.1"
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.30",
+      "A.8.14"
+    ],
+    "iso_27002_2022": [
+      "5.29",
+      "5.30",
+      "8.14"
+    ],
+    "cobit_2019": [
+      "BAI04",
+      "DSS04"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "PR.IR-03"
+    ],
+    "cis_controls_v8": [],
+    "soc2_tsc": [
+      "A1.2"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(c)",
+      "Art. 21(2)(j)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "8"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [
+      "DER.4"
+    ],
+    "anssi": [
+      "Hygiene.30",
+      "SecNumCloud.18.3"
+    ],
+    "osfi_b13": [
+      "B-13.2.6"
+    ],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.E(89)",
+      "IV.E(90)"
+    ],
+    "gdpr": [
+      "Art.32(1)(b)",
+      "Art.32(1)(c)"
+    ],
+    "dora": [
+      "Art.11(3)",
+      "Art.12(2)"
+    ],
+    "bio2": [
+      "5.29",
+      "5.30",
+      "8.14"
+    ],
+    "rbi_csf": [
+      "ITGRCA.29"
+    ],
+    "fisc": [
+      "FISC.F5",
+      "FISC.O5"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.6.2",
+      "TME1.6.4"
+    ],
+    "mlps_2": [
+      "8.1.2.1"
+    ],
+    "dnb_good_practice": [
+      "DNB.11.1",
+      "DNB.18.1"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-14"
+    ],
+    "cbuae": [
+      "CR-13"
+    ],
+    "nca_ecc": [
+      "3-1"
+    ],
+    "qatar_nia": [
+      "BC"
+    ],
+    "uae_ia": [
+      "T12"
+    ],
+    "bog_cisd": [
+      "CISD-BCM"
+    ],
+    "bom_ctrm": [
+      "5.2"
+    ],
+    "cbe_csf": [
+      "OVM-2"
+    ],
+    "cbn_csf": [
+      "Part3.7"
+    ],
+    "sa_js2": [
+      "JS2-7.5"
+    ],
+    "bcbs_239": [
+      "Principle 2",
+      "Principle 5"
+    ],
+    "bot_cyber": [
+      "Ch4.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.RR",
+      "PFMI.P17"
+    ],
+    "eba_ict": [
+      "3.7.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.5.2"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(7)(i)",
+      "§164.308(a)(7)(ii)(B)"
+    ],
+    "iosco_cyber": [
+      "PFMI-17",
+      "RR-2"
+    ],
+    "sebi_cscrf": [
+      "BCP-DR",
+      "RC.RP"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.8.1",
+      "SYSC 13.8.2"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "12.b"
+    ],
+    "iso_27799": [
+      "17.2",
+      "17.3"
+    ],
+    "lloyds_ms": [
+      "MS8.6"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [
+      "NDG-7.1",
+      "NDG-7.2"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "DR.266-BCP",
+      "EIOPA-ICT-4.10"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "BCR-03",
+      "BCR-07",
+      "BCR-11"
+    ],
+    "csa_aicm": [
+      "BCR-03",
+      "BCR-07",
+      "BCR-11"
+    ],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [
+      "SCO60.53"
+    ],
+    "bssc": [
+      "NOS-07"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-12"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "corrective"
+}

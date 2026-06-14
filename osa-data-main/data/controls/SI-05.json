@@ -1,0 +1,348 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SI-05",
+  "name": "Security Alerts And Advisories",
+  "family": "SI",
+  "family_name": "System and Information Integrity",
+  "control_class": "Operational",
+  "description": "The organization receives information system security alerts/advisories on a regular basis, issues alerts/advisories to appropriate personnel, and takes appropriate actions in response.",
+  "supplemental_guidance": "The organization documents the types of actions to be taken in response to security alerts/advisories. The organization also maintains contact with special interest groups (e.g., information security forums) that: (i) facilitate sharing of security-related information (e.g., threats, vulnerabilities, and latest security technologies); (ii) provide access to advice from security professionals; and (iii) improve knowledge of security best practices. NIST Special Publication 800-40 provides guidance on monitoring and distributing security alerts and advisories.",
+  "enhancements": "(1) The organization employs automated mechanisms to make security alert and advisory information available throughout the organization as needed.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 43,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SI-05",
+      "name": "Security Alerts And Advisories",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SI-05",
+      "name": "Security Alerts, Advisories, and Directives",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": ""
+    }
+  },
+  "iso17799": [
+    "6.1.7",
+    "10.4.1"
+  ],
+  "cobit41": [
+    "None."
+  ],
+  "pci_dss_v2": [
+    "12.9.6"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.7",
+      "A.8.8"
+    ],
+    "iso_27002_2022": [
+      "5.7",
+      "8.8"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "6.3"
+    ],
+    "nist_csf_2": [
+      "DE.AE-07",
+      "ID.RA-01",
+      "ID.RA-02",
+      "ID.RA-08"
+    ],
+    "cis_controls_v8": [
+      "CIS 7"
+    ],
+    "soc2_tsc": [
+      "CC6.6",
+      "CC6.6-POF2",
+      "CC9.2-POF13"
+    ],
+    "finos_ccc": [
+      "CCC-C10"
+    ],
+    "iso_42001_2023": [
+      "A.3.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.33",
+      "Hygiene.39",
+      "SecNumCloud.13.6"
+    ],
+    "osfi_b13": [
+      "B-13.2.4",
+      "B-13.3.3"
+    ],
+    "finma_circular": [
+      "IV.B.b(52)",
+      "IV.B.c(53)",
+      "IV.B.c(56)"
+    ],
+    "gdpr": [
+      "Art.32(1)(d)"
+    ],
+    "dora": [
+      "Art.10(1)",
+      "Art.13(1)"
+    ],
+    "bio2": [
+      "5.7",
+      "8.8"
+    ],
+    "rbi_csf": [
+      "Annex1.7",
+      "Annex1.13"
+    ],
+    "fisc": [
+      "FISC.O12",
+      "FISC.O2"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.6"
+    ],
+    "hkma_tme1": [
+      "TME1.7.4"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.15.1",
+      "DNB.19.2",
+      "DNB.3.1"
+    ],
+    "cra": [
+      "CRA.Art14",
+      "CRA.II.4",
+      "CRA.II.5",
+      "CRA.II.8"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-11",
+      "TM-13"
+    ],
+    "nca_ecc": [
+      "2-10",
+      "2-13"
+    ],
+    "qatar_nia": [
+      "IM",
+      "OS"
+    ],
+    "sama_csf": [
+      "3.6"
+    ],
+    "uae_ia": [
+      "T7"
+    ],
+    "bom_ctrm": [
+      "4.1",
+      "5.1",
+      "5.3"
+    ],
+    "cbe_csf": [
+      "CD-1",
+      "CTO-9"
+    ],
+    "cbn_csf": [
+      "Part4"
+    ],
+    "sa_js2": [
+      "JS2-7.6"
+    ],
+    "bot_cyber": [
+      "Ch3.2",
+      "Ch4.1",
+      "Ch8.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.DE",
+      "CG.SA"
+    ],
+    "eba_ict": [
+      "3.4.5",
+      "3.8(d)"
+    ],
+    "ecb_croe": [
+      "CROE.2.4",
+      "CROE.2.5.1",
+      "CROE.2.5.3",
+      "CROE.2.7.1",
+      "CROE.2.7.2",
+      "CROE.2.8.2"
+    ],
+    "ffiec_is": [
+      "II.A.1",
+      "III.A",
+      "III.B",
+      "III.C",
+      "III.D"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(5)(ii)(A)",
+      "§164.308(a)(6)(ii)"
+    ],
+    "iosco_cyber": [
+      "DET-3",
+      "ID-3",
+      "SA-1",
+      "SA-3"
+    ],
+    "nydfs_500": [
+      "500.10",
+      "500.5"
+    ],
+    "sebi_cscrf": [
+      "DE.DP",
+      "RS.CO"
+    ],
+    "cmmc_2": [
+      "IR",
+      "SI"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "THREAT"
+    ],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.2"
+    ],
+    "tiber_eu": [
+      "TIBER.GTL",
+      "TIBER.TTI"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.4"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "524B-2",
+      "524B-3",
+      "CVD-1",
+      "CVD-2",
+      "INC-3",
+      "MON-1",
+      "MON-2",
+      "MON-3",
+      "SBOM-3"
+    ],
+    "hitrust_csf": [
+      "09.c",
+      "10.e",
+      "11.a"
+    ],
+    "iso_27799": [
+      "12.5",
+      "16.2"
+    ],
+    "lloyds_ms": [
+      "CRM.2",
+      "MS8.11",
+      "MS8.5"
+    ],
+    "naic_ds": [
+      "4-monitoring"
+    ],
+    "nhs_dspt": [
+      "NDG-6.3",
+      "NDG-8.2"
+    ],
+    "pra_ss1_23": [
+      "P5.3"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.9"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "TVM-07"
+    ],
+    "csa_aicm": [
+      "TVM-07"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.35(1)",
+      "Art.62(8)"
+    ],
+    "basel_sco60": [],
+    "bssc": [
+      "NOS-06"
+    ],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1068",
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Timely receipt and distribution of security advisories about privilege escalation vulnerabilities enables rapid patching before adversaries can develop and deploy exploitation techniques."
+    },
+    {
+      "id": "T1210",
+      "name": "Exploitation of Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Monitoring security alerts for vulnerabilities in network-exposed services enables proactive patching that eliminates the remote service exploitation vectors adversaries target for lateral movement."
+    },
+    {
+      "id": "T1211",
+      "name": "Exploitation for Defense Evasion",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security advisories about defense evasion vulnerabilities in security tools and controls enable organizations to patch before adversaries exploit these weaknesses to bypass protective mechanisms."
+    },
+    {
+      "id": "T1212",
+      "name": "Exploitation for Credential Access",
+      "tactics": [
+        "credential-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Timely awareness of authentication and credential access vulnerabilities through security advisories enables rapid remediation before adversaries exploit these weaknesses to harvest credentials."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}

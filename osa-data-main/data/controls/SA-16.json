@@ -1,0 +1,208 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-16",
+  "name": "Developer-Provided Training",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "Management",
+  "description": "Require the developer of the system, system component, or system service to provide [Assignment: organization-defined training] on the correct use and operation of the implemented security and privacy functions, controls, and/or mechanisms.",
+  "supplemental_guidance": "Developer-provided training applies to external and internal (in-house) developers. Training of personnel is essential to ensuring the effectiveness of the controls implemented within organizational systems.",
+  "enhancements": "",
+  "baseline_low": false,
+  "baseline_moderate": false,
+  "baseline_high": false,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-16",
+      "name": "Developer-Provided Training",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-16",
+      "name": "Developer-Provided Training",
+      "description": "Require the developer of the system, system component, or system service to provide [Assignment: organization-defined training] on the correct use and operation of the implemented security and privacy functions, controls, and/or mechanisms.",
+      "discussion": "Developer-provided training applies to external and internal (in-house) developers. Training of personnel is essential to ensuring the effectiveness of the controls implemented within organizational systems.",
+      "related_controls": [
+        "AT-03",
+        "AT-04",
+        "PE-03",
+        "SA-04",
+        "SA-05"
+      ],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "No significant changes from Rev 4."
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.28"
+    ],
+    "iso_27002_2022": [
+      "8.28"
+    ],
+    "cobit_2019": [],
+    "pci_dss_v4": [
+      "6.2.1"
+    ],
+    "nist_csf_2": [],
+    "cis_controls_v8": [
+      "CIS 16.9"
+    ],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "6"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [],
+    "osfi_b13": [],
+    "finma_circular": [],
+    "gdpr": [],
+    "dora": [],
+    "bio2": [
+      "8.28"
+    ],
+    "rbi_csf": [
+      "Annex1.6"
+    ],
+    "fisc": [
+      "FISC.O10",
+      "FISC.T6"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.3.2"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-7"
+    ],
+    "cbuae": [
+      "CR-6"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "3.2"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-SDLC"
+    ],
+    "bom_ctrm": [
+      "3.11"
+    ],
+    "cbe_csf": [
+      "CTO-4"
+    ],
+    "bot_cyber": [
+      "Ch2.5"
+    ],
+    "eba_ict": [
+      "3.6.2"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [
+      "H"
+    ],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "10.d"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P3.3"
+    ],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Developer-provided training on correct system configuration ensures that administrators understand proper default-account management—including disabling, renaming, or restricting default credentials—reducing the risk of adversary exploitation."
+    },
+    {
+      "id": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Training on secure system operation ensures that administrators properly manage local accounts, understanding password policies, privilege restrictions, and monitoring requirements that reduce adversary exploitation of local credentials."
+    },
+    {
+      "id": "T1574.002",
+      "name": "DLL Side-Loading",
+      "tactics": [
+        "defense-evasion",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Developer-provided training educates operators on DLL side-loading risks in their products, enabling proper configuration of application installation paths and trust settings that prevent adversary exploitation of known side-loading vulnerabilities."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "Generated from NIST SP 800-53 Rev 5 with compliance mappings from framework-coverage data",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nist_sp_800_53",
+    "name": "NIST SP 800-53",
+    "version": "NIST 800-53 Rev 4",
+    "category": "cybersecurity",
+    "source": "OSA local copy",
+    "source_url": "Frameworks/NIST SP 800 53.json"
+  },
+  {
+    "id": "nist_csf_2",
+    "name": "NIST Cybersecurity Framework 2.0",
+    "version": "2.0",
+    "category": "cybersecurity",
+    "source": "OSA local copy",
+    "source_url": "Frameworks/nist-csf-2.json"
+  },
+  {
+    "id": "pci_dss_v4",
+    "name": "PCI DSS v4",
+    "version": "v4.0.1",
+    "category": "cybersecurity",
+    "source": "OSA local copy",
+    "source_url": "Frameworks/pci-dss-v4.json"
+  },
+  {
+    "id": "cis_controls_v8",
+    "name": "CIS Controls v8",
+    "version": "v8",
+    "category": "cybersecurity",
+    "source": "OSA local copy",
+    "source_url": "Frameworks/cis-controls-v8.json"
+  },
+  {
+    "id": "nist_ai_rmf",
+    "name": "NIST AI Risk Management Framework",
+    "version": "1.0",
+    "category": "ai_governance",
+    "source": "Phase 1 placeholder",
+    "source_url": "manual_research_needed"
+  },
+  {
+    "id": "aiuc1",
+    "name": "AIUC-1",
+    "version": "1",
+    "category": "ai_governance",
+    "source": "Phase 1 placeholder",
+    "source_url": "https://www.aiuc-1.com/crosswalks"
+  }
+]

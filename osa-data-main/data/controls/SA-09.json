@@ -1,0 +1,511 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-09",
+  "name": "External Information System Services",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "Management",
+  "description": "The organization: (i) requires that providers of external information system services employ adequate security controls in accordance with applicable laws, Executive Orders, directives, policies, regulations, standards, guidance, and established service-level agreements; and (ii) monitors security control compliance.",
+  "supplemental_guidance": "An external information system service is a service that is implemented outside of the accreditation boundary of the organizational information system (i.e., a service that is used by, but not a part of, the organizational information system). Relationships with external service providers are established in a variety of ways, for example, through joint ventures, business partnerships, outsourcing arrangements (i.e., through contracts, interagency agreements, lines of business arrangements), licensing agreements, and/or supply chain exchanges. Ultimately, the responsibility for adequately mitigating risks to the organization’s operations and assets, and to individuals, arising from the use of external information system services remains with the authorizing official. Authorizing officials must require that an appropriate chain of trust be established with external service providers when dealing with the many issues associated with information system security. For services external to the organization, a chain of trust requires that the organization establish and retain a level of confidence that each participating service provider in the potentially complex consumer-provider relationship provides adequate protection for the services rendered to the organization. Where a sufficient level of trust cannot be established in the external services and/or service providers, the organization employs compensating security controls or accepts the greater degree of risk to its operations and assets, or to individuals. The external information system services documentation includes government, service provider, and end user security roles and responsibilities, and any service-level agreements. Service-level agreements define the expectations of performance for each required security control, describe measurable outcomes, and identify remedies and response requirements for any identified instance of non-compliance. NIST Special Publication 800-35 provides guidance on information technology security services. NIST Special Publication 800-64 provides guidance on the security considerations in the system development life cycle.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 59,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-09",
+      "name": "External Information System Services",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-09",
+      "name": "External System Services",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": true,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'External Information System Services' Control text adds ‘privacy’ and removes references to federal laws, Executive Orders, directives, etc. and to 'government' Changes parameter text 'security controls' to 'controls' Discussion updated to clarify that external system services are  provided by an external provider, and the organization has no direct control over the implementation of the required controls or the assessment of control effectiveness Incorporates external service provider elements of withdrawn App J control AR-03"
+    }
+  },
+  "iso17799": [
+    "6.2.1",
+    "6.2.3",
+    "10.2.1",
+    "10.2.2",
+    "10.6.2"
+  ],
+  "cobit41": [
+    "DS1.6",
+    "DS2.3",
+    "ME3.1",
+    "ME3.3"
+  ],
+  "pci_dss_v2": [
+    "12.8.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.5.19",
+      "A.5.20",
+      "A.5.22",
+      "A.5.23",
+      "A.8.21",
+      "A.8.30"
+    ],
+    "iso_27002_2022": [
+      "5.19",
+      "5.20",
+      "5.22",
+      "5.23",
+      "6.6",
+      "8.21",
+      "8.30"
+    ],
+    "cobit_2019": [
+      "APO08",
+      "APO09",
+      "APO10"
+    ],
+    "pci_dss_v4": [
+      "12.8",
+      "12.9"
+    ],
+    "nist_csf_2": [
+      "DE.CM-06",
+      "GV.OC-05",
+      "GV.SC-02",
+      "ID.AM-04"
+    ],
+    "cis_controls_v8": [
+      "CIS 15",
+      "CIS 15.1",
+      "CIS 15.2",
+      "CIS 15.3",
+      "CIS 15.4",
+      "CIS 15.5",
+      "CIS 15.6",
+      "CIS 15.7",
+      "CIS 8.12"
+    ],
+    "soc2_tsc": [
+      "CC3.3"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.10.2",
+      "A.10.4"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(d)"
+    ],
+    "apra_cps_234": [
+      "Para 29-33"
+    ],
+    "mas_trm": [
+      "16"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-5.2",
+      "SS1/21-5.3",
+      "SS1/21-9.1",
+      "SS2/21-10.1",
+      "SS2/21-11.1",
+      "SS2/21-12.1",
+      "SS2/21-13.1",
+      "SS2/21-14.1",
+      "SS2/21-16.1",
+      "SS2/21-3.1",
+      "SS2/21-5.1",
+      "SS2/21-6.1",
+      "SS2/21-6.2",
+      "SS2/21-7.1",
+      "SS2/21-8.1",
+      "SS2/21-9.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.26",
+      "Hygiene.42",
+      "Hygiene.9",
+      "SecNumCloud.16.1",
+      "SecNumCloud.16.2"
+    ],
+    "osfi_b13": [
+      "B-13.4.1",
+      "B-13.4.2"
+    ],
+    "finma_circular": [
+      "IV.F(100)",
+      "V(101)",
+      "V(102)",
+      "V(103)",
+      "V(104)"
+    ],
+    "gdpr": [
+      "Art.28(1)",
+      "Art.28(3)",
+      "Art.44",
+      "Art.46(1)",
+      "Art.46(2)"
+    ],
+    "dora": [
+      "Art.28(1)(a)",
+      "Art.28(2)",
+      "Art.28(5)",
+      "Art.30(2)",
+      "Art.30(3)"
+    ],
+    "bio2": [
+      "5.19",
+      "5.20",
+      "5.22",
+      "5.23",
+      "6.6",
+      "8.21",
+      "8.30"
+    ],
+    "rbi_csf": [
+      "Annex1.11",
+      "ITGRCA.10"
+    ],
+    "fisc": [
+      "FISC.O6",
+      "FISC.T9"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.11",
+      "BCB.Art.11-Supp",
+      "BCB.Art.12",
+      "BCB.Art.13",
+      "BCB.Art.14",
+      "BCB.Art.15",
+      "BCB.Art.16",
+      "BCB.OpenFinance",
+      "LGPD.Art.23-26",
+      "LGPD.Art.33-36"
+    ],
+    "hkma_tme1": [
+      "TME1.12.1",
+      "TME1.12.2",
+      "TME1.12.3",
+      "TME1.12.4",
+      "TME1.3.4"
+    ],
+    "mlps_2": [
+      "8.1.10.12",
+      "8.1.9.3",
+      "8.1.9.4",
+      "8.1.9.7",
+      "8.2"
+    ],
+    "dnb_good_practice": [
+      "DNB.14.1",
+      "DNB.14.2",
+      "DNB.16.3"
+    ],
+    "cra": [
+      "CRA.I.2i",
+      "CRA.Info.8f"
+    ],
+    "swift_cscf": [
+      "SWIFT.2.8"
+    ],
+    "cbb_tm": [
+      "TM-15"
+    ],
+    "cbuae": [
+      "CR-12"
+    ],
+    "nca_ecc": [
+      "4-1",
+      "4-2"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "4.1",
+      "4.2",
+      "4.3"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-SDLC",
+      "CISD-XI",
+      "CISD-XII",
+      "CISD-XIII",
+      "CISD-XVI"
+    ],
+    "bom_ctrm": [
+      "3.10",
+      "3.9"
+    ],
+    "cbe_csf": [
+      "CTO-11",
+      "OVM-1"
+    ],
+    "cbn_csf": [
+      "Part2.4",
+      "Part5.1"
+    ],
+    "popia": [
+      "s20",
+      "s21",
+      "s72"
+    ],
+    "sa_js2": [
+      "JS2-8.7"
+    ],
+    "bcbs_239": [
+      "Principle 14"
+    ],
+    "bot_cyber": [
+      "Ch5.1",
+      "Ch5.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.ID",
+      "PFMI.P17",
+      "PFMI.P22",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.2.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.2.2",
+      "CROE.2.2.3"
+    ],
+    "ffiec_is": [
+      "II.C.14",
+      "II.C.20",
+      "II.C.6"
+    ],
+    "hipaa_sr": [
+      "§164.308(b)(1)",
+      "§164.308(b)(3)",
+      "§164.314(a)(1)",
+      "§164.314(a)(2)",
+      "§164.314(b)(1)"
+    ],
+    "iosco_cyber": [
+      "GOV-5",
+      "ID-2",
+      "PFMI-20",
+      "PROT-7"
+    ],
+    "nydfs_500": [
+      "500.10",
+      "500.11"
+    ],
+    "sebi_cscrf": [
+      "GV.SC",
+      "PR.CS"
+    ],
+    "nerc_cip": [
+      "CIP-013-2"
+    ],
+    "nrc_73_54": [
+      "RG5.71-C-SR"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [
+      "Order 829"
+    ],
+    "doe_c2m2": [
+      "THIRD"
+    ],
+    "api_1164": [
+      "Sec 12"
+    ],
+    "awia": [
+      "AWWA Sec 7"
+    ],
+    "iaea_nss": [],
+    "pci_pts": [
+      "H"
+    ],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.8"
+    ],
+    "tiber_eu": [
+      "TIBER.PROV"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CCRA"
+    ],
+    "isae_3402": [
+      "Clause 7",
+      "Clause 8"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.9.1",
+      "SYSC 13.9.2",
+      "SYSC 13.9.3",
+      "SYSC 13.9.5"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [
+      "TR-3"
+    ],
+    "hitrust_csf": [
+      "05.b"
+    ],
+    "iso_27799": [
+      "14.1",
+      "15.1",
+      "15.2"
+    ],
+    "lloyds_ms": [
+      "BP2.2",
+      "MS13.1",
+      "MS6.1",
+      "MS8.8",
+      "MS9.3"
+    ],
+    "naic_ds": [
+      "4-personnel",
+      "4D"
+    ],
+    "nhs_dspt": [
+      "NDG-10.1",
+      "NDG-10.2",
+      "NDG-10.3"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "Art.49(1)",
+      "Art.49(2)",
+      "Art.49(3)",
+      "DR.272",
+      "DR.274",
+      "EIOPA-Cloud-GL11",
+      "EIOPA-Cloud-GL3"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DSP-13",
+      "DSP-14",
+      "DSP-19",
+      "IPY-02",
+      "IPY-03",
+      "STA-06",
+      "STA-09",
+      "STA-12",
+      "UEM-14"
+    ],
+    "csa_aicm": [
+      "DSP-13",
+      "DSP-14",
+      "DSP-19",
+      "DSP-23",
+      "IPY-02",
+      "IPY-03",
+      "MDS-12",
+      "STA-06",
+      "STA-09",
+      "STA-12",
+      "STA-16",
+      "UEM-14"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.66(1)",
+      "Art.66(3)"
+    ],
+    "basel_sco60": [
+      "SCO60.4",
+      "SCO60.41",
+      "SCO60.53",
+      "SCO60.54",
+      "SCO60.65",
+      "SCO60.83",
+      "SCO60.84"
+    ],
+    "bssc": [
+      "GSP-07"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-01",
+      "SEC-CD-09",
+      "SEC-CD-10",
+      "SEC-CD-17"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Requiring external service providers to implement adequate security controls—including traffic monitoring and DLP—reduces the risk that adversary C2 channels traverse provider infrastructure undetected for data exfiltration."
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security control requirements in service-level agreements ensure that external providers implement traffic inspection and protocol filtering that can detect exfiltration over alternative protocols traversing their infrastructure."
+    },
+    {
+      "id": "T1072",
+      "name": "Software Deployment Tools",
+      "tactics": [
+        "execution",
+        "lateral-movement"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Contractual security requirements for external software deployment services ensure that providers maintain integrity controls, preventing adversaries from leveraging outsourced deployment infrastructure for malicious code distribution."
+    },
+    {
+      "id": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security control compliance monitoring of external web services ensures that cloud providers and SaaS platforms implement controls that detect and prevent unauthorized data exfiltration through their infrastructure."
+    },
+    {
+      "id": "T1048.002",
+      "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Service-level agreements requiring traffic monitoring ensure that external providers can detect encrypted exfiltration over non-C2 protocols, identifying unusual asymmetric-encrypted data transfers through provider networks."
+    },
+    {
+      "id": "T1048.003",
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security requirements for external services ensure providers implement content inspection for unencrypted traffic, detecting plaintext exfiltration over FTP, HTTP, or other protocols traversing their infrastructure."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SC-16",
+  "name": "Transmission Of Security Parameters",
+  "family": "SC",
+  "family_name": "System and Communications Protection",
+  "control_class": "Technical",
+  "description": "The information system reliably associates security parameters with information exchanged between information systems.",
+  "supplemental_guidance": "Security parameters include, for example, security labels and markings. Security parameters may be explicitly or implicitly associated with the information contained within the information system.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 76,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SC-16",
+      "name": "Transmission Of Security Parameters",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SC-16",
+      "name": "Transmission of Security and Privacy Attributes",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": false,
+      "baseline_moderate": false,
+      "baseline_high": false,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Transmission of Security Attributes' Parameter adds 'and privacy'   Discussion expanded to provide detailed explanation of attributes"
+    }
+  },
+  "iso17799": [
+    "7.2.2",
+    "10.8.2",
+    "10.9.2"
+  ],
+  "cobit41": [
+    "DS5.11"
+  ],
+  "pci_dss_v2": [
+    "None."
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [],
+    "iso_27002_2022": [],
+    "cobit_2019": [],
+    "pci_dss_v4": [],
+    "nist_csf_2": [],
+    "cis_controls_v8": [],
+    "soc2_tsc": [],
+    "finos_ccc": [],
+    "iso_42001_2023": [],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [],
+    "mas_trm": [],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.24",
+      "RGS.2.2",
+      "SecNumCloud.14.2"
+    ],
+    "osfi_b13": [
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.C(63)"
+    ],
+    "gdpr": [
+      "Art.32(1)(a)"
+    ],
+    "dora": [
+      "Art.9(3)"
+    ],
+    "bio2": [],
+    "rbi_csf": [],
+    "fisc": [
+      "FISC.T12"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.9.3"
+    ],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.18.5",
+      "DNB.2.2"
+    ],
+    "cra": [
+      "CRA.I.2f"
+    ],
+    "swift_cscf": [],
+    "qatar_nia": [
+      "CS"
+    ],
+    "sa_js2": [
+      "JS2-6.1"
+    ],
+    "bcbs_239": [
+      "Principle 3",
+      "Principle 7"
+    ],
+    "cpmi_pfmi": [
+      "PFMI.P22"
+    ],
+    "ffiec_is": [
+      "II.C.5"
+    ],
+    "iosco_cyber": [
+      "PROT-3"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [],
+    "api_1164": [],
+    "awia": [],
+    "iaea_nss": [],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 2 — FDP"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "07.b"
+    ],
+    "iso_27799": [],
+    "lloyds_ms": [
+      "BP2.2",
+      "MS6.1"
+    ],
+    "naic_ds": [],
+    "nhs_dspt": [],
+    "pra_ss1_23": [],
+    "solvency_ii": [],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [],
+    "csa_aicm": [],
+    "ccss_v9": [],
+    "mica": [],
+    "basel_sco60": [],
+    "bssc": [],
+    "sec_custody_digital": []
+  },
+  "attack_techniques": [
+    {
+      "id": "T1505",
+      "name": "Server Software Component",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Reliable association of security parameters with exchanged information ensures that server software components processing data maintain proper security labeling, detecting unauthorized modifications to data handling by malicious server components."
+    },
+    {
+      "id": "T1573",
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Transmitting security parameters alongside encrypted communications enables receiving systems to validate the expected security classification and handling requirements of data within adversary-mimicked encrypted channels."
+    },
+    {
+      "id": "T1505.002",
+      "name": "Transport Agent",
+      "tactics": [
+        "persistence"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security parameter association with email transport data ensures that transport agents processing messages maintain proper security labeling, detecting malicious transport agents that strip or modify security markings."
+    },
+    {
+      "id": "T1573.001",
+      "name": "Symmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Associating security parameters with symmetric encrypted communications enables detection of improperly labeled C2 traffic by verifying that security classifications match expected parameters for encrypted data exchanges."
+    },
+    {
+      "id": "T1573.002",
+      "name": "Asymmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Transmitting security parameters with asymmetric encrypted data enables receiving systems to validate expected security markings, detecting adversary encrypted channels that lack proper security parameter associations."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

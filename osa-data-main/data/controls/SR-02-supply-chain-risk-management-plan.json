@@ -1,0 +1,310 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SR-02",
+  "name": "Supply Chain Risk Management Plan",
+  "family": "SR",
+  "family_name": "Supply Chain Risk Management",
+  "control_class": "Management",
+  "description": "",
+  "supplemental_guidance": "",
+  "enhancements": "",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "nist_800_53": {
+    "rev4": {
+      "id": null,
+      "name": null,
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SR-02",
+      "name": "Supply Chain Risk Management Plan",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": true,
+      "changes_from_rev4": "New control family introduced in Rev 5"
+    }
+  },
+  "iso17799": [],
+  "cobit41": [],
+  "pci_dss_v2": [],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "4.2",
+      "A.5.19",
+      "A.5.21"
+    ],
+    "iso_27002_2022": [
+      "5.19",
+      "5.21"
+    ],
+    "cobit_2019": [
+      "APO10"
+    ],
+    "pci_dss_v4": [],
+    "nist_csf_2": [
+      "GV.SC-01",
+      "GV.SC-03",
+      "GV.SC-04",
+      "GV.SC-05",
+      "GV.SC-07",
+      "GV.SC-09"
+    ],
+    "cis_controls_v8": [
+      "CIS 15",
+      "CIS 15.3"
+    ],
+    "soc2_tsc": [
+      "CC3.1",
+      "CC3.2",
+      "CC4.1",
+      "CC9.1",
+      "CC9.2",
+      "CC9.2-POF1"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.10.2",
+      "A.10.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(d)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "16"
+    ],
+    "pra_op_resilience": [
+      "SS1/21-5.3",
+      "SS2/21-16.1",
+      "SS2/21-3.1",
+      "SS2/21-8.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.36",
+      "Hygiene.42",
+      "SecNumCloud.16.1"
+    ],
+    "osfi_b13": [
+      "B-13.4.1"
+    ],
+    "finma_circular": [
+      "IV.F(100)",
+      "V(101)",
+      "V(102)",
+      "V(103)"
+    ],
+    "gdpr": [
+      "Art.28(1)",
+      "Art.28(3)(c)",
+      "Art.28(3)(h)"
+    ],
+    "dora": [
+      "Art.28(4)",
+      "Art.28(5)"
+    ],
+    "bio2": [
+      "5.19",
+      "5.21"
+    ],
+    "rbi_csf": [
+      "Annex1.11",
+      "ITGRCA.10"
+    ],
+    "fisc": [],
+    "lgpd_bcb": [],
+    "hkma_tme1": [],
+    "mlps_2": [],
+    "dnb_good_practice": [
+      "DNB.14.2"
+    ],
+    "cra": [
+      "CRA.I.1"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-15"
+    ],
+    "cbuae": [
+      "CR-12"
+    ],
+    "nca_ecc": [
+      "4-1"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "4.1",
+      "4.2"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-XI",
+      "CISD-XII",
+      "CISD-XVI"
+    ],
+    "bom_ctrm": [
+      "3.9"
+    ],
+    "cbe_csf": [
+      "OVM-1"
+    ],
+    "cbn_csf": [
+      "Part2.4"
+    ],
+    "popia": [
+      "s20",
+      "s21"
+    ],
+    "sa_js2": [
+      "JS2-8.7"
+    ],
+    "bot_cyber": [
+      "Ch5.1"
+    ],
+    "cpmi_pfmi": [
+      "CG.ID"
+    ],
+    "eba_ict": [
+      "3.2.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.2.3"
+    ],
+    "ffiec_is": [
+      "II.C.14",
+      "II.C.20"
+    ],
+    "hipaa_sr": [
+      "§164.314(a)(1)"
+    ],
+    "iosco_cyber": [
+      "GOV-5",
+      "PROT-7"
+    ],
+    "nydfs_500": [
+      "500.11"
+    ],
+    "sebi_cscrf": [
+      "GV.SC"
+    ],
+    "nerc_cip": [
+      "CIP-013-2"
+    ],
+    "nrc_73_54": [
+      "RG5.71-C-SR"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [
+      "Order 829",
+      "Order 850"
+    ],
+    "doe_c2m2": [
+      "THIRD"
+    ],
+    "api_1164": [
+      "Sec 12"
+    ],
+    "awia": [
+      "AWWA Sec 7"
+    ],
+    "iaea_nss": [
+      "Sec 6"
+    ],
+    "pci_pts": [
+      "G"
+    ],
+    "fips_140": [],
+    "cbest": [],
+    "tiber_eu": [
+      "TIBER.PROV"
+    ],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 7"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.9.1"
+    ],
+    "fda_21_cfr_11": [],
+    "fda_cyber": [],
+    "hitrust_csf": [
+      "05.b"
+    ],
+    "iso_27799": [
+      "14.1",
+      "15.1"
+    ],
+    "lloyds_ms": [
+      "MS13.1",
+      "MS8.8",
+      "MS9.3"
+    ],
+    "naic_ds": [
+      "4D"
+    ],
+    "nhs_dspt": [
+      "NDG-10.1",
+      "NDG-10.4"
+    ],
+    "pra_ss1_23": [],
+    "solvency_ii": [
+      "Art.49(1)",
+      "Art.49(2)",
+      "DR.272",
+      "EIOPA-Cloud-GL3"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "STA-02",
+      "STA-07",
+      "STA-08"
+    ],
+    "csa_aicm": [
+      "STA-02",
+      "STA-07",
+      "STA-08",
+      "STA-16"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.66(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.4",
+      "SCO60.41",
+      "SCO60.54",
+      "SCO60.83",
+      "SCO60.84"
+    ],
+    "bssc": [
+      "GSP-07"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-09",
+      "SEC-CD-10"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

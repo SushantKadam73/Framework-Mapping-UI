@@ -1,0 +1,572 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "SA-08",
+  "name": "Security Engineering Principles",
+  "family": "SA",
+  "family_name": "System and Services Acquisition",
+  "control_class": "Management",
+  "description": "The organization designs and implements the information system using security engineering principles.",
+  "supplemental_guidance": "NIST Special Publication 800-27 provides guidance on engineering principles for information system security. The application of security engineering principles is primarily targeted at new development information systems or systems undergoing major upgrades and is integrated into the system development life cycle. For legacy information systems, the organization applies security engineering principles to system upgrades and modifications, to the extent feasible, given the current state of the hardware, software, and firmware components within the system.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 58,
+  "nist_800_53": {
+    "rev4": {
+      "id": "SA-08",
+      "name": "Security Engineering Principles",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "SA-08",
+      "name": "Security and Privacy Engineering Principles",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Title changed from 'Security Engineering Principles' Control text adds privacy and system components New parameter requires specifying applicable systems security and privacy engineering principles Discussion expanded to explain benefits Incorporates withdrawn control SA-13"
+    }
+  },
+  "iso17799": [
+    "12.1"
+  ],
+  "cobit41": [
+    "AI2.4"
+  ],
+  "pci_dss_v2": [
+    "6.3"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "A.8.25",
+      "A.8.26",
+      "A.8.27"
+    ],
+    "iso_27002_2022": [
+      "5.8",
+      "8.25",
+      "8.26",
+      "8.27"
+    ],
+    "cobit_2019": [
+      "APO03",
+      "APO04",
+      "BAI02",
+      "BAI03"
+    ],
+    "pci_dss_v4": [
+      "6.2"
+    ],
+    "nist_csf_2": [
+      "PR.PS-06"
+    ],
+    "cis_controls_v8": [
+      "CIS 16",
+      "CIS 16.10",
+      "CIS 16.11",
+      "CIS 16.14"
+    ],
+    "soc2_tsc": [
+      "CC2.2",
+      "CC3.2",
+      "CC5.1",
+      "CC5.2",
+      "CC6.1-POF2",
+      "CC6.1-POF7",
+      "CC6.7-POF1",
+      "CC7.1",
+      "CC7.1-POF1",
+      "CC8.1"
+    ],
+    "finos_ccc": [],
+    "iso_42001_2023": [
+      "A.6.1.2",
+      "A.6.1.3"
+    ],
+    "iec_62443": [],
+    "asd_e8": [],
+    "nis2": [
+      "Art. 21(2)(e)"
+    ],
+    "apra_cps_234": [],
+    "mas_trm": [
+      "5",
+      "6"
+    ],
+    "pra_op_resilience": [],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.23",
+      "Hygiene.36",
+      "SecNumCloud.15.3"
+    ],
+    "osfi_b13": [
+      "B-13.2.2",
+      "B-13.3.2"
+    ],
+    "finma_circular": [
+      "IV.A(28)",
+      "IV.A(29)",
+      "IV.B.d(59)"
+    ],
+    "gdpr": [
+      "Art.25(1)",
+      "Art.25(2)",
+      "Rec.78"
+    ],
+    "dora": [
+      "Art.7(1)",
+      "Art.9(1)"
+    ],
+    "bio2": [
+      "5.8",
+      "8.25",
+      "8.26",
+      "8.27"
+    ],
+    "rbi_csf": [
+      "Annex1.6",
+      "ITGRCA.12"
+    ],
+    "fisc": [
+      "FISC.O10",
+      "FISC.O13",
+      "FISC.T1",
+      "FISC.T6"
+    ],
+    "lgpd_bcb": [],
+    "hkma_tme1": [
+      "TME1.3.1",
+      "TME1.3.2",
+      "TME1.7.3"
+    ],
+    "mlps_2": [
+      "8.1.9.4"
+    ],
+    "dnb_good_practice": [
+      "DNB.2.1",
+      "DNB.3.2"
+    ],
+    "cra": [
+      "CRA.I.1",
+      "CRA.I.2b",
+      "CRA.I.2g",
+      "CRA.I.2j"
+    ],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-7"
+    ],
+    "cbuae": [
+      "CR-6"
+    ],
+    "nca_ecc": [
+      "1-6",
+      "2-14",
+      "2-3",
+      "5-1"
+    ],
+    "qatar_nia": [
+      "SD"
+    ],
+    "sama_csf": [
+      "1.4",
+      "3.2"
+    ],
+    "uae_ia": [
+      "T10"
+    ],
+    "bog_cisd": [
+      "CISD-IX",
+      "CISD-SDLC"
+    ],
+    "bom_ctrm": [
+      "3.1",
+      "3.11"
+    ],
+    "cbe_csf": [
+      "CTO-4"
+    ],
+    "cbn_csf": [
+      "Part4",
+      "Part5.1",
+      "Part5.2"
+    ],
+    "sa_js2": [
+      "JS2-SA"
+    ],
+    "bcbs_239": [
+      "Principle 2",
+      "Principle 6"
+    ],
+    "bot_cyber": [
+      "Ch2.5",
+      "Ch6.2"
+    ],
+    "cpmi_pfmi": [
+      "PFMI.P17",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.4.4",
+      "3.6.1",
+      "3.6.2"
+    ],
+    "ecb_croe": [
+      "CROE.2.3.4"
+    ],
+    "ffiec_is": [
+      "II.C.17",
+      "II.C.2",
+      "II.C.3"
+    ],
+    "iosco_cyber": [
+      "LE-3",
+      "PROT-6"
+    ],
+    "nydfs_500": [
+      "500.8"
+    ],
+    "sebi_cscrf": [
+      "PR.AS",
+      "PR.IP"
+    ],
+    "cmmc_2": [
+      "SC"
+    ],
+    "nerc_cip": [],
+    "nrc_73_54": [],
+    "tsa_psd": [
+      "SD-2 Sec F"
+    ],
+    "ieee_1686": [
+      "5.10"
+    ],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "ARCHITECTURE"
+    ],
+    "api_1164": [
+      "Sec 5"
+    ],
+    "awia": [],
+    "iaea_nss": [
+      "Sec 5.1"
+    ],
+    "pci_pts": [
+      "F"
+    ],
+    "fips_140": [
+      "FIPS 140-3 §7.2"
+    ],
+    "cbest": [],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [
+      "CC Part 1 — PP",
+      "CC Part 1 — ST",
+      "CC Part 3 — SAR"
+    ],
+    "isae_3402": [],
+    "fca_sysc_13": [
+      "SYSC 13.7.1",
+      "SYSC 13.8.4"
+    ],
+    "fda_21_cfr_11": [
+      "§11.10(a)"
+    ],
+    "fda_cyber": [
+      "SPDF-1",
+      "SPDF-3",
+      "TM-2",
+      "TM-3"
+    ],
+    "hitrust_csf": [
+      "09.b",
+      "10.a",
+      "10.d"
+    ],
+    "iso_27799": [
+      "14.1",
+      "14.2"
+    ],
+    "lloyds_ms": [
+      "BP2.1",
+      "MS1.1"
+    ],
+    "naic_ds": [
+      "4-config"
+    ],
+    "nhs_dspt": [],
+    "pra_ss1_23": [
+      "P3.1"
+    ],
+    "solvency_ii": [
+      "EIOPA-ICT-4.11"
+    ],
+    "owasp_masvs_v2": [
+      "MASVS-CRYPTO-1",
+      "MASVS-CRYPTO-2",
+      "MASVS-PRIVACY-2",
+      "MASVS-RESILIENCE-2",
+      "MASVS-RESILIENCE-3",
+      "MASVS-RESILIENCE-4"
+    ],
+    "csa_ccm_v4": [
+      "AIS-01",
+      "AIS-02",
+      "AIS-04",
+      "DSP-07"
+    ],
+    "csa_aicm": [
+      "AIS-01",
+      "AIS-02",
+      "AIS-04",
+      "AIS-08",
+      "AIS-10",
+      "AIS-14",
+      "AIS-15",
+      "DSP-07",
+      "DSP-20",
+      "MDS-01",
+      "MDS-09",
+      "MDS-10"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.68(1)",
+      "Art.68(5)",
+      "Art.69(1)",
+      "Art.70(1)",
+      "Art.72(1)",
+      "Art.62(5)"
+    ],
+    "basel_sco60": [
+      "SCO60.2",
+      "SCO60.14",
+      "SCO60.21",
+      "SCO60.51",
+      "SCO60.52",
+      "SCO60.64",
+      "SCO60.65"
+    ],
+    "bssc": [
+      "TIS-03",
+      "KMS-02"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-03",
+      "SEC-CD-06",
+      "SEC-CD-08"
+    ]
+  },
+  "attack_techniques": [
+    {
+      "id": "T1005",
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Defense-in-depth engineering ensures multiple independent data protection layers guard sensitive local data, so compromise of one control does not grant full access for adversary collection."
+    },
+    {
+      "id": "T1025",
+      "name": "Data from Removable Media",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Applying least-functionality principles restricts removable media access and data classification enforcement, limiting what data adversaries can collect from physical media on compromised endpoints."
+    },
+    {
+      "id": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Defense-in-depth networking principles layer egress filtering, protocol inspection, and data loss prevention, making C2-based exfiltration detectable even when one control is circumvented."
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security engineering principles ensure multiple layers of egress control across protocols, preventing adversaries from discovering a single alternative protocol channel for undetected exfiltration."
+    },
+    {
+      "id": "T1052",
+      "name": "Exfiltration Over Physical Medium",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Least-functionality principles disable unnecessary removable media interfaces and enforce physical port controls, reducing the channels available for physical-medium data exfiltration."
+    },
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Engineering systems with least privilege, separation of duties, and defense in depth reduces the impact of valid credential compromise by ensuring no single account provides unrestricted access."
+    },
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure engineering principles including input validation, least privilege, and fail-secure design reduce the exploitable vulnerability surface of public-facing applications."
+    },
+    {
+      "id": "T1482",
+      "name": "Domain Trust Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security engineering principles of minimal trust and network segmentation limit domain trust relationships, preventing adversaries from discovering and exploiting excessive cross-domain trust paths."
+    },
+    {
+      "id": "T1567",
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Defense-in-depth principles layer DLP inspection, URL filtering, and cloud access security at multiple points, preventing adversaries from exfiltrating data through web services even if one layer fails."
+    },
+    {
+      "id": "T1647",
+      "name": "Plist File Modification",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure engineering of macOS application configurations with integrity verification and restricted plist modification prevents adversaries from tampering with property list files for persistence."
+    },
+    {
+      "id": "T1048.002",
+      "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Engineering redundant inspection layers for encrypted outbound traffic (TLS interception, metadata analysis, behavioral detection) prevents adversaries from exfiltrating data through encrypted non-C2 channels."
+    },
+    {
+      "id": "T1048.003",
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Layered security engineering ensures unencrypted protocol channels are subject to content inspection and DLP at multiple enforcement points, preventing plaintext data exfiltration."
+    },
+    {
+      "id": "T1052.001",
+      "name": "Exfiltration over USB",
+      "tactics": [
+        "exfiltration"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security engineering principles apply physical port control, device authentication, and data classification enforcement to USB interfaces, blocking unauthorized data transfer to removable drives."
+    },
+    {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure-by-default engineering ensures systems ship without active default accounts and with changed default credentials, eliminating the known credential attack surface that adversaries target."
+    },
+    {
+      "id": "T1078.003",
+      "name": "Local Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Applying least privilege and separation of duties to local account design ensures that compromised local credentials provide minimal access, limiting adversary persistence and escalation."
+    },
+    {
+      "id": "T1078.004",
+      "name": "Cloud Accounts",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Engineering cloud environments with least-privilege IAM policies, mandatory MFA, and conditional access ensures compromised cloud credentials have minimal blast radius."
+    },
+    {
+      "id": "T1134.005",
+      "name": "SID-History Injection",
+      "tactics": [
+        "defense-evasion",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Engineering Active Directory with clean SID-History hygiene, forest trust boundaries, and privilege separation prevents adversaries from exploiting SID injection for cross-domain privilege escalation."
+    },
+    {
+      "id": "T1213.003",
+      "name": "Code Repositories",
+      "tactics": [
+        "collection"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Security engineering of code repository access with branch protections, mandatory code review, and secret scanning prevents adversaries from accessing sensitive source code and embedded credentials."
+    },
+    {
+      "id": "T1559.003",
+      "name": "XPC Services",
+      "tactics": [
+        "execution"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure engineering of macOS XPC services with proper entitlement validation and connection authentication prevents adversaries from exploiting insecure inter-process communication for privilege escalation."
+    },
+    {
+      "id": "T1574.002",
+      "name": "DLL Side-Loading",
+      "tactics": [
+        "defense-evasion",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "mapping_type": "mitigates",
+      "mapping_rationale": "Secure engineering principles mandate signed DLL verification, hardened search paths, and application isolation, preventing adversaries from exploiting side-loading vulnerabilities for code injection."
+    }
+  ],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "preventative"
+}

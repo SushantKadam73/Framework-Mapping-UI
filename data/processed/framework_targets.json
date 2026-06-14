@@ -1,0 +1,32 @@
+[
+  {
+    "framework_id": "nist_sp_800_53",
+    "target_certification_date": "2026-09-12",
+    "target_days": 90
+  },
+  {
+    "framework_id": "nist_csf_2",
+    "target_certification_date": "2026-10-12",
+    "target_days": 120
+  },
+  {
+    "framework_id": "pci_dss_v4",
+    "target_certification_date": "2026-11-11",
+    "target_days": 150
+  },
+  {
+    "framework_id": "cis_controls_v8",
+    "target_certification_date": "2026-12-11",
+    "target_days": 180
+  },
+  {
+    "framework_id": "nist_ai_rmf",
+    "target_certification_date": "2027-01-10",
+    "target_days": 210
+  },
+  {
+    "framework_id": "aiuc1",
+    "target_certification_date": "2027-02-09",
+    "target_days": 240
+  }
+]

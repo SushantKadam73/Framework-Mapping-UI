@@ -1,0 +1,344 @@
+{
+  "$schema": "../schema/control.schema.json",
+  "id": "RA-02",
+  "name": "Security Categorization",
+  "family": "RA",
+  "family_name": "Risk Assessment",
+  "control_class": "Management",
+  "description": "The organization categorizes the information system and the information processed, stored, or transmitted by the system in accordance with applicable laws, Executive Orders, directives, policies, regulations, standards, and guidance and documents the results (including supporting rationale) in the system security plan. Designated senior-level officials within the organization review and approve the security categorizations.",
+  "supplemental_guidance": "The applicable federal standard for security categorization of nonnational security information and information systems is FIPS 199. The organization conducts FIPS 199 security categorizations as an organization-wide activity with the involvement of the chief information officer, senior agency information security officer, information system owners, and information owners. The organization also considers potential impacts to other organizations and, in accordance with the USA PATRIOT Act of 2001 and Homeland Security Presidential Directives, potential national-level impacts in categorizing the information system. As part of a defense-in-depth protection strategy, the organization considers partitioning higher-impact information systems into separate physical domains (or environments) and restricting or prohibiting network access in accordance with an organizational assessment of risk. NIST Special Publication 800-60 provides guidance on determining the security categories of the information types resident on the information system. Related security controls: MP-04, SC-07.",
+  "enhancements": "(0) None.",
+  "baseline_low": true,
+  "baseline_moderate": true,
+  "baseline_high": true,
+  "joomla_id": 85,
+  "nist_800_53": {
+    "rev4": {
+      "id": "RA-02",
+      "name": "Security Categorization",
+      "withdrawn": false,
+      "incorporated_into": []
+    },
+    "rev5": {
+      "id": "RA-02",
+      "name": "Security Categorization",
+      "description": "",
+      "discussion": "",
+      "related_controls": [],
+      "baseline_low": true,
+      "baseline_moderate": true,
+      "baseline_high": true,
+      "baseline_privacy": false,
+      "new_in_rev5": false,
+      "changes_from_rev4": "Control text modifies categorization requirement to include information processed, stored, and transmitted Discussion expanded to explain benefits"
+    }
+  },
+  "iso17799": [
+    "7.2.1"
+  ],
+  "cobit41": [
+    "PO9.2"
+  ],
+  "pci_dss_v2": [
+    "12.1.2"
+  ],
+  "compliance_mappings": {
+    "iso_27001_2022": [
+      "6.1",
+      "A.5.12",
+      "A.5.13"
+    ],
+    "iso_27002_2022": [
+      "5.12",
+      "5.13"
+    ],
+    "cobit_2019": [
+      "APO12",
+      "APO14"
+    ],
+    "pci_dss_v4": [
+      "12.3"
+    ],
+    "nist_csf_2": [
+      "GV.RM-06",
+      "ID.AM-05",
+      "ID.AM-07",
+      "ID.RA-04"
+    ],
+    "cis_controls_v8": [
+      "CIS 15.3",
+      "CIS 3",
+      "CIS 3.2",
+      "CIS 3.7"
+    ],
+    "soc2_tsc": [
+      "CC3.2"
+    ],
+    "finos_ccc": [
+      "CCC-C16"
+    ],
+    "iso_42001_2023": [
+      "A.5.2"
+    ],
+    "iec_62443": [
+      "2-1 4.3"
+    ],
+    "asd_e8": [],
+    "nis2": [],
+    "apra_cps_234": [
+      "Para 21"
+    ],
+    "mas_trm": [],
+    "pra_op_resilience": [
+      "PS6/21-2.1"
+    ],
+    "bsi_grundschutz": [],
+    "anssi": [
+      "Hygiene.41",
+      "Hygiene.8",
+      "SecNumCloud.9.1"
+    ],
+    "osfi_b13": [
+      "B-13.1.3",
+      "B-13.3.1"
+    ],
+    "finma_circular": [
+      "IV.B.c(54)",
+      "IV.B.c(55)",
+      "IV.D(78)"
+    ],
+    "gdpr": [
+      "Art.30(1)",
+      "Art.35(7)(a)"
+    ],
+    "dora": [
+      "Art.8(1)",
+      "Art.8(4)"
+    ],
+    "bio2": [
+      "5.12",
+      "5.13"
+    ],
+    "rbi_csf": [
+      "Annex1.1",
+      "ITGRCA.9"
+    ],
+    "fisc": [
+      "FISC.O9"
+    ],
+    "lgpd_bcb": [
+      "BCB.Art.5-Supp"
+    ],
+    "hkma_tme1": [
+      "TME1.7.2"
+    ],
+    "mlps_2": [
+      "8.1.9.1"
+    ],
+    "dnb_good_practice": [
+      "DNB.2.2",
+      "DNB.4.1",
+      "DNB.6.1"
+    ],
+    "cra": [],
+    "swift_cscf": [],
+    "cbb_tm": [
+      "TM-4",
+      "TM-9"
+    ],
+    "cbuae": [
+      "CR-2"
+    ],
+    "nca_ecc": [
+      "1-5",
+      "2-1",
+      "2-7"
+    ],
+    "qatar_nia": [
+      "AM",
+      "RM"
+    ],
+    "sama_csf": [
+      "1.8",
+      "2.1"
+    ],
+    "uae_ia": [
+      "T2",
+      "T4"
+    ],
+    "bog_cisd": [
+      "CISD-III"
+    ],
+    "bom_ctrm": [
+      "1.4",
+      "2.1"
+    ],
+    "cbe_csf": [
+      "CRM-1",
+      "CRM-2"
+    ],
+    "cbn_csf": [
+      "Part2.1",
+      "Part3.1"
+    ],
+    "popia": [
+      "s17"
+    ],
+    "sa_js2": [
+      "JS2-6.1",
+      "JS2-6.2"
+    ],
+    "bcbs_239": [
+      "Principle 4",
+      "Principle 8"
+    ],
+    "bot_cyber": [
+      "Ch1.2"
+    ],
+    "cpmi_pfmi": [
+      "CG.ID",
+      "PFMI.P3"
+    ],
+    "eba_ict": [
+      "3.3.2",
+      "3.3.3"
+    ],
+    "ecb_croe": [
+      "CROE.2.2.1",
+      "CROE.2.2.2"
+    ],
+    "ffiec_is": [
+      "II.A",
+      "II.B",
+      "II.C.5"
+    ],
+    "hipaa_sr": [
+      "§164.308(a)(1)(i)",
+      "§164.308(a)(1)(ii)(A)",
+      "§164.308(a)(7)(ii)(E)"
+    ],
+    "iosco_cyber": [
+      "ID-1",
+      "ID-3",
+      "ID-4"
+    ],
+    "nydfs_500": [
+      "500.9"
+    ],
+    "sebi_cscrf": [
+      "CLASSIFY",
+      "ID.AM",
+      "ID.RA"
+    ],
+    "cmmc_2": [
+      "RA"
+    ],
+    "nerc_cip": [
+      "CIP-002-7"
+    ],
+    "nrc_73_54": [
+      "73.54(a)",
+      "RG5.71-C-PL"
+    ],
+    "tsa_psd": [],
+    "ieee_1686": [],
+    "ferc_cip": [],
+    "doe_c2m2": [
+      "THREAT",
+      "RISK"
+    ],
+    "api_1164": [
+      "Sec 4"
+    ],
+    "awia": [
+      "Sec 2013(a)",
+      "AWWA Sec 2"
+    ],
+    "iaea_nss": [
+      "Sec 4"
+    ],
+    "pci_pts": [],
+    "fips_140": [],
+    "cbest": [
+      "CBEST.3"
+    ],
+    "tiber_eu": [],
+    "pci_hsm": [],
+    "common_criteria": [],
+    "isae_3402": [
+      "Clause 1",
+      "Clause 3"
+    ],
+    "fca_sysc_13": [
+      "SYSC 13.5.2"
+    ],
+    "fda_21_cfr_11": [
+      "§11.1",
+      "§11.2"
+    ],
+    "fda_cyber": [
+      "SPDF-2"
+    ],
+    "hitrust_csf": [
+      "00.b",
+      "03.a",
+      "07.a",
+      "07.b"
+    ],
+    "iso_27799": [
+      "5.3",
+      "8.1",
+      "8.2"
+    ],
+    "lloyds_ms": [
+      "MS10.2"
+    ],
+    "naic_ds": [
+      "3",
+      "4A"
+    ],
+    "nhs_dspt": [
+      "NDG-5.3"
+    ],
+    "pra_ss1_23": [
+      "P1.1",
+      "P1.2"
+    ],
+    "solvency_ii": [
+      "Art.44(2)",
+      "DR.266-DataSec",
+      "EIOPA-ICT-4.3"
+    ],
+    "owasp_masvs_v2": [],
+    "csa_ccm_v4": [
+      "DCS-05",
+      "DSP-04"
+    ],
+    "csa_aicm": [
+      "DCS-05",
+      "DSP-04"
+    ],
+    "ccss_v9": [],
+    "mica": [
+      "Art.35(1)"
+    ],
+    "basel_sco60": [
+      "SCO60.1",
+      "SCO60.2",
+      "SCO60.4"
+    ],
+    "bssc": [
+      "GSP-02"
+    ],
+    "sec_custody_digital": [
+      "SEC-CD-09"
+    ]
+  },
+  "attack_techniques": [],
+  "metadata": {
+    "last_reviewed": "2026-02-19",
+    "review_notes": "",
+    "mapping_status": "complete"
+  },
+  "function": "detective"
+}
