@@ -16,7 +16,12 @@ from src.data_loader import (
     get_mappings_for_control,
     get_mappings_for_target_control,
     get_progress_points,
+    get_reviews_for_control,
+    load_control_reviews,
+    review_count_by_control,
     risk_tier,
+    save_control_review,
+    save_uploaded_review_file,
     set_control_status,
 )
 
@@ -205,17 +210,58 @@ def show_control_detail(selected_control: dict, selected_framework: dict) -> Non
     st.write("Description")
     st.write(selected_control["description"])
 
-    status_options = list(STATUS_OPTIONS)
-    status_index = status_options.index(selected_control["status"]) if selected_control["status"] in status_options else 0
-    new_status = st.selectbox("Control status", status_options, index=status_index)
-    if new_status != selected_control["status"]:
-        set_control_status(selected_control["id"], new_status)
-        st.success(f"Updated {selected_control['control_code']} to {new_status}.")
+
+def show_review_form(selected_control: dict) -> None:
+    st.subheader("Review and update status")
+    reviews = get_reviews_for_control(selected_control["id"])
+    review_counts = review_count_by_control()
+
+    col1, col2 = st.columns(2)
+    reviewer_name = col1.text_input("Reviewer name", value="GRC Reviewer")
+    new_status = col2.selectbox(
+        "New control status",
+        options=list(STATUS_OPTIONS),
+        index=list(STATUS_OPTIONS).index(selected_control["status"]) if selected_control["status"] in STATUS_OPTIONS else 0,
+    )
+    comment = st.text_area("Share review comment", placeholder="Summarize evidence, gaps, exceptions, or approval rationale.")
+    uploaded_files = st.file_uploader("Upload supporting evidence", accept_multiple_files=True)
+
+    if st.button("Submit review and update status"):
+        if not comment.strip() and not uploaded_files:
+            st.warning("Add a review comment or upload supporting evidence before submitting.")
+            return
+        saved_files = []
+        for uploaded_file in uploaded_files:
+            saved_files.append(save_uploaded_review_file(selected_control["id"], uploaded_file))
+        save_control_review(
+            control_id=selected_control["id"],
+            reviewer_name=reviewer_name,
+            comment=comment.strip(),
+            uploaded_files=saved_files,
+            status=new_status,
+            status_source="ai_review" if new_status == "AI Reviewed" else "manual",
+        )
+        set_control_status(selected_control["id"], new_status, status_source="ai_review" if new_status == "AI Reviewed" else "manual")
+        st.success(f"Reviewed {selected_control['control_code']} and updated status to {new_status}.")
         st.rerun()
 
+    if reviews:
+        st.subheader("Review history")
+        for review in sorted(reviews, key=lambda item: item.get("created_at", ""), reverse=True):
+            with st.expander(f"{review.get('created_at', '')} - {review.get('reviewer_name', 'Reviewer')} - {review.get('status', '')}", expanded=False):
+                st.write(review.get("comment", ""))
+                if review.get("uploaded_files"):
+                    st.write("Uploaded files:")
+                    for file_info in review["uploaded_files"]:
+                        st.write(f"- {file_info['name']} ({file_info['size']} bytes)")
+                st.caption(f"Reviews for this control: {review_counts.get(selected_control['id'], 0)}")
+    else:
+        st.caption(f"Reviews for this control: {review_counts.get(selected_control['id'], 0)}")
 
-def show_control_library(frameworks: list[dict], controls: list[dict], mappings: list[dict]) -> None:
-    st.header("Control Library")
+
+def show_review_controls(frameworks: list[dict], controls: list[dict], mappings: list[dict]) -> None:
+    st.header("Review Control")
+    st.caption("Review audit controls, share comments, upload evidence, and update control status from this page only.")
 
     framework_lookup = framework_name_by_id(frameworks)
     selected_framework_id = st.session_state.get("selected_framework_id", "nist_sp_800_53")
@@ -231,41 +277,62 @@ def show_control_library(frameworks: list[dict], controls: list[dict], mappings:
 
     framework_controls = get_controls_by_framework(selected_framework_id)
     control_lookup = {control["id"]: control for control in framework_controls}
+    review_counts = review_count_by_control()
+
+    col_a, col_b, col_c, col_d = st.columns(4)
+    col_a.metric("Controls in framework", len(framework_controls))
+    col_b.metric("Pending review", sum(1 for control in framework_controls if control["status"] in {"Not Started", "Rejected"}))
+    col_c.metric("AI reviewed", sum(1 for control in framework_controls if control["status"] == "AI Reviewed"))
+    col_d.metric("Approved", sum(1 for control in framework_controls if control["status"] == "Approved"))
+
     family_options = sorted({control["family"] for control in framework_controls})
-    col1, col2 = st.columns([1, 2])
+    status_options = ["All"] + list(STATUS_OPTIONS)
+    col1, col2, col3 = st.columns([1, 1, 2])
     selected_family = col1.selectbox("Family / category", options=["All"] + family_options)
-    search = col2.text_input("Search control code, title, or description", "")
+    selected_status = col2.selectbox("Review status", options=status_options)
+    search = col3.text_input("Search control code, title, or description", "")
 
     filtered_controls = []
     for control in framework_controls:
         haystack = f"{control['control_code']} {control['title']} {control['family']} {control['description']}".lower()
         family_match = selected_family == "All" or control["family"] == selected_family
+        status_match = selected_status == "All" or control["status"] == selected_status
         search_match = not search or search.lower() in haystack
-        if family_match and search_match:
+        if family_match and status_match and search_match:
+            control = dict(control)
+            control["Reviews"] = review_counts.get(control["id"], 0)
             filtered_controls.append(control)
 
-    st.dataframe(
-        [
-            {
-                "Control code": control["control_code"],
-                "Title": control["title"],
-                "Family / category": control["family"],
-                "Status": control["status"],
-                "Level": control["level"],
-            }
-            for control in filtered_controls
-        ],
-        use_container_width=True,
-        hide_index=True,
-    )
+    left, right = st.columns([1.15, 1.85])
+    with left:
+        st.subheader("Controls awaiting review")
+        st.dataframe(
+            [
+                {
+                    "Control code": control["control_code"],
+                    "Title": control["title"],
+                    "Family / category": control["family"],
+                    "Status": control["status"],
+                    "Reviews": control["Reviews"],
+                }
+                for control in filtered_controls
+            ],
+            use_container_width=True,
+            hide_index=True,
+        )
 
-    if filtered_controls:
+    with right:
+        if not filtered_controls:
+            st.info("No controls match the current filters.")
+            return
         selected_control_id = st.selectbox(
-            "Select control",
+            "Select control to review",
             options=[control["id"] for control in filtered_controls],
             format_func=lambda value: f"{control_lookup[value]['control_code']} - {control_lookup[value]['title']}",
         )
-        show_control_detail(control_lookup[selected_control_id], {"name": framework_lookup[selected_framework_id]})
+        selected_control = control_lookup[selected_control_id]
+        show_control_detail(selected_control, {"name": framework_lookup[selected_framework_id]})
+        show_review_form(selected_control)
 
 
 def show_framework_mapper(frameworks: list[dict], controls: list[dict], mappings: list[dict]) -> None:

@@ -81,3 +81,19 @@ CREATE TABLE IF NOT EXISTS progress_history (
 CREATE INDEX IF NOT EXISTS idx_progress_history_framework_id ON progress_history(framework_id);
 CREATE INDEX IF NOT EXISTS idx_progress_history_label ON progress_history(label);
 
+CREATE TABLE IF NOT EXISTS control_reviews (
+    id TEXT PRIMARY KEY,
+    control_id TEXT NOT NULL REFERENCES controls(id),
+    organization_id TEXT NOT NULL,
+    reviewer_name TEXT,
+    comment TEXT,
+    uploaded_files JSONB,
+    status TEXT NOT NULL,
+    status_source TEXT,
+    created_at TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_control_reviews_control_id ON control_reviews(control_id);
+CREATE INDEX IF NOT EXISTS idx_control_reviews_created_at ON control_reviews(created_at);
+
+

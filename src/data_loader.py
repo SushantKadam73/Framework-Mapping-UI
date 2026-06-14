@@ -1,11 +1,14 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
+from uuid import uuid4
 
 from src.config import (
+    CONTROL_REVIEWS_FILE,
     CONTROL_STATUS_FILE,
     CONTROLS_FILE,
     CROSSWALK_MAPPINGS_FILE,
@@ -14,8 +17,10 @@ from src.config import (
     FRAMEWORK_TARGETS_FILE,
     FRAMEWORKS_FILE,
     PROGRESS_HISTORY_FILE,
+    PROJECT_ROOT,
     RISK_SCORE_BY_STATUS,
     STATUS_OPTIONS,
+    UPLOADS_DIR,
 )
 from src.crosswalk import is_crosswalk_adjusted
 
@@ -68,6 +73,64 @@ def load_framework_targets() -> list[dict]:
 
 def load_progress_history() -> list[dict]:
     return load_json(PROGRESS_HISTORY_FILE, [])
+
+
+def load_control_reviews() -> list[dict]:
+    return load_json(CONTROL_REVIEWS_FILE, [])
+
+
+def get_reviews_for_control(control_id: str) -> list[dict]:
+    return [review for review in load_control_reviews() if review.get("control_id") == control_id]
+
+
+def review_count_by_control() -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for review in load_control_reviews():
+        control_id = review.get("control_id")
+        if control_id:
+            counts[control_id] = counts.get(control_id, 0) + 1
+    return counts
+
+
+def save_uploaded_review_file(control_id: str, uploaded_file) -> dict:
+    safe_control_id = re.sub(r"[^A-Za-z0-9_.-]", "_", control_id)
+    safe_name = re.sub(r"[^A-Za-z0-9_.-]", "_", uploaded_file.name)
+    upload_dir = UPLOADS_DIR / safe_control_id
+    upload_dir.mkdir(parents=True, exist_ok=True)
+    file_path = upload_dir / f"{datetime.now().strftime('%Y%m%d%H%M%S')}_{safe_name}"
+    file_path.write_bytes(uploaded_file.getvalue())
+    return {
+        "name": uploaded_file.name,
+        "path": str(file_path.relative_to(PROJECT_ROOT)),
+        "size": len(uploaded_file.getvalue()),
+        "type": uploaded_file.type,
+    }
+
+
+def save_control_review(
+    control_id: str,
+    reviewer_name: str,
+    comment: str,
+    uploaded_files: list[dict],
+    status: str,
+    status_source: str,
+) -> dict:
+    timestamp = utc_now()
+    record = {
+        "id": f"review:{control_id}:{uuid4().hex[:12]}",
+        "control_id": control_id,
+        "organization_id": DEFAULT_ORGANIZATION_ID,
+        "reviewer_name": reviewer_name or "Anonymous reviewer",
+        "comment": comment,
+        "uploaded_files": uploaded_files,
+        "status": status,
+        "status_source": status_source,
+        "created_at": timestamp,
+    }
+    records = load_control_reviews()
+    records.append(record)
+    write_json(CONTROL_REVIEWS_FILE, records)
+    return record
 
 
 def get_status_by_control_id() -> dict[str, dict]:

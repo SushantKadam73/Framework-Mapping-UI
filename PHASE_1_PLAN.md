@@ -88,7 +88,7 @@ By the end of Phase 1, the demo should show:
 3. A normalized organization risk posture score from 0 to 100, where 100 means lowest risk.
 4. Framework-level certification dashboards with target date, days remaining, readiness score, approved controls, pending controls, AI-reviewed controls, submitted controls, and rejected controls.
 5. Progress tracking that compares 1 year ago, 3 months ago, and now for risk posture and control completion.
-6. A framework/control library page where framework selection, filtering, search, and control status updates live inside the page.
+6. A Review Control page where framework selection, filtering, search, review comments, evidence uploads, and control status updates live inside the page.
 7. A Framework Mapper page that maps any selected framework control to NIST SP 800-53 and then expands through NIST to related controls in other frameworks.
 8. A simple rule: when a NIST SP 800-53 control is approved, mapped controls show projected inherited, satisfied-by-crosswalk, partially satisfied, or related-evidence status.
 
@@ -325,23 +325,27 @@ Features:
 - Audit control table with status filtering.
 - Control detail panel with status update.
 
-### Page 3: Control library
+### Page 3: Review Control
 
-Purpose: browse and manage audit controls.
+Purpose: review audit controls and update status from one workflow.
 
 Features:
 
 - Framework selector inside the page.
 - Filter by family/category.
+- Filter by review status.
 - Search by control code/title/description.
 - Table with:
   - Control code
   - Title
   - Family/category
   - Status
-  - Level
-- Click/select a control to see full details.
-- Update control status and AI review status from the detail panel.
+  - Review count
+- Select a control to review.
+- Share a review comment.
+- Upload supporting evidence files.
+- Update control status only from this page.
+- Show review history for the selected control.
 
 ### Page 4: Framework mapper
 
@@ -632,7 +636,7 @@ Phase 1 is complete when:
 - [ ] Executive dashboard shows normalized overall risk posture.
 - [ ] Executive dashboard shows progress tracking for 1 year ago, 3 months ago, and now.
 - [ ] Framework dashboard shows certification readiness, target date, days remaining, pending, approved, AI-reviewed, submitted, and rejected metrics.
-- [ ] Control library page supports search/filtering and status updates.
+- [ ] Review Control page supports search/filtering, review comments, evidence upload, review history, and status updates.
 - [ ] Framework mapper maps any selected framework control to NIST SP 800-53 and expands to related frameworks.
 - [ ] Crosswalk-adjusted status is visible but clearly distinguished from direct approval.
 - [ ] Config exists for switching from OpenRouter to local MI300X model serving later.
@@ -675,7 +679,7 @@ If time is short, prioritize in this order:
 2. Framework certification targets and progress snapshots.
 3. Executive risk posture metrics.
 4. Framework dashboard.
-5. Control library table.
+5. Review Control workflow.
 6. Framework mapper.
 7. AI framework placeholders.
 8. Database integration.
