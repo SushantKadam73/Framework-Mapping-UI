@@ -253,7 +253,7 @@ def calculate_framework_certification(
     weighted_readiness = 0
     for control in framework_controls:
         weighted_readiness += RISK_SCORE_BY_STATUS.get(control.get("status", DEFAULT_STATUS), 25)
-    readiness_pct = round((weighted_readiness / len(framework_controls) * 100) if framework_controls else 0, 1)
+    readiness_pct = round(weighted_readiness / len(framework_controls) if framework_controls else 0, 1)
     return {
         **compliance,
         "crosswalk_adjusted_pct": adjusted["crosswalk_adjusted_pct"],

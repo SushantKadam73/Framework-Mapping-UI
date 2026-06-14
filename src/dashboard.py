@@ -186,12 +186,13 @@ def show_framework_dashboard(
         hide_index=True,
     )
 
+    control_lookup = controls_by_id(controls)
     selected_control_id = st.selectbox(
         "Control detail",
         options=[control["id"] for control in framework_controls],
-        format_func=lambda value: f"{controls[value]['control_code']} - {controls[value]['title']}",
+        format_func=lambda value: f"{control_lookup[value]['control_code']} - {control_lookup[value]['title']}",
     )
-    selected_control = controls[selected_control_id]
+    selected_control = control_lookup[selected_control_id]
     show_control_detail(selected_control, selected_framework)
 
 

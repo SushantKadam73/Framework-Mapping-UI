@@ -126,5 +126,13 @@
     "status": "Submitted for Review",
     "status_source": "manual",
     "last_updated": "2026-06-14T11:27:56+00:00"
+  },
+  {
+    "id": "status:nist_sp_800_53:IA-02",
+    "control_id": "nist_sp_800_53:IA-02",
+    "organization_id": "demo_org",
+    "status": "Approved",
+    "status_source": "manual",
+    "last_updated": "2026-06-14T11:40:21+00:00"
   }
 ]

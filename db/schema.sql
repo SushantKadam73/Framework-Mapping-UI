@@ -43,10 +43,41 @@ CREATE TABLE IF NOT EXISTS control_status (
     id TEXT PRIMARY KEY,
     control_id TEXT NOT NULL REFERENCES controls(id),
     organization_id TEXT NOT NULL,
-    status TEXT NOT NULL,
+    status TEXT NOT NULL CHECK (status IN (
+        'Not Started',
+        'In Progress',
+        'Submitted for Review',
+        'AI Reviewed',
+        'Approved',
+        'Rejected',
+        'Satisfied by Crosswalk',
+        'Partially Satisfied by Crosswalk',
+        'Related Evidence Available'
+    )),
     status_source TEXT,
     last_updated TIMESTAMP
 );
 
 CREATE INDEX IF NOT EXISTS idx_control_status_control_id ON control_status(control_id);
 CREATE INDEX IF NOT EXISTS idx_control_status_organization_id ON control_status(organization_id);
+
+CREATE TABLE IF NOT EXISTS framework_targets (
+    framework_id TEXT PRIMARY KEY REFERENCES frameworks(id),
+    target_certification_date DATE,
+    target_days INTEGER
+);
+
+CREATE TABLE IF NOT EXISTS progress_history (
+    id TEXT PRIMARY KEY,
+    snapshot_date DATE NOT NULL,
+    label TEXT NOT NULL,
+    framework_id TEXT NOT NULL REFERENCES frameworks(id),
+    risk_posture_score NUMERIC(5, 2),
+    approved_controls INTEGER,
+    ai_reviewed_controls INTEGER,
+    pending_controls INTEGER
+);
+
+CREATE INDEX IF NOT EXISTS idx_progress_history_framework_id ON progress_history(framework_id);
+CREATE INDEX IF NOT EXISTS idx_progress_history_label ON progress_history(label);
+
